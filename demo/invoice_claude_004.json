@@ -1,0 +1,123 @@
+{
+  "doc_type": "invoice",
+  "fields": [
+    {
+      "name": "vendor_name",
+      "type": "text",
+      "review": false,
+      "reasons": [],
+      "value": "Ember Knoll Chimney and Hearth",
+      "quote": "Ember Knoll Chimney and Hearth",
+      "boxes": [
+        [
+          261,
+          151,
+          845,
+          178
+        ]
+      ]
+    },
+    {
+      "name": "invoice_number",
+      "type": "text",
+      "review": false,
+      "reasons": [],
+      "value": "EK-8850",
+      "quote": "Work Order/Invoice: EK-8850",
+      "boxes": [
+        [
+          358,
+          262,
+          431,
+          273
+        ]
+      ]
+    },
+    {
+      "name": "invoice_date",
+      "type": "date",
+      "review": true,
+      "reasons": [
+        "It is printed as \"Work Performed\", which may not be the invoice date."
+      ],
+      "value": "2025-11-03",
+      "quote": "Work Performed: November 03, 2025",
+      "boxes": [
+        [
+          314,
+          288,
+          497,
+          301
+        ]
+      ]
+    },
+    {
+      "name": "subtotal",
+      "type": "money",
+      "review": false,
+      "reasons": [],
+      "value": "686.0",
+      "quote": "Job Subtotal $686.00",
+      "boxes": [
+        [
+          892,
+          547,
+          964,
+          561
+        ]
+      ]
+    },
+    {
+      "name": "tax",
+      "type": "money",
+      "review": false,
+      "reasons": [],
+      "value": "41.16",
+      "quote": "Tax $41.16",
+      "boxes": [
+        [
+          902,
+          583,
+          964,
+          597
+        ]
+      ]
+    },
+    {
+      "name": "total",
+      "type": "money",
+      "review": false,
+      "reasons": [],
+      "value": "727.16",
+      "quote": "Job Total $727.16",
+      "boxes": [
+        [
+          892,
+          619,
+          964,
+          633
+        ]
+      ]
+    },
+    {
+      "name": "line_items",
+      "type": "list",
+      "review": false,
+      "reasons": [],
+      "rows": [
+        {
+          "description": "Chimney sweep and level 1 inspection",
+          "quantity": "2",
+          "unit_price": "219.0",
+          "amount": "438.0"
+        },
+        {
+          "description": "Stainless chimney cap, 13 x 13 in., installed",
+          "quantity": "1",
+          "unit_price": "248.0",
+          "amount": "248.0"
+        }
+      ]
+    }
+  ]
+}

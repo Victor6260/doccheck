@@ -1,0 +1,27 @@
+[
+  {
+    "id": "invoice_chatgpt_043_gap",
+    "title": "Invoice with no date",
+    "note": "This invoice has no invoice date. The model used the customer order date instead, and the label check caught it."
+  },
+  {
+    "id": "invoice_claude_002",
+    "title": "Ordinary invoice",
+    "note": "Every value passed the checks, so there is nothing to review."
+  },
+  {
+    "id": "invoice_claude_033",
+    "title": "A mistake it misses",
+    "note": "This invoice has no invoice number. The model used the estimate number, and also took the estimate's date instead of the move date. No check caught either one. Errors like these are why the results page counts silent errors."
+  },
+  {
+    "id": "prior_auth_chatgpt_043",
+    "title": "Letter with pen marks",
+    "note": "The patient is Leila Bramblemont. The model left out a letter, and the second reader noticed."
+  },
+  {
+    "id": "prior_auth_claude_031",
+    "title": "Letter with no member ID",
+    "note": "The member ID was left blank in this letter. The tool says so instead of guessing."
+  }
+]

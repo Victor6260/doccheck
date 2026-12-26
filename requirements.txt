@@ -8,3 +8,4 @@ numpy
 pytesseract
 google-genai
 python-dotenv
+streamlit>=1.69

@@ -1,0 +1,133 @@
+{
+  "doc_type": "invoice",
+  "fields": [
+    {
+      "name": "vendor_name",
+      "type": "text",
+      "review": false,
+      "reasons": [],
+      "value": "Underhill and Crane Moving Company",
+      "quote": "Underhill and Crane Moving Company",
+      "boxes": [
+        [
+          279,
+          150,
+          825,
+          180
+        ]
+      ]
+    },
+    {
+      "name": "invoice_number",
+      "type": "text",
+      "review": false,
+      "reasons": [],
+      "value": "5498",
+      "quote": "Estimate No. 5498",
+      "boxes": [
+        [
+          240,
+          287,
+          275,
+          299
+        ]
+      ]
+    },
+    {
+      "name": "invoice_date",
+      "type": "date",
+      "review": false,
+      "reasons": [],
+      "value": "2026-03-10",
+      "quote": "dated March 10, 2026",
+      "boxes": [
+        [
+          324,
+          287,
+          438,
+          301
+        ]
+      ]
+    },
+    {
+      "name": "subtotal",
+      "type": "money",
+      "review": false,
+      "reasons": [],
+      "value": "1594.00",
+      "quote": "Moving Charges $1,594.00",
+      "boxes": [
+        [
+          894,
+          567,
+          965,
+          582
+        ]
+      ]
+    },
+    {
+      "name": "tax",
+      "type": "money",
+      "review": false,
+      "reasons": [],
+      "value": "0.00",
+      "quote": "Tax $0.00",
+      "boxes": [
+        [
+          926,
+          603,
+          965,
+          617
+        ]
+      ]
+    },
+    {
+      "name": "total",
+      "type": "money",
+      "review": false,
+      "reasons": [],
+      "value": "1594.00",
+      "quote": "Final Amount Due $1,594.00",
+      "boxes": [
+        [
+          894,
+          640,
+          965,
+          655
+        ]
+      ]
+    },
+    {
+      "name": "line_items",
+      "type": "list",
+      "review": false,
+      "reasons": [],
+      "rows": [
+        {
+          "description": "Three movers and truck, per hour",
+          "quantity": "7",
+          "unit_price": "189.00",
+          "amount": "1323.00"
+        },
+        {
+          "description": "Wardrobe box",
+          "quantity": "6",
+          "unit_price": "17.00",
+          "amount": "102.00"
+        },
+        {
+          "description": "Mattress cover, queen",
+          "quantity": "2",
+          "unit_price": "9.50",
+          "amount": "19.00"
+        },
+        {
+          "description": "Piano handling, upright",
+          "quantity": "1",
+          "unit_price": "150.00",
+          "amount": "150.00"
+        }
+      ]
+    }
+  ]
+}

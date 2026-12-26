@@ -1,0 +1,129 @@
+{
+  "doc_type": "invoice",
+  "fields": [
+    {
+      "name": "vendor_name",
+      "type": "text",
+      "review": false,
+      "reasons": [],
+      "value": "Siltglass Geotechnical Instruments",
+      "quote": "Siltglass Geotechnical Instruments",
+      "boxes": [
+        [
+          313,
+          150,
+          792,
+          180
+        ]
+      ]
+    },
+    {
+      "name": "invoice_number",
+      "type": "text",
+      "review": false,
+      "reasons": [],
+      "value": "SGI/26/0903-A",
+      "quote": "Tax Invoice No.: SGI/26/0903-A",
+      "boxes": [
+        [
+          269,
+          287,
+          380,
+          299
+        ]
+      ]
+    },
+    {
+      "name": "invoice_date",
+      "type": "date",
+      "review": true,
+      "reasons": [
+        "It is printed as \"Customer order date\", which may not be the invoice date."
+      ],
+      "value": "2026-08-17",
+      "quote": "Customer order date: 2026-08-17",
+      "boxes": [
+        [
+          298,
+          261,
+          381,
+          273
+        ]
+      ]
+    },
+    {
+      "name": "subtotal",
+      "type": "money",
+      "review": false,
+      "reasons": [],
+      "value": "1798.60",
+      "quote": "Net Value $1,798.60",
+      "boxes": [
+        [
+          894,
+          531,
+          965,
+          546
+        ]
+      ]
+    },
+    {
+      "name": "tax",
+      "type": "money",
+      "review": false,
+      "reasons": [],
+      "value": "152.88",
+      "quote": "Sales Tax $152.88",
+      "boxes": [
+        [
+          908,
+          567,
+          965,
+          581
+        ]
+      ]
+    },
+    {
+      "name": "total",
+      "type": "money",
+      "review": false,
+      "reasons": [],
+      "value": "1951.48",
+      "quote": "Gross Invoice Value $1,951.48",
+      "boxes": [
+        [
+          894,
+          603,
+          965,
+          618
+        ]
+      ]
+    },
+    {
+      "name": "line_items",
+      "type": "list",
+      "review": false,
+      "reasons": [],
+      "rows": [
+        {
+          "description": "Digital borehole water level meter, 100 foot reel",
+          "quantity": "2",
+          "unit_price": "735.00",
+          "amount": "1470.00"
+        },
+        {
+          "description": "Spare stainless probe tip",
+          "quantity": "4",
+          "unit_price": "48.95",
+          "amount": "195.80"
+        },
+        {
+          "description": "Padded field case",
+          "quantity": "2",
+          "unit_price": "66.40",
+          "amount": "132.80"
+        }
+      ]
+    }
+  ]
+}

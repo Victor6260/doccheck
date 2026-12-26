@@ -1,0 +1,133 @@
+{
+  "doc_type": "invoice",
+  "fields": [
+    {
+      "name": "vendor_name",
+      "type": "text",
+      "review": false,
+      "reasons": [],
+      "value": "Solvane Industrial Adhesives",
+      "quote": "Solvane Industrial Adhesives",
+      "boxes": [
+        [
+          352,
+          150,
+          753,
+          174
+        ]
+      ]
+    },
+    {
+      "name": "invoice_number",
+      "type": "text",
+      "review": false,
+      "reasons": [],
+      "value": "SIA-90-88124-01",
+      "quote": "Commercial Invoice No.: SIA-90-88124-01",
+      "boxes": [
+        [
+          330,
+          337,
+          455,
+          349
+        ]
+      ]
+    },
+    {
+      "name": "invoice_date",
+      "type": "date",
+      "review": false,
+      "reasons": [],
+      "value": "2025-10-06",
+      "quote": "Invoice Date: October 06, 2025",
+      "boxes": [
+        [
+          243,
+          312,
+          368,
+          326
+        ]
+      ]
+    },
+    {
+      "name": "subtotal",
+      "type": "money",
+      "review": false,
+      "reasons": [],
+      "value": "4183.20",
+      "quote": "Total Before Tax $4,183.20",
+      "boxes": [
+        [
+          894,
+          618,
+          965,
+          633
+        ]
+      ]
+    },
+    {
+      "name": "tax",
+      "type": "money",
+      "review": false,
+      "reasons": [],
+      "value": "186.15",
+      "quote": "Sales and Use Tax $186.15",
+      "boxes": [
+        [
+          908,
+          654,
+          965,
+          668
+        ]
+      ]
+    },
+    {
+      "name": "total",
+      "type": "money",
+      "review": false,
+      "reasons": [],
+      "value": "4369.35",
+      "quote": "Total Invoice Amount $4,369.35",
+      "boxes": [
+        [
+          894,
+          690,
+          965,
+          705
+        ]
+      ]
+    },
+    {
+      "name": "line_items",
+      "type": "list",
+      "review": false,
+      "reasons": [],
+      "rows": [
+        {
+          "description": "Two-part epoxy, 5 gallon kit",
+          "quantity": "9",
+          "unit_price": "386.00",
+          "amount": "3474.00"
+        },
+        {
+          "description": "Static mixing nozzle, bag of 50",
+          "quantity": "4",
+          "unit_price": "71.20",
+          "amount": "284.80"
+        },
+        {
+          "description": "Solvent cleaner, 1 gallon",
+          "quantity": "12",
+          "unit_price": "29.95",
+          "amount": "359.40"
+        },
+        {
+          "description": "Hazardous material handling",
+          "quantity": "1",
+          "unit_price": "65.00",
+          "amount": "65.00"
+        }
+      ]
+    }
+  ]
+}

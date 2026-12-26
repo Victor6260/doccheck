@@ -1,0 +1,118 @@
+{
+  "doc_type": "prior_auth",
+  "fields": [
+    {
+      "name": "patient_name",
+      "type": "text",
+      "review": false,
+      "reasons": [],
+      "value": "Fitzgerald Umberleigh",
+      "quote": "Neuropsychological evaluation for Fitzgerald Umberleigh",
+      "boxes": [
+        [
+          802,
+          274,
+          881,
+          292
+        ],
+        [
+          142,
+          302,
+          239,
+          320
+        ]
+      ]
+    },
+    {
+      "name": "member_id",
+      "type": "text",
+      "review": true,
+      "reasons": [
+        "Not found in the document."
+      ],
+      "value": null,
+      "quote": null,
+      "boxes": []
+    },
+    {
+      "name": "auth_number",
+      "type": "text",
+      "review": false,
+      "reasons": [],
+      "value": "YB/26/70094",
+      "quote": "Our approval is filed under YB/26/70094",
+      "boxes": [
+        [
+          604,
+          330,
+          716,
+          347
+        ]
+      ]
+    },
+    {
+      "name": "service",
+      "type": "text",
+      "review": false,
+      "reasons": [],
+      "value": "Neuropsychological evaluation",
+      "quote": "we approve Neuropsychological evaluation",
+      "boxes": [
+        [
+          521,
+          274,
+          768,
+          292
+        ]
+      ]
+    },
+    {
+      "name": "approved_visits",
+      "type": "integer",
+      "review": false,
+      "reasons": [],
+      "value": "3",
+      "quote": "divided into 3 visits",
+      "boxes": [
+        [
+          615,
+          302,
+          622,
+          316
+        ]
+      ]
+    },
+    {
+      "name": "start_date",
+      "type": "date",
+      "review": false,
+      "reasons": [],
+      "value": "2026-10-19",
+      "quote": "between 19 Oct 2026",
+      "boxes": [
+        [
+          143,
+          330,
+          239,
+          344
+        ]
+      ]
+    },
+    {
+      "name": "end_date",
+      "type": "date",
+      "review": false,
+      "reasons": [],
+      "value": "2027-01-18",
+      "quote": "and 18 Jan 2027",
+      "boxes": [
+        [
+          280,
+          330,
+          377,
+          344
+        ]
+      ]
+    }
+  ]
+}

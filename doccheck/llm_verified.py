@@ -69,13 +69,18 @@ def unconfirmed_spelling(pdf_path, fields, record):
     return {name for name in names if squeeze(record[name]) not in text}
 
 
+def first_reply(pdf_path, fields):
+    """The model's own answer, before any check."""
+    prompt = (f"Extract these fields from the document:\n{describe(fields)}\n{RULES}{LABEL_RULE}")
+    return ask(pdf_path, prompt, response_json_schema=with_labels(fields))
+
+
 def extract(pdf_path, doc_type):
     path = f"schemas/{doc_type}.yaml"
     with open(path) as file:
         config = yaml.safe_load(file)
     fields = config["fields"]
-    prompt = (f"Extract these fields from the document:\n{describe(fields)}\n{RULES}{LABEL_RULE}")
-    reply = ask(pdf_path, prompt, response_json_schema=with_labels(fields))
+    reply = first_reply(pdf_path, fields)
 
     sources = dict(reply)
     for name, answer in reply.items():

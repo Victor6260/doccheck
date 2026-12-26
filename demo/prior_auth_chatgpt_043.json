@@ -1,0 +1,123 @@
+{
+  "doc_type": "prior_auth",
+  "fields": [
+    {
+      "name": "patient_name",
+      "type": "text",
+      "review": true,
+      "reasons": [
+        "A second reader (OCR) did not read the same text. Check the spelling."
+      ],
+      "value": "Leila Bramlemont",
+      "quote": "Dear Leila Bramlemont",
+      "boxes": [
+        [
+          186,
+          275,
+          343,
+          291
+        ]
+      ]
+    },
+    {
+      "name": "member_id",
+      "type": "text",
+      "review": true,
+      "reasons": [
+        "A second reader (OCR) did not read the same text. Check the spelling."
+      ],
+      "value": "IQV00533-7",
+      "quote": "member account IQV00533-7",
+      "boxes": [
+        [
+          142,
+          330,
+          246,
+          348
+        ]
+      ]
+    },
+    {
+      "name": "auth_number",
+      "type": "text",
+      "review": false,
+      "reasons": [],
+      "value": "0726/CL/918",
+      "quote": "approval number 0726/CL/918",
+      "boxes": [
+        [
+          720,
+          275,
+          823,
+          289
+        ]
+      ]
+    },
+    {
+      "name": "service",
+      "type": "text",
+      "review": true,
+      "reasons": [
+        "A second reader (OCR) did not read the same text. Check the spelling."
+      ],
+      "value": "scleral contact lens fitting",
+      "quote": "visits for scleral contact lens fitting",
+      "boxes": [
+        [
+          495,
+          302,
+          697,
+          319
+        ]
+      ]
+    },
+    {
+      "name": "approved_visits",
+      "type": "integer",
+      "review": false,
+      "reasons": [],
+      "value": "4",
+      "quote": "authorized 4 visits",
+      "boxes": [
+        [
+          404,
+          303,
+          414,
+          316
+        ]
+      ]
+    },
+    {
+      "name": "start_date",
+      "type": "date",
+      "review": false,
+      "reasons": [],
+      "value": "2026-07-28",
+      "quote": "from 07/28/2026",
+      "boxes": [
+        [
+          141,
+          358,
+          231,
+          372
+        ]
+      ]
+    },
+    {
+      "name": "end_date",
+      "type": "date",
+      "review": false,
+      "reasons": [],
+      "value": "2026-10-26",
+      "quote": "through 10/26/2026",
+      "boxes": [
+        [
+          306,
+          358,
+          393,
+          372
+        ]
+      ]
+    }
+  ]
+}
