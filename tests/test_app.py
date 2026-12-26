@@ -9,7 +9,7 @@ from streamlit.testing.v1 import AppTest
 
 from doccheck.explain import locate
 from web import metrics
-from web.review import current, decide, to_csv
+from web.review import current, decide, numbers, to_csv
 
 INDEX = json.loads(Path("demo/index.json").read_text())
 FIRST = json.loads(Path("demo/invoice_chatgpt_043_gap.json").read_text())["fields"]
@@ -44,9 +44,18 @@ def test_whole_app_starts_on_the_overview(monkeypatch):
     assert "Try Live Demo" in [button.label for button in app.button]
 
 
-def test_other_pages_open_and_public_page_has_no_upload(monkeypatch):
+def test_other_pages_open(monkeypatch):
     open_page(monkeypatch, "evaluation")
-    assert not open_page(monkeypatch, "local").get("file_uploader")
+    open_page(monkeypatch, "local")
+    assert len(open_page(monkeypatch, "upload").get("file_uploader")) == 1
+
+
+def test_upload_is_in_the_menu_only_with_a_key(monkeypatch):
+    from web import pages
+    monkeypatch.setenv("GEMINI_API_KEY", "")
+    assert not pages.can_upload()
+    monkeypatch.setenv("GEMINI_API_KEY", "test")
+    assert pages.can_upload()
 
 
 def test_every_example_opens(monkeypatch):
@@ -77,13 +86,18 @@ def test_typing_a_new_value_counts_as_corrected(monkeypatch):
     assert "Corrected by you" in page_text(app) and "2026-09-03" in page_text(app)
 
 
-def test_an_accepted_value_can_be_corrected(monkeypatch):
+def test_an_accepted_value_can_be_typed_over(monkeypatch):
     app = open_page(monkeypatch, "demo")
-    key = "invoice_chatgpt_043_gap-tax"
-    app.button(key=f"{key}-edit").click().run()
-    app.text_input(key=f"{key}-value").set_value("150.00")
-    app.button(key=f"{key}-save").click().run()
+    app.text_input(key="invoice_chatgpt_043_gap-tax-value").set_value("150.00").run()
     assert "Decided by you (1)" in headings(app) and "Needs review (1)" in headings(app)
+    assert "Extracted: 152.88" in page_text(app)
+
+
+def test_numbers_match_between_page_and_fields():
+    tags = numbers(FIRST, {})
+    assert set(tags) == {item["name"] for item in FIRST if item.get("boxes")}
+    order = sorted(tags, key=lambda name: tags[name][0])
+    assert order == ["vendor_name", "invoice_date", "invoice_number", "subtotal", "tax", "total"]
 
 
 def test_decisions_stay_with_their_document(monkeypatch):

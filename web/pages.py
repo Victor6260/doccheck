@@ -20,6 +20,7 @@ from web.theme import ACCENT, GITHUB, badge, bars, icon, metrics, table, text
 
 load_dotenv()
 DEMO = Path("demo")
+SAMPLE = Path("data/docs/invoice_claude_002.pdf")
 PAGES = {}  # filled in by app.py, so that buttons can open another page
 METHODS = [("OCR and rules", m.OCR, "#94A3B8"), ("Gemini alone", m.GEMINI, "#93B4F5"),
            ("Gemini + DocCheck", m.DOCCHECK, ACCENT)]
@@ -357,36 +358,44 @@ def evaluation():
     footer()
 
 
-# ---------- Run locally ----------
+def can_upload():
+    """Reading a new document needs an API key, which only a local copy has."""
+    return bool(os.environ.get("GEMINI_API_KEY"))
+
 
 def read_upload(data, doc_type):
-    """Read one uploaded PDF. The result stays in this visitor's session and is not shared."""
+    """Read one uploaded PDF. The result stays in this browser session."""
     os.environ.setdefault("DOCCHECK_MODEL", m.MODEL)
     from doccheck import llm
     from doccheck.explain import DPI, analyse
 
-    # The PDF goes to a temporary folder that is deleted afterwards, never into the project.
+    # Uploads go to a temporary folder that is deleted afterwards, never into the project.
     with tempfile.TemporaryDirectory() as folder:
         llm.CACHE = Path(folder)
         path = Path(folder) / f"{hashlib.sha256(data).hexdigest()[:16]}.pdf"
         path.write_bytes(data)
         try:
-            _, document = analyse(path, doc_type)
+            image, document = analyse(path, doc_type)
         except SystemExit as stopped:  # llm.py stops the program when Gemini is unavailable
             raise RuntimeError(str(stopped).strip()) from None
         return sharpen(path, document, DPI)
 
 
 def upload():
-    """Only shown when the person running the app has set an API key."""
-    st.header("Review your own document", anchor=False)
+    st.title("Your Document", anchor=False)
+    text("Upload a one-page PDF, compare every field with the page, change what is wrong and export the "
+         "result.")
     st.warning("The page is sent to Google Gemini. Use made-up or public documents only, never real "
-               "patient records.", icon=":material/warning:")
+               "personal, medical or financial records.", icon=":material/warning:")
     doc_types = sorted(path.stem for path in Path("schemas").glob("*.yaml"))
-    doc_type = st.selectbox("Document type", doc_types, format_func=lambda name: nice(name).replace(
+    left, right = st.columns([35, 65], gap="medium")
+    doc_type = left.selectbox("Document type", doc_types, format_func=lambda name: nice(name).replace(
         "Prior auth", "Prior authorization letter"))
-    file = st.file_uploader("PDF (only the first page is read)", type="pdf")
+    file = right.file_uploader("PDF (only the first page is read)", type="pdf")
     if not file:
+        st.download_button("Download a sample invoice", SAMPLE.read_bytes(), "sample_invoice.pdf",
+                           "application/pdf", type="tertiary", icon=":material/download:")
+        footer()
         return
     key = f"{hashlib.sha256(file.getvalue()).hexdigest()[:12]}-{doc_type}"
     if st.session_state.get("upload", {}).get("key") != key:
@@ -395,9 +404,11 @@ def upload():
                 image, document = read_upload(file.getvalue(), doc_type)
         except Exception as error:
             st.error(f"This document could not be read. {error}")
+            footer()
             return
         st.session_state["upload"] = {"key": key, "image": image, "document": document}
     workspace(key, st.session_state["upload"]["image"], st.session_state["upload"]["document"])
+    footer()
 
 
 def local():
@@ -405,8 +416,6 @@ def local():
     text("Run DocCheck on your own computer to review your own PDFs. The public website only shows saved "
          "examples, so that nobody uploads private documents to a shared server and no visitor uses up "
          "the project's API quota.")
-    if os.environ.get("GEMINI_API_KEY"):
-        upload()
     st.header("Setup", anchor=False)
     st.markdown("**1. Get the code and install it.** Tested with Python 3.12.")
     st.code(f"git clone {GITHUB}.git\ncd doccheck\npip install -r requirements.txt", language="bash")
@@ -417,7 +426,7 @@ def local():
                 "[Google AI Studio](https://aistudio.google.com) and save it in a file named `.env` in the "
                 "project folder. Git ignores this file. Never share the key or commit it.")
     st.code("GEMINI_API_KEY=your-key", language="bash")
-    st.markdown("**4. Start the app.** The upload form appears on this page.")
+    st.markdown("**4. Start the app.** The menu now has a page called Your Document.")
     st.code("streamlit run app.py", language="bash")
     st.header("Where your document goes", anchor=False)
     text("The app runs on your computer, but the page image is sent to Google Gemini to be read. On the "

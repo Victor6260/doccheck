@@ -67,7 +67,7 @@ To read your own PDFs, create a free [Gemini API key](https://aistudio.google.co
 GEMINI_API_KEY=your-key
 ```
 
-The upload form then appears on the Run Locally page. The page image is sent to Google Gemini, so use made-up or
+A page called Your Document then appears in the menu. The page image is sent to Google Gemini, so use made-up or
 public documents only.
 
 ## Reproduce the evaluation

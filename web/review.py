@@ -58,12 +58,10 @@ def to_csv(fields, made):
 
 def save_typed(doc_id, field, key):
     decisions(doc_id)[field["name"]] = decide(field, st.session_state[key])
-    st.session_state.pop("editing", None)
 
 
 def set_status(doc_id, name, status, value):
     decisions(doc_id)[name] = {"status": status, "value": value}
-    st.session_state.pop("editing", None)
 
 
 def undo(doc_id, name):
@@ -72,15 +70,10 @@ def undo(doc_id, name):
 
 def reset(doc_id):
     decisions(doc_id).clear()
-    st.session_state.pop("editing", None)
 
 
 def select(doc_id, name):
     st.session_state["focus"] = (doc_id, name)
-
-
-def edit(target):
-    st.session_state["editing"] = target
 
 
 # ---------- Drawing ----------
@@ -95,9 +88,21 @@ def source_button(doc_id, field, key, label="Show source"):
                   on_click=select, args=(doc_id, field["name"]))
 
 
-def heading(field, status, wrong):
+def numbers(fields, made):
+    """The number of every field that has a place on the page, as a small tag in its status color."""
+    placed = sorted((field for field in fields if field.get("boxes")),
+                    key=lambda field: (field["boxes"][0][1] // 20, field["boxes"][0][0]))  # reading order
+    return {field["name"]: (n, f'<span class="dc-tag" style="background:{shade(current(field, made)[1])}">{n}</span>')
+            for n, field in enumerate(placed, 1)}
+
+
+def shade(status):
+    return ACCENT if status in PERSON else AMBER if status == "needs review" else GREEN
+
+
+def heading(field, status, wrong, number=""):
     badges = badge(status) + (" " + badge("incorrect") if field["name"] in wrong else "")
-    st.html(f'<div class="dc-row"><span class="dc-name">{escape(nice(field["name"]))}</span>'
+    st.html(f'<div class="dc-row"><span class="dc-name">{number}{escape(nice(field["name"]))}</span>'
             f"<span>{badges}</span></div>")
 
 
@@ -106,9 +111,9 @@ def typed_value(doc_id, field, key, value):
                   placeholder="Not found in the document")
 
 
-def open_card(doc_id, field, key, wrong):
+def open_card(doc_id, field, key, wrong, number):
     """A flagged field that still needs a decision."""
-    heading(field, "needs review", wrong)
+    heading(field, "needs review", wrong, number)
     typed_value(doc_id, field, key, field["value"] or "")
     for reason in field["reasons"]:
         text(reason, "dc-warning")
@@ -127,9 +132,9 @@ def open_card(doc_id, field, key, wrong):
         source_button(doc_id, field, key)
 
 
-def done_card(doc_id, field, key, value, status, wrong):
+def done_card(doc_id, field, key, value, status, wrong, number):
     """A field that a person has decided. The original value and warning stay visible."""
-    heading(field, status, wrong)
+    heading(field, status, wrong, number)
     text(value or "Empty", "dc-value")
     text(f"Extracted: {field['value'] or 'nothing'}", "dc-small")
     for reason in field["reasons"]:
@@ -140,24 +145,18 @@ def done_card(doc_id, field, key, value, status, wrong):
         source_button(doc_id, field, key)
 
 
-def accepted_row(doc_id, field, key, wrong):
-    """One compact line. The section title already says that these were accepted."""
-    if st.session_state.get("editing") == key:
-        text(nice(field["name"]), "dc-label")
-        typed_value(doc_id, field, key, field["value"] or "")
-        with st.container(horizontal=True, gap="small"):
-            st.button("Save", key=f"{key}-save", on_click=save_typed, args=(doc_id, field, f"{key}-value"))
-            st.button("Cancel", key=f"{key}-cancel", type="tertiary", on_click=edit, args=(None,))
-        return
-    note = (f'<p class="dc-small">Printed as: {escape(field["quote"])}</p>'
-            if field["quote"] and field["quote"] != field["value"] else "")
+def accepted_row(doc_id, field, key, wrong, number):
+    """A field that passed the checks. Typing another value corrects it."""
     alarm = badge("incorrect") if field["name"] in wrong else ""
-    words, buttons = st.columns([62, 38], gap="small", vertical_alignment="center")
-    words.html(f'<p class="dc-label">{escape(nice(field["name"]))}</p>'
-               f'<p class="dc-value">{escape(field["value"] or "Empty")} {alarm}</p>{note}')
-    with buttons, st.container(horizontal=True, horizontal_alignment="right", gap="small"):
+    st.html(f'<div class="dc-row"><span class="dc-label">{number}{escape(nice(field["name"]))}</span>'
+            f"{alarm}</div>")
+    with st.container(horizontal=True, gap="small", vertical_alignment="center"):
+        st.text_input(nice(field["name"]), value=field["value"] or "", key=f"{key}-value",
+                      label_visibility="collapsed", placeholder="Not found in the document",
+                      on_change=save_typed, args=(doc_id, field, f"{key}-value"))
         source_button(doc_id, field, key, "Source")
-        st.button("Edit", key=f"{key}-edit", type="tertiary", on_click=edit, args=(key,))
+    if field["quote"] and field["quote"] != field["value"]:
+        text(f"Printed as: {field['quote']}", "dc-small")
 
 
 @st.dialog("Source document", width="large")
@@ -165,23 +164,19 @@ def enlarge(picture):
     st.image(picture, width="stretch")
 
 
-def source_panel(doc_id, image, fields, made):
+def source_panel(doc_id, image, fields, made, tags):
     flagged = [field["name"] for field in fields if field["review"] and field.get("boxes")]
     focus_doc, focus = st.session_state.get("focus", (None, None))
     if focus_doc != doc_id:
         focus = flagged[0] if flagged else None
-    boxes = []
-    for field in fields:
-        status = current(field, made)[1]
-        color = ACCENT if status in PERSON else AMBER if status == "needs review" else GREEN
-        boxes.append((field.get("boxes", []), color, field["name"] == focus))
-    picture = mark(image, boxes)
+    picture = mark(image, [(field["boxes"], shade(current(field, made)[1]), field["name"] == focus,
+                            tags[field["name"]][0]) for field in fields if field.get("boxes")])
     with st.container(horizontal=True, horizontal_alignment="distribute", vertical_alignment="center"):
         st.subheader("Source document", anchor=False)
         if st.button("Enlarge", key=f"{doc_id}-enlarge", type="tertiary", icon=":material/zoom_in:"):
             enlarge(picture)
     st.image(picture, width="stretch")
-    text("Amber: needs review. Green: accepted automatically. Blue: decided by you."
+    text("The numbers match the fields. Amber: needs review. Green: accepted automatically. Blue: decided by you."
          + (f" Highlighted: {nice(focus).lower()}." if focus else ""), "dc-small")
 
 
@@ -205,15 +200,18 @@ def workspace(doc_id, image, document, wrong=()):
     """Draw the whole review. wrong: accepted fields that are known to be incorrect."""
     fields, made = document["fields"], decisions(doc_id)
     status = {field["name"]: current(field, made)[1] for field in fields}
-    single = [field for field in fields if field["type"] != "list"]
+    tags = numbers(fields, made)
+    tag = {name: html for name, (_, html) in tags.items()}
+    single = sorted((field for field in fields if field["type"] != "list"),
+                    key=lambda field: tags.get(field["name"], (len(fields),))[0])
     waiting = [field for field in single if status[field["name"]] == "needs review"]
     done = [field for field in single if status[field["name"]] in PERSON]
     accepted = [field for field in single if status[field["name"]] == "accepted"]
     counts = list(status.values())
     open_count = counts.count("needs review")
 
-    numbers, actions = st.columns([7, 3], vertical_alignment="center", gap="medium")
-    numbers.html(metrics([
+    totals, actions = st.columns([7, 3], vertical_alignment="center", gap="medium")
+    totals.html(metrics([
         (len(fields), "fields checked"),
         (counts.count("accepted"), "accepted automatically"),
         (open_count, "needs review" if open_count == 1 else "need review"),
@@ -231,29 +229,28 @@ def workspace(doc_id, image, document, wrong=()):
 
     left, right = st.columns([56, 44], gap="medium")
     with left, st.container(key="source"):
-        source_panel(doc_id, image, fields, made)
+        source_panel(doc_id, image, fields, made, tags)
     with right:
         if waiting:
             st.subheader(f"Needs review ({len(waiting)})", anchor=False)
             for field in waiting:
                 key = f"{doc_id}-{field['name']}"
                 with st.container(key=f"card-{key}"):
-                    open_card(doc_id, field, key, wrong)
+                    open_card(doc_id, field, key, wrong, tag.get(field["name"], ""))
         if done:
             st.subheader(f"Decided by you ({len(done)})", anchor=False)
             for field in done:
                 key = f"{doc_id}-{field['name']}"
                 with st.container(key=f"card-{key}"):
-                    done_card(doc_id, field, key, *current(field, made), wrong)
+                    done_card(doc_id, field, key, *current(field, made), wrong, tag.get(field["name"], ""))
         if accepted:
-            flagged = any(field["review"] for field in single)
-            with st.expander(f"Accepted automatically ({len(accepted)})", expanded=not flagged,
+            with st.expander(f"Accepted automatically ({len(accepted)})", expanded=True,
                              key=f"{doc_id}-accepted"):
-                text("These passed the checks. That does not prove they are correct.", "dc-small")
+                text("These passed the checks. That does not prove they are correct. Type to change a value.", "dc-small")
                 for field in accepted:
                     key = f"{doc_id}-{field['name']}"
-                    with st.container(key=f"line-{key}"):
-                        accepted_row(doc_id, field, key, wrong)
+                    with st.container(key=f"line-{key}", gap="xsmall"):
+                        accepted_row(doc_id, field, key, wrong, tag.get(field["name"], ""))
 
     tables = [field for field in fields if field["type"] == "list"]
     if tables:

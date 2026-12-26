@@ -1,6 +1,6 @@
 """Document pictures: sharp rendering, evidence boxes and cropping."""
 import pypdfium2 as pdfium
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageFont, ImageStat
 
 SHARP_DPI = 200
 
@@ -25,14 +25,36 @@ def text_area(image):
             min(image.width, right + margin), min(image.height, bottom + margin))
 
 
+def tag_place(gray, box, size, taken):
+    """Where the number of a box covers the least text: right, left, above or below."""
+    left, top, right, bottom = box
+    middle = (top + bottom - size) // 2
+    places = [(right, middle), (right + size + size // 4, middle), (left - size, middle),
+              (right - size, top - size), (left, bottom)]
+
+    def covered(place):
+        area = (*place, place[0] + size, place[1] + size)
+        clash = any(area[0] < t[2] and t[0] < area[2] and area[1] < t[3] and t[1] < area[3] for t in taken)
+        return 1000 * clash + 255 - ImageStat.Stat(gray.crop(area)).mean[0]
+    return min(places, key=covered)
+
+
 def mark(image, boxes):
-    """Outline the evidence. boxes: (list of boxes, hex color, is this the selected field)."""
+    """Outline and number the evidence. boxes: (list of boxes, hex color, is it selected, number)."""
     page = image.convert("RGB")
     draw = ImageDraw.Draw(page, "RGBA")
-    pad, line = page.width // 240, max(2, page.width // 700)
-    for field_boxes, color, selected in sorted(boxes, key=lambda item: item[2]):
+    gray = image.convert("L")
+    pad, line, size = page.width // 240, max(2, page.width // 700), page.width // 42
+    font, taken = ImageFont.load_default(size * 0.78), []
+    for field_boxes, color, selected, number in sorted(boxes, key=lambda item: item[2]):
         rgb = tuple(int(color[i:i + 2], 16) for i in (1, 3, 5))
         for left, top, right, bottom in field_boxes:
             draw.rectangle([left - pad, top - pad, right + pad, bottom + pad], outline=rgb,
                            width=line * 2 if selected else line, fill=(*rgb, 50) if selected else None)
+        if field_boxes:
+            box = field_boxes[0]
+            x, y = tag_place(gray, (box[0] - pad, box[1] - pad, box[2] + pad, box[3] + pad), size, taken)
+            taken.append((x, y, x + size, y + size))
+            draw.rectangle(taken[-1], fill=rgb)
+            draw.text((x + size / 2, y + size / 2), str(number), fill="white", font=font, anchor="mm")
     return page.crop(text_area(image))

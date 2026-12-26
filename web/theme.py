@@ -35,6 +35,8 @@ STYLE = f"""<style>
 .dc-text {{font-size: 16px; line-height: 1.6; color: {SECONDARY}; margin: 0; max-width: 46em;}}
 .dc-small {{font-size: 14px; line-height: 1.5; color: {MUTED}; margin: 0;}}
 .dc-label {{font-size: 13px; font-weight: 600; color: {MUTED}; margin: 0 0 4px;}}
+.dc-tag {{display: inline-block; min-width: 20px; margin-right: 8px; border-radius: 4px; color: #FFFFFF;
+  font-size: 12px; font-weight: 600; line-height: 20px; text-align: center;}}
 .dc-badge {{display: inline-block; font-size: 12.5px; font-weight: 600; line-height: 1;
   padding: 5px 8px; border-radius: 6px; white-space: nowrap;}}
 .dc-row {{display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;}}
