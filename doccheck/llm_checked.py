@@ -8,7 +8,7 @@ from collections import Counter
 import yaml
 from pydantic import ValidationError
 
-from doccheck.checks import failed_checks, is_supported
+from doccheck.checks import dates_in, failed_checks, is_supported
 from doccheck.llm import MODEL, ask, report  # noqa: F401  (evaluate.py uses these)
 from doccheck.llm_simple import describe
 from doccheck.schema import load_schema
@@ -58,6 +58,8 @@ def verify(reply, config, model):
         else:
             answer = answer if isinstance(answer, dict) else {}
             value, quotes[name] = answer.get("value"), answer.get("quote")
+            if spec["type"] == "date" and value:  # accept 12/08/2025 as well as 2025-12-08
+                value = next(iter(dates_in(str(value))), value)
         try:
             record[name] = getattr(model.model_validate({name: value}), name)
         except ValidationError:

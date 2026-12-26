@@ -8,6 +8,7 @@ DATE_PATTERN = r"\d{4}-\d{2}-\d{2}|\d{1,2}/\d{1,2}/\d{4}|[A-Za-z]+ \d{1,2}, \d{4
 
 
 def dates_in(text):
+    text = " ".join(text.split())  # a date can be split over two lines
     found = set()
     for match in re.findall(DATE_PATTERN, text):
         for date_format in DATE_FORMATS:
@@ -34,6 +35,17 @@ def is_supported(value, quote):
     def simple(text):
         return " ".join(str(text).lower().split())
     return simple(value) in simple(quote)
+
+
+def confirmed_by_rows(record, checks):
+    """Amounts that equal the sum of the table rows. Arithmetic is better proof than a label."""
+    confirmed = set()
+    for check in checks:
+        if check["rule"] == "list_sum":
+            values = [row[check["column"]] for row in record.get(check["list"]) or []]
+            if values and None not in values and sum(values) == record[check["total"]]:
+                confirmed.add(check["total"])
+    return confirmed
 
 
 def failed_checks(record, checks):

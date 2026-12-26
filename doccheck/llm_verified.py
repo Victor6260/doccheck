@@ -2,13 +2,17 @@
 
 label:    a second question, without the image, asks whether the printed label really
           means this field. It stops an estimate number from passing as an invoice number.
-spelling: classic OCR reads names and IDs again. If it reads something else, a person looks.
+spelling: classic OCR reads names and IDs again.
+
+A doubtful value is not deleted. It stays as a suggestion that a person has to confirm.
+The first try deleted it, and that threw away many correct values with unusual labels.
 """
 import re
 
 import yaml
 
 from doccheck.baseline import read_text
+from doccheck.checks import confirmed_by_rows
 from doccheck.llm import MODEL, ask, report  # noqa: F401  (evaluate.py uses these)
 from doccheck.llm_checked import RULES, reply_format, verify
 from doccheck.llm_simple import describe
@@ -80,8 +84,7 @@ def extract(pdf_path, doc_type):
     record = verify(sources, config, load_schema(path))
 
     review = set(record["_review"]) | unconfirmed_spelling(pdf_path, fields, record)
-    for name in wrong_labels(pdf_path, doc_type, fields, reply):
-        record[name] = None  # better empty and checked by a person than quietly wrong
-        review.add(name)
+    review |= (wrong_labels(pdf_path, doc_type, fields, reply)
+               - confirmed_by_rows(record, config.get("checks", [])))
     record["_review"] = sorted(review)
     return record

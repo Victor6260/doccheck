@@ -104,9 +104,12 @@ def main():
     # An error is only dangerous if nobody is told to look at it.
     errors = [r for r in results if r["result"] != "correct"]
     flagged = [r for r in results if r["review"]]
-    caught = sum(bool(r["review"]) for r in errors)
-    print(f"Sent to a person: {len(flagged)} of {len(results)} fields. "
-          f"Errors: {len(errors)}, of which flagged: {caught}, silent: {len(errors) - caught}.")
+    silent = [r for r in errors if not r["review"]]
+    automatic = len(results) - len(flagged)
+    print(f"Sent to a person: {len(flagged)} of {len(results)} fields ({len(flagged) / len(results):.0%}).")
+    print(f"Accepted without review: {automatic}, of which correct: {1 - len(silent) / automatic:.1%}.")
+    print(f"Silent errors: {len(silent)} of {len(errors)}, "
+          f"including {sum(r['result'] == 'fabricated' for r in silent)} made-up values.")
     if args.limit:
         print("Trial run, so no results file was saved.")
         return

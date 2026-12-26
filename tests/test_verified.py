@@ -39,12 +39,24 @@ def test_good_document_needs_no_review(monkeypatch):
 def test_estimate_number_is_not_an_invoice_number(monkeypatch):
     wrong = {"invoice_number": field("Estimate No.", "Estimate No. 5498", "5498")}
     record, _ = run(monkeypatch, wrong, {"invoice_number": "other"})
-    assert record["invoice_number"] is None and "invoice_number" in record["_review"]
+    assert record["invoice_number"] == "5498" and "invoice_number" in record["_review"]
 
 
-def test_value_without_label_is_removed(monkeypatch):
+def test_value_without_label_is_flagged(monkeypatch):
     record, asked = run(monkeypatch, {"total": field(None, "$84.00", 84)}, {})
-    assert record["total"] is None and "- total" not in asked[0]
+    assert "total" in record["_review"] and "- total" not in asked[0]
+
+
+def test_unusual_label_is_fine_if_the_rows_add_up(monkeypatch):
+    unusual = {"subtotal": field("Tuition", "Tuition $84.00", 84)}
+    record, _ = run(monkeypatch, unusual, {"subtotal": "other"})
+    assert record["_review"] == []
+
+
+def test_date_split_over_two_lines_is_understood(monkeypatch):
+    dates = {"invoice_date": field("Date", "Date: September 14,\n2026", "09/14/2026")}
+    record, _ = run(monkeypatch, dates, {})
+    assert str(record["invoice_date"]) == "2026-09-14" and record["_review"] == []
 
 
 def test_misread_name_is_flagged_but_kept(monkeypatch):
