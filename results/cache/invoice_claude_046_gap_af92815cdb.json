@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Osgood Fen Pest Control\",\n  \"invoice_number\": \"00918-Q2\",\n  \"invoice_date\": \"2026-08-05\",\n  \"subtotal\": 217.00,\n  \"tax\": 15.19,\n  \"total\": 232.19,\n  \"line_items\": [\n    {\n      \"description\": \"Quarterly exterior treatment\",\n      \"quantity\": 1,\n      \"unit_price\": 129.00,\n      \"amount\": 129.00\n    },\n    {\n      \"description\": \"Rodent bait station, serviced\",\n      \"quantity\": 8,\n      \"unit_price\": 11.00,\n      \"amount\": 88.00\n    }\n  ]\n}",
+  "api_seconds": 3.71,
+  "input_tokens": 1264,
+  "output_tokens": 208
+}

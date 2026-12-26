@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Meridian Tack and Feed\",\n  \"invoice_number\": \"MTF-5-1734\",\n  \"invoice_date\": \"2026-05-04\",\n  \"subtotal\": 1435.57,\n  \"tax\": 57.42,\n  \"total\": 1492.99,\n  \"line_items\": [\n    {\n      \"description\": \"Sweet feed, 50 lb bag\",\n      \"quantity\": 20,\n      \"unit_price\": 18.75,\n      \"amount\": 375.00\n    },\n    {\n      \"description\": \"Timothy hay, square bale\",\n      \"quantity\": 60,\n      \"unit_price\": 9.25,\n      \"amount\": 555.00\n    },\n    {\n      \"description\": \"Mineral block, 40 lb\",\n      \"quantity\": 4,\n      \"unit_price\": 13.60,\n      \"amount\": 54.40\n    },\n    {\n      \"description\": \"Nylon halter, full size, red\",\n      \"quantity\": 3,\n      \"unit_price\": 15.99,\n      \"amount\": 47.97\n    },\n    {\n      \"description\": \"Fly spray, 32 oz\",\n      \"quantity\": 6,\n      \"unit_price\": 22.45,\n      \"amount\": 134.70\n    },\n    {\n      \"description\": \"Rubber feed pan, 8 qt\",\n      \"quantity\": 5,\n      \"unit_price\": 10.80,\n      \"amount\": 54.00\n    },\n    {\n      \"description\": \"Pine shavings, 8 cu ft bale\",\n      \"quantity\": 30,\n      \"unit_price\": 7.15,\n      \"amount\": 214.50\n    }\n  ]\n}",
+  "api_seconds": 3.28,
+  "input_tokens": 1264,
+  "output_tokens": 483
+}

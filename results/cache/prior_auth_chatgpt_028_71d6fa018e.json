@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Rhys Covehall\",\n  \"member_id\": \"LBH-7420190\",\n  \"auth_number\": \"NCS/90128-A\",\n  \"service\": \"nerve conduction testing\",\n  \"approved_visits\": 1,\n  \"start_date\": \"2025-12-15\",\n  \"end_date\": \"2026-02-13\"\n}",
+  "api_seconds": 1.53,
+  "input_tokens": 1215,
+  "output_tokens": 113
+}

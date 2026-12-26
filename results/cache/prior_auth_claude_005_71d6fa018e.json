@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Opal Wickenshire\",\n  \"member_id\": \"JCHP-K-10447\",\n  \"auth_number\": \"JB-55-2093\",\n  \"service\": \"Pediatric feeding therapy\",\n  \"approved_visits\": 11,\n  \"start_date\": \"2025-11-10\",\n  \"end_date\": \"2026-02-09\"\n}",
+  "api_seconds": 5.05,
+  "input_tokens": 1215,
+  "output_tokens": 114
+}

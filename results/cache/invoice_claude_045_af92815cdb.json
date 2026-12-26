@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Castellane Ridge Steel Fabricators\",\n  \"invoice_number\": \"CRSF-7-20814\",\n  \"invoice_date\": \"2025-03-26\",\n  \"subtotal\": 6196.20,\n  \"tax\": 433.73,\n  \"total\": 6629.93,\n  \"line_items\": [\n    {\n      \"description\": \"Wide flange beam, W8x31, cut to 18 ft\",\n      \"quantity\": 8,\n      \"unit_price\": 612.40,\n      \"amount\": 4899.20\n    },\n    {\n      \"description\": \"Base plate, 1/2 in., 12 x 12, four holes\",\n      \"quantity\": 16,\n      \"unit_price\": 38.75,\n      \"amount\": 620.00\n    },\n    {\n      \"description\": \"Shop primer, gray, per beam\",\n      \"quantity\": 8,\n      \"unit_price\": 44.00,\n      \"amount\": 352.00\n    },\n    {\n      \"description\": \"Certified weld inspection\",\n      \"quantity\": 1,\n      \"unit_price\": 325.00,\n      \"amount\": 325.00\n    }\n  ]\n}",
+  "api_seconds": 1.84,
+  "input_tokens": 1264,
+  "output_tokens": 347
+}

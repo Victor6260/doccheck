@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Linnea Corbushley\",\n  \"member_id\": \"OV1190036628\",\n  \"auth_number\": \"UM-552097\",\n  \"service\": \"Outpatient dialysis\",\n  \"approved_visits\": 39,\n  \"start_date\": null,\n  \"end_date\": \"2025-07-13\"\n}",
+  "api_seconds": 3.33,
+  "input_tokens": 1215,
+  "output_tokens": 103
+}

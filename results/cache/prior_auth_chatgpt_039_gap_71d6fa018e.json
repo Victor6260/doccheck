@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Emmett Valecrest\",\n  \"member_id\": \"FGH/566302\",\n  \"auth_number\": \"SLP-0772-6\",\n  \"service\": \"sleep apnea equipment fitting and instruction\",\n  \"approved_visits\": null,\n  \"start_date\": \"2026-10-06\",\n  \"end_date\": \"2026-11-06\"\n}",
+  "api_seconds": 3.19,
+  "input_tokens": 1215,
+  "output_tokens": 112
+}

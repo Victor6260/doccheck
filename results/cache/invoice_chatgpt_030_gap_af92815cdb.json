@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Lintelbud Stone Repair\",\n  \"invoice_number\": \"LBR-9-2605\",\n  \"invoice_date\": \"2026-05-27\",\n  \"subtotal\": 3529.20,\n  \"tax\": 194.11,\n  \"total\": null,\n  \"line_items\": [\n    {\n      \"description\": \"Repoint limestone joints, per linear foot\",\n      \"quantity\": 148,\n      \"unit_price\": 16.90,\n      \"amount\": 2501.20\n    },\n    {\n      \"description\": \"Carve matching sill end block\",\n      \"quantity\": 2,\n      \"unit_price\": 325.00,\n      \"amount\": 650.00\n    },\n    {\n      \"description\": \"Rolling scaffold rental, per day\",\n      \"quantity\": 4,\n      \"unit_price\": 56.50,\n      \"amount\": 226.00\n    },\n    {\n      \"description\": \"Protective window covering\",\n      \"quantity\": 8,\n      \"unit_price\": 19.00,\n      \"amount\": 152.00\n    }\n  ]\n}",
+  "api_seconds": 2.57,
+  "input_tokens": 1235,
+  "output_tokens": 316
+}

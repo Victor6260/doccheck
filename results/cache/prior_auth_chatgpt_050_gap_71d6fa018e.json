@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Selma Flintgrove\",\n  \"member_id\": \"OBI 094 287 11\",\n  \"auth_number\": \"OBC-FT-0006\",\n  \"service\": \"family counseling\",\n  \"approved_visits\": 10,\n  \"start_date\": \"2026-08-24\",\n  \"end_date\": null\n}",
+  "api_seconds": 1.37,
+  "input_tokens": 1223,
+  "output_tokens": 102
+}

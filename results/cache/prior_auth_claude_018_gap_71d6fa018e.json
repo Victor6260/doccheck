@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Thandiwe Brackenbury-Lowe\",\n  \"member_id\": \"ALC-000-7316\",\n  \"auth_number\": \"AMB-PA-25-0903\",\n  \"service\": \"PET scan, whole body\",\n  \"approved_visits\": 1,\n  \"start_date\": \"2025-09-08\",\n  \"end_date\": null\n}",
+  "api_seconds": 1.61,
+  "input_tokens": 1215,
+  "output_tokens": 110
+}

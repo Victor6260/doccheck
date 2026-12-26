@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Ebenezer Quaintrell\",\n  \"member_id\": \"PF-7726-110\",\n  \"auth_number\": \"PBT-E-90417\",\n  \"service\": \"Ultrasound-guided shoulder injection\",\n  \"approved_visits\": null,\n  \"start_date\": \"2026-04-20\",\n  \"end_date\": \"2026-06-19\"\n}",
+  "api_seconds": 3.02,
+  "input_tokens": 1186,
+  "output_tokens": 116
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Glyphmere\",\n  \"invoice_number\": \"G-0316.26.02\",\n  \"invoice_date\": \"2026-03-16\",\n  \"subtotal\": 1385.00,\n  \"tax\": 0.00,\n  \"total\": 1385.00,\n  \"line_items\": [\n    {\n      \"description\": \"Desktop typeface license for editorial team, per user\",\n      \"quantity\": 9,\n      \"unit_price\": 65.00,\n      \"amount\": 585.00\n    },\n    {\n      \"description\": \"Annual web font license for one domain\",\n      \"quantity\": 1,\n      \"unit_price\": 320.00,\n      \"amount\": 320.00\n    },\n    {\n      \"description\": \"Custom tabular numeral set\",\n      \"quantity\": 1,\n      \"unit_price\": 480.00,\n      \"amount\": 480.00\n    }\n  ]\n}",
+  "api_seconds": 1.62,
+  "input_tokens": 1264,
+  "output_tokens": 269
+}

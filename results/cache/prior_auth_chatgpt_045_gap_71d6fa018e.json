@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Soren Tibberly\",\n  \"member_id\": \"C7-84-99213\",\n  \"auth_number\": \"26US008047\",\n  \"service\": \"abdominal ultrasound\",\n  \"approved_visits\": 1,\n  \"start_date\": \"2026-02-20\",\n  \"end_date\": null\n}",
+  "api_seconds": 4.89,
+  "input_tokens": 1215,
+  "output_tokens": 100
+}

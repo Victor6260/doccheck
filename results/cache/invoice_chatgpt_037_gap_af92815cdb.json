@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Sprucetide Window Fittings\",\n  \"invoice_number\": \"W-10284-03\",\n  \"invoice_date\": \"2025-03-28\",\n  \"subtotal\": 806.70,\n  \"tax\": 74.62,\n  \"total\": null,\n  \"line_items\": [\n    {\n      \"description\": \"Brushed brass sash lock\",\n      \"quantity\": 18,\n      \"unit_price\": 13.95,\n      \"amount\": 251.10\n    },\n    {\n      \"description\": \"Matching sash lift, pair\",\n      \"quantity\": 18,\n      \"unit_price\": 9.60,\n      \"amount\": 172.80\n    },\n    {\n      \"description\": \"Braided cotton sash cord, 100 foot hank\",\n      \"quantity\": 3,\n      \"unit_price\": 24.20,\n      \"amount\": 72.60\n    },\n    {\n      \"description\": \"Recessed pulley, 2 inch\",\n      \"quantity\": 36,\n      \"unit_price\": 7.85,\n      \"amount\": 282.60\n    },\n    {\n      \"description\": \"Slotted brass screws, box of 50\",\n      \"quantity\": 4,\n      \"unit_price\": 6.90,\n      \"amount\": 27.60\n    }\n  ]\n}",
+  "api_seconds": 1.83,
+  "input_tokens": 1264,
+  "output_tokens": 373
+}

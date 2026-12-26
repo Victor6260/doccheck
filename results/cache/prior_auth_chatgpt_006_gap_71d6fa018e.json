@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Theo Kintarrow\",\n  \"member_id\": \"FC-078915-D\",\n  \"auth_number\": null,\n  \"service\": \"center-based behavioral therapy\",\n  \"approved_visits\": 60,\n  \"start_date\": \"2026-01-05\",\n  \"end_date\": \"2026-06-30\"\n}",
+  "api_seconds": 3.9,
+  "input_tokens": 1215,
+  "output_tokens": 106
+}

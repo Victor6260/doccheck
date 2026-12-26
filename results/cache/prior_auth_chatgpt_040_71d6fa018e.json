@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Ari Sablewick\",\n  \"member_id\": \"SPM-88407\",\n  \"auth_number\": \"OP/862074\",\n  \"service\": \"retinal imaging\",\n  \"approved_visits\": 2,\n  \"start_date\": \"2025-09-16\",\n  \"end_date\": null\n}",
+  "api_seconds": 4.1,
+  "input_tokens": 1215,
+  "output_tokens": 97
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Saffron Ladder Yoga Studio\",\n  \"invoice_number\": \"SL-2026-019\",\n  \"invoice_date\": \"2026-03-01\",\n  \"subtotal\": 880.00,\n  \"tax\": 0.00,\n  \"total\": 880.00,\n  \"line_items\": [\n    {\n      \"description\": \"Workplace yoga class, 45 minutes, onsite\",\n      \"quantity\": 8,\n      \"unit_price\": 110.00,\n      \"amount\": 880.00\n    }\n  ]\n}",
+  "api_seconds": 5.59,
+  "input_tokens": 1264,
+  "output_tokens": 163
+}

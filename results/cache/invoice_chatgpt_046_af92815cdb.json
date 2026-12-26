@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Pearlnotch Veterinary Dental Supply\",\n  \"invoice_number\": \"PVDS-388201\",\n  \"invoice_date\": \"2025-07-21\",\n  \"subtotal\": 641.05,\n  \"tax\": 33.66,\n  \"total\": 674.71,\n  \"line_items\": [\n    {\n      \"description\": \"Canine dental model with removable teeth\",\n      \"quantity\": 2,\n      \"unit_price\": 128.75,\n      \"amount\": 257.50\n    },\n    {\n      \"description\": \"Double ended dental mirror\",\n      \"quantity\": 6,\n      \"unit_price\": 14.20,\n      \"amount\": 85.20\n    },\n    {\n      \"description\": \"Stainless instrument tray\",\n      \"quantity\": 4,\n      \"unit_price\": 25.80,\n      \"amount\": 103.20\n    },\n    {\n      \"description\": \"Color coding rings, pack of 50\",\n      \"quantity\": 3,\n      \"unit_price\": 5.60,\n      \"amount\": 16.80\n    },\n    {\n      \"description\": \"Polishing cups, box of 100\",\n      \"quantity\": 5,\n      \"unit_price\": 18.95,\n      \"amount\": 94.75\n    },\n    {\n      \"description\": \"Disposable bibs, pack of 125\",\n      \"quantity\": 8,\n      \"unit_price\": 10.45,\n      \"amount\": 83.60\n    }\n  ]\n}",
+  "api_seconds": 4.01,
+  "input_tokens": 1264,
+  "output_tokens": 425
+}

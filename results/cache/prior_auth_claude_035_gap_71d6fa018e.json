@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Eudora Hatherstone\",\n  \"member_id\": \"WSA9034417A\",\n  \"auth_number\": \"4478120-06\",\n  \"service\": \"Pulmonary rehabilitation\",\n  \"approved_visits\": 24,\n  \"start_date\": null,\n  \"end_date\": \"2025-12-08\"\n}",
+  "api_seconds": 1.83,
+  "input_tokens": 1215,
+  "output_tokens": 106
+}

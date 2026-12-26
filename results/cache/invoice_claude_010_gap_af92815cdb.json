@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Nettlecombe Uniform and Linen\",\n  \"invoice_number\": \"R12-4490781\",\n  \"invoice_date\": \"2025-11-21\",\n  \"subtotal\": 181.40,\n  \"tax\": 12.24,\n  \"total\": 193.64,\n  \"line_items\": [\n    {\n      \"description\": \"Chef coat, white, weekly rental\",\n      \"quantity\": 22,\n      \"unit_price\": 1.95,\n      \"amount\": 42.90\n    },\n    {\n      \"description\": \"Bib apron, black, weekly rental\",\n      \"quantity\": 40,\n      \"unit_price\": 0.85,\n      \"amount\": 34.00\n    },\n    {\n      \"description\": \"Bar towel, weekly rental\",\n      \"quantity\": 150,\n      \"unit_price\": 0.22,\n      \"amount\": 33.00\n    },\n    {\n      \"description\": \"Floor mat, 4 x 6 ft, weekly rental\",\n      \"quantity\": 5,\n      \"unit_price\": 6.40,\n      \"amount\": 32.00\n    },\n    {\n      \"description\": \"Lost garment replacement\",\n      \"quantity\": 1,\n      \"unit_price\": 27.50,\n      \"amount\": 27.50\n    },\n    {\n      \"description\": \"Route service charge\",\n      \"quantity\": 1,\n      \"unit_price\": 12.00,\n      \"amount\": 12.00\n    }\n  ]\n}",
+  "api_seconds": 2.17,
+  "input_tokens": 1264,
+  "output_tokens": 420
+}

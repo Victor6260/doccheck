@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Chimeburrow Audio Description\",\n  \"invoice_number\": null,\n  \"invoice_date\": \"2026-06-26\",\n  \"subtotal\": 1573.00,\n  \"tax\": null,\n  \"total\": 1573.00,\n  \"line_items\": [\n    {\n      \"description\": \"Write descriptive narration, per finished minute\",\n      \"quantity\": 48,\n      \"unit_price\": 18.50,\n      \"amount\": 888.00\n    },\n    {\n      \"description\": \"Narration recording session\",\n      \"quantity\": 1,\n      \"unit_price\": 425.00,\n      \"amount\": 425.00\n    },\n    {\n      \"description\": \"Mix narration into stereo master\",\n      \"quantity\": 1,\n      \"unit_price\": 260.00,\n      \"amount\": 260.00\n    }\n  ]\n}",
+  "api_seconds": 5.26,
+  "input_tokens": 1264,
+  "output_tokens": 253
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": null,\n  \"member_id\": \"JHS/0182/455\",\n  \"auth_number\": \"2026-EN-00277\",\n  \"service\": \"insulin pump training\",\n  \"approved_visits\": 3,\n  \"start_date\": \"2026-02-26\",\n  \"end_date\": null\n}",
+  "api_seconds": 1.54,
+  "input_tokens": 1215,
+  "output_tokens": 100
+}

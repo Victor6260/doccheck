@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Tessa Oakenby\",\n  \"member_id\": \"KM8R42Q-02\",\n  \"auth_number\": null,\n  \"service\": \"speech sound therapy\",\n  \"approved_visits\": 16,\n  \"start_date\": \"2026-01-12\",\n  \"end_date\": \"2026-04-30\"\n}",
+  "api_seconds": 4.85,
+  "input_tokens": 1215,
+  "output_tokens": 103
+}

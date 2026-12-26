@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Whistleford Pet Shuttle\",\n  \"invoice_number\": \"TRP#25148\",\n  \"invoice_date\": \"2025-05-28\",\n  \"subtotal\": 271.50,\n  \"tax\": 8.15,\n  \"total\": 279.65,\n  \"line_items\": [\n    {\n      \"description\": \"Shelter to foster center shuttle, one way\",\n      \"quantity\": 3,\n      \"unit_price\": 58.00,\n      \"amount\": 174.00\n    },\n    {\n      \"description\": \"Large travel crate rental, per trip\",\n      \"quantity\": 6,\n      \"unit_price\": 8.75,\n      \"amount\": 52.50\n    },\n    {\n      \"description\": \"Waiting time, per 15 minutes\",\n      \"quantity\": 5,\n      \"unit_price\": 9.00,\n      \"amount\": 45.00\n    }\n  ]\n}",
+  "api_seconds": 2.2,
+  "input_tokens": 1242,
+  "output_tokens": 263
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Hollis Farrowdene\",\n  \"member_id\": \"CWN4417-02\",\n  \"auth_number\": \"CAL-880-6172\",\n  \"service\": \"Prosthetic limb training\",\n  \"approved_visits\": 22,\n  \"start_date\": \"2025-08-04\",\n  \"end_date\": \"2026-02-03\"\n}",
+  "api_seconds": 1.27,
+  "input_tokens": 1223,
+  "output_tokens": 116
+}

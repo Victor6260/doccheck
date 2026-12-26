@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Frostlatch Commercial Refrigeration\",\n  \"invoice_number\": \"FC-26-9832-A\",\n  \"invoice_date\": \"2026-12-14\",\n  \"subtotal\": 743.05,\n  \"tax\": 65.95,\n  \"total\": null,\n  \"line_items\": [\n    {\n      \"description\": \"After-hours walk-in cooler service call\",\n      \"quantity\": 1,\n      \"unit_price\": 165.00,\n      \"amount\": 165.00\n    },\n    {\n      \"description\": \"Evaporator fan motor, 115 volt\",\n      \"quantity\": 1,\n      \"unit_price\": 218.65,\n      \"amount\": 218.65\n    },\n    {\n      \"description\": \"Fan blade, 8 inch\",\n      \"quantity\": 1,\n      \"unit_price\": 31.90,\n      \"amount\": 31.90\n    },\n    {\n      \"description\": \"Insulated wire connector\",\n      \"quantity\": 6,\n      \"unit_price\": 0.85,\n      \"amount\": 5.10\n    },\n    {\n      \"description\": \"Installation labor, per hour\",\n      \"quantity\": 2,\n      \"unit_price\": 98.00,\n      \"amount\": 196.00\n    },\n    {\n      \"description\": \"Condenser coil cleaning\",\n      \"quantity\": 1,\n      \"unit_price\": 46.50,\n      \"amount\": 46.50\n    },\n    {\n      \"description\": \"Door gasket, cut to length\",\n      \"quantity\": 2,\n      \"unit_price\": 39.95,\n      \"amount\": 79.90\n    }\n  ]\n}",
+  "api_seconds": 3.34,
+  "input_tokens": 1264,
+  "output_tokens": 471
+}

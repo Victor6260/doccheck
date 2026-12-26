@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Keira Mossling\",\n  \"member_id\": \"WM 625 0407\",\n  \"auth_number\": \"EQT-5018-26\",\n  \"service\": \"power wheelchair operation training\",\n  \"approved_visits\": 4,\n  \"start_date\": \"2026-08-04\",\n  \"end_date\": null\n}",
+  "api_seconds": 2.88,
+  "input_tokens": 1215,
+  "output_tokens": 102
+}

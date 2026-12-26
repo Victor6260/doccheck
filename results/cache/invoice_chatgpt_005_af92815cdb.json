@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Velloraft Aerial Surveys\",\n  \"invoice_number\": null,\n  \"invoice_date\": \"2025-03-12\",\n  \"subtotal\": 2450.00,\n  \"tax\": 0.00,\n  \"total\": 2450.00,\n  \"line_items\": [\n    {\n      \"description\": \"Aerial contour survey of west retention basin\",\n      \"quantity\": 1,\n      \"unit_price\": 2450.00,\n      \"amount\": 2450.00\n    }\n  ]\n}",
+  "api_seconds": 1.83,
+  "input_tokens": 1264,
+  "output_tokens": 154
+}

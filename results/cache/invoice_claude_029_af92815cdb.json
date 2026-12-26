@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Quellmark Cloud Backup\",\n  \"invoice_number\": \"QCB-2025-02-90316\",\n  \"invoice_date\": \"2025-02-28\",\n  \"subtotal\": 321.00,\n  \"tax\": 26.48,\n  \"total\": 347.48,\n  \"line_items\": [\n    {\n      \"description\": \"Business backup plan, monthly, per seat\",\n      \"quantity\": 35,\n      \"unit_price\": 7.00,\n      \"amount\": 245.00\n    },\n    {\n      \"description\": \"Extra storage, 1 TB block\",\n      \"quantity\": 4,\n      \"unit_price\": 19.00,\n      \"amount\": 76.00\n    }\n  ]\n}",
+  "api_seconds": 2.07,
+  "input_tokens": 1242,
+  "output_tokens": 219
+}

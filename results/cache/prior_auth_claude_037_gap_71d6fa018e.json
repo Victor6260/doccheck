@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Saoirse Pemberwick\",\n  \"member_id\": null,\n  \"auth_number\": \"IG25-REF-5583\",\n  \"service\": \"Infusion therapy at home\",\n  \"approved_visits\": 12,\n  \"start_date\": \"2025-07-21\",\n  \"end_date\": \"2025-10-20\"\n}",
+  "api_seconds": 1.15,
+  "input_tokens": 1186,
+  "output_tokens": 106
+}

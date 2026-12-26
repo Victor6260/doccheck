@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Pebblewisp Soapmaking Supplies\",\n  \"invoice_number\": null,\n  \"invoice_date\": \"2026-07-06\",\n  \"subtotal\": 509.75,\n  \"tax\": 44.60,\n  \"total\": 554.35,\n  \"line_items\": [\n    {\n      \"description\": \"Unscented glycerin soap base, 10 pound block\",\n      \"quantity\": 5,\n      \"unit_price\": 34.80,\n      \"amount\": 174.00\n    },\n    {\n      \"description\": \"Silicone loaf mold with wooden cradle\",\n      \"quantity\": 4,\n      \"unit_price\": 29.95,\n      \"amount\": 119.80\n    },\n    {\n      \"description\": \"Crinkle cut soap blade\",\n      \"quantity\": 2,\n      \"unit_price\": 8.50,\n      \"amount\": 17.00\n    },\n    {\n      \"description\": \"Dried lavender buds, 8 ounce pouch\",\n      \"quantity\": 3,\n      \"unit_price\": 12.85,\n      \"amount\": 38.55\n    },\n    {\n      \"description\": \"Ground oatmeal, 1 pound bag\",\n      \"quantity\": 2,\n      \"unit_price\": 6.45,\n      \"amount\": 12.90\n    },\n    {\n      \"description\": \"Kraft paper soap sleeve\",\n      \"quantity\": 400,\n      \"unit_price\": 0.16,\n      \"amount\": 64.00\n    },\n    {\n      \"description\": \"Round seal labels, roll of 250\",\n      \"quantity\": 2,\n      \"unit_price\": 7.25,\n      \"amount\": 14.50\n    },\n    {\n      \"description\": \"Slatted curing rack\",\n      \"quantity\": 3,\n      \"unit_price\": 23.00,\n      \"amount\": 69.00\n    }\n  ]\n}",
+  "api_seconds": 2.31,
+  "input_tokens": 1242,
+  "output_tokens": 523
+}

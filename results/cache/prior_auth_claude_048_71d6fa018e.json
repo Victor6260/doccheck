@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Emeka Rushbourne\",\n  \"member_id\": null,\n  \"auth_number\": \"TV-2026-55-81\",\n  \"service\": \"Transcranial magnetic stimulation\",\n  \"approved_visits\": 32,\n  \"start_date\": \"2026-02-16\",\n  \"end_date\": \"2026-05-15\"\n}",
+  "api_seconds": 2.35,
+  "input_tokens": 1215,
+  "output_tokens": 106
+}

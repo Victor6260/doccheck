@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Hillquaver Dialect Coaching\",\n  \"invoice_number\": \"2025.6.19-D\",\n  \"invoice_date\": \"2025-06-19\",\n  \"subtotal\": 1025.00,\n  \"tax\": 0.00,\n  \"total\": 1025.00,\n  \"line_items\": [\n    {\n      \"description\": \"Group dialect rehearsal, two hour session\",\n      \"quantity\": 4,\n      \"unit_price\": 215.00,\n      \"amount\": 860.00\n    },\n    {\n      \"description\": \"Custom pronunciation recording for cast\",\n      \"quantity\": 1,\n      \"unit_price\": 165.00,\n      \"amount\": 165.00\n    }\n  ]\n}",
+  "api_seconds": 1.54,
+  "input_tokens": 1264,
+  "output_tokens": 216
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Mossbank Event Rentals\",\n  \"invoice_number\": \"EVT-3308\",\n  \"invoice_date\": \"2025-07-01\",\n  \"subtotal\": 4660.00,\n  \"tax\": 337.85,\n  \"total\": 4997.85,\n  \"line_items\": [\n    {\n      \"description\": \"Frame tent, 40 x 60 ft, white\",\n      \"quantity\": 1,\n      \"unit_price\": 2150.00,\n      \"amount\": 2150.00\n    },\n    {\n      \"description\": \"Round table, 60 in.\",\n      \"quantity\": 18,\n      \"unit_price\": 12.00,\n      \"amount\": 216.00\n    },\n    {\n      \"description\": \"Folding chair, white resin\",\n      \"quantity\": 144,\n      \"unit_price\": 4.25,\n      \"amount\": 612.00\n    },\n    {\n      \"description\": \"Linen, ivory, 120 in. round\",\n      \"quantity\": 18,\n      \"unit_price\": 16.50,\n      \"amount\": 297.00\n    },\n    {\n      \"description\": \"String lights, 50 ft strand\",\n      \"quantity\": 10,\n      \"unit_price\": 28.00,\n      \"amount\": 280.00\n    },\n    {\n      \"description\": \"Dance floor panel, 4 x 4 ft\",\n      \"quantity\": 25,\n      \"unit_price\": 19.00,\n      \"amount\": 475.00\n    },\n    {\n      \"description\": \"Patio heater, propane\",\n      \"quantity\": 2,\n      \"unit_price\": 75.00,\n      \"amount\": 150.00\n    },\n    {\n      \"description\": \"Delivery, setup and teardown\",\n      \"quantity\": 1,\n      \"unit_price\": 480.00,\n      \"amount\": 480.00\n    }\n  ]\n}",
+  "api_seconds": 2.81,
+  "input_tokens": 1264,
+  "output_tokens": 555
+}

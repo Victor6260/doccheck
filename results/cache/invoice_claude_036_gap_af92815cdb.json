@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Wrenfield Janitorial Partners\",\n  \"invoice_number\": \"WJP-0525-88\",\n  \"invoice_date\": \"2025-05-31\",\n  \"subtotal\": 2538.00,\n  \"tax\": 152.28,\n  \"total\": 2690.28,\n  \"line_items\": [\n    {\n      \"description\": \"Nightly office cleaning, 2nd floor, per night\",\n      \"quantity\": 21,\n      \"unit_price\": 88.00,\n      \"amount\": 1848.00\n    },\n    {\n      \"description\": \"Restroom supply restock\",\n      \"quantity\": 4,\n      \"unit_price\": 56.25,\n      \"amount\": 225.00\n    },\n    {\n      \"description\": \"Interior window cleaning\",\n      \"quantity\": 1,\n      \"unit_price\": 275.00,\n      \"amount\": 275.00\n    },\n    {\n      \"description\": \"Carpet extraction, conference room\",\n      \"quantity\": 2,\n      \"unit_price\": 95.00,\n      \"amount\": 190.00\n    }\n  ]\n}",
+  "api_seconds": 2.61,
+  "input_tokens": 1264,
+  "output_tokens": 326
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Rafferty Holloway-Skene\",\n  \"member_id\": \"KBK 71-2280\",\n  \"auth_number\": \"K0923316\",\n  \"service\": \"Substance use intensive outpatient program\",\n  \"approved_visits\": 27,\n  \"start_date\": null,\n  \"end_date\": \"2026-06-12\"\n}",
+  "api_seconds": 1.63,
+  "input_tokens": 1215,
+  "output_tokens": 107
+}

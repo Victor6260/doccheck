@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Velloway Stationers and Engraving\",\n  \"invoice_number\": \"442\",\n  \"invoice_date\": \"2026-09-25\",\n  \"subtotal\": 1147.50,\n  \"tax\": 103.28,\n  \"total\": 1250.78,\n  \"line_items\": [\n    {\n      \"description\": \"Engraved invitation suite, per set\",\n      \"quantity\": 125,\n      \"unit_price\": 6.80,\n      \"amount\": 850.00\n    },\n    {\n      \"description\": \"Envelope addressing, per envelope\",\n      \"quantity\": 125,\n      \"unit_price\": 1.10,\n      \"amount\": 137.50\n    },\n    {\n      \"description\": \"Copper plate, custom monogram\",\n      \"quantity\": 1,\n      \"unit_price\": 160.00,\n      \"amount\": 160.00\n    }\n  ]\n}",
+  "api_seconds": 2.97,
+  "input_tokens": 1264,
+  "output_tokens": 265
+}

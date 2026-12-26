@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Levi Moorhaven\",\n  \"member_id\": \"BV-412-8703\",\n  \"auth_number\": \"BVP/25/SN662\",\n  \"service\": \"overnight sleep study\",\n  \"approved_visits\": 1,\n  \"start_date\": \"2025-08-11\",\n  \"end_date\": \"2025-11-10\"\n}",
+  "api_seconds": 4.62,
+  "input_tokens": 1215,
+  "output_tokens": 112
+}

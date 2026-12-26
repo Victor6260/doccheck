@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Ronan Vestmere\",\n  \"member_id\": \"POC/720894/01\",\n  \"auth_number\": \"80412H\",\n  \"service\": \"in-home occupational therapy\",\n  \"approved_visits\": 7,\n  \"start_date\": \"2026-05-27\",\n  \"end_date\": \"2026-07-08\"\n}",
+  "api_seconds": 4.75,
+  "input_tokens": 1193,
+  "output_tokens": 111
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Kindlefen Native Plant Nursery\",\n  \"invoice_number\": \"NUR-61705\",\n  \"invoice_date\": \"2026-03-23\",\n  \"subtotal\": 1189.45,\n  \"tax\": 77.31,\n  \"total\": null,\n  \"line_items\": [\n    {\n      \"description\": \"Blue flag iris, quart pot\",\n      \"quantity\": 32,\n      \"unit_price\": 7.20,\n      \"amount\": 230.40\n    },\n    {\n      \"description\": \"Soft rush, tray of 18 plugs\",\n      \"quantity\": 5,\n      \"unit_price\": 41.50,\n      \"amount\": 207.50\n    },\n    {\n      \"description\": \"Swamp milkweed, gallon pot\",\n      \"quantity\": 16,\n      \"unit_price\": 10.95,\n      \"amount\": 175.20\n    },\n    {\n      \"description\": \"Red twig dogwood, 3 gallon pot\",\n      \"quantity\": 8,\n      \"unit_price\": 26.00,\n      \"amount\": 208.00\n    },\n    {\n      \"description\": \"Coir erosion mat, 50 foot roll\",\n      \"quantity\": 3,\n      \"unit_price\": 59.80,\n      \"amount\": 179.40\n    },\n    {\n      \"description\": \"Hardwood stakes, bundle of 20\",\n      \"quantity\": 6,\n      \"unit_price\": 12.45,\n      \"amount\": 74.70\n    },\n    {\n      \"description\": \"Plant identification marker\",\n      \"quantity\": 35,\n      \"unit_price\": 0.55,\n      \"amount\": 19.25\n    },\n    {\n      \"description\": \"Flatbed delivery to planting site\",\n      \"quantity\": 1,\n      \"unit_price\": 95.00,\n      \"amount\": 95.00\n    }\n  ]\n}",
+  "api_seconds": 3.27,
+  "input_tokens": 1264,
+  "output_tokens": 532
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Rhea Larkhollow\",\n  \"member_id\": \"92BLA0843\",\n  \"auth_number\": \"DXA 52803\",\n  \"service\": \"bone density scanning\",\n  \"approved_visits\": 1,\n  \"start_date\": \"2025-08-21\",\n  \"end_date\": \"2025-10-20\"\n}",
+  "api_seconds": 1.91,
+  "input_tokens": 1215,
+  "output_tokens": 109
+}

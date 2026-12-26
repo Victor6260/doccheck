@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Brindlecopse Digital Marketing\",\n  \"invoice_number\": \"BDM_0000874\",\n  \"invoice_date\": \"2026-04-15\",\n  \"subtotal\": 3505.00,\n  \"tax\": null,\n  \"total\": 3505.00,\n  \"line_items\": [\n    {\n      \"description\": \"Search campaign management, April\",\n      \"quantity\": 1,\n      \"unit_price\": 1350.00,\n      \"amount\": 1350.00\n    },\n    {\n      \"description\": \"Blog article, 1200 words\",\n      \"quantity\": 4,\n      \"unit_price\": 280.00,\n      \"amount\": 1120.00\n    },\n    {\n      \"description\": \"Email newsletter design and send\",\n      \"quantity\": 2,\n      \"unit_price\": 195.00,\n      \"amount\": 390.00\n    },\n    {\n      \"description\": \"Landing page revision, per hour\",\n      \"quantity\": 5,\n      \"unit_price\": 105.00,\n      \"amount\": 525.00\n    },\n    {\n      \"description\": \"Monthly performance report\",\n      \"quantity\": 1,\n      \"unit_price\": 120.00,\n      \"amount\": 120.00\n    }\n  ]\n}",
+  "api_seconds": 2.0,
+  "input_tokens": 1242,
+  "output_tokens": 374
+}

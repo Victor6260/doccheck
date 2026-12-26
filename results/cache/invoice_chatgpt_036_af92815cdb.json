@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Pondrivet Toy Restoration\",\n  \"invoice_number\": \"REST-85a\",\n  \"invoice_date\": \"2025-12-19\",\n  \"subtotal\": 270.00,\n  \"tax\": 20.25,\n  \"total\": 290.25,\n  \"line_items\": [\n    {\n      \"description\": \"Repair clockwork train winding mechanism\",\n      \"quantity\": 1,\n      \"unit_price\": 92.00,\n      \"amount\": 92.00\n    },\n    {\n      \"description\": \"Turn replacement wooden carriage wheel\",\n      \"quantity\": 8,\n      \"unit_price\": 6.50,\n      \"amount\": 52.00\n    },\n    {\n      \"description\": \"Match and retouch enamel paint, per hour\",\n      \"quantity\": 3,\n      \"unit_price\": 42.00,\n      \"amount\": 126.00\n    }\n  ]\n}",
+  "api_seconds": 1.74,
+  "input_tokens": 1264,
+  "output_tokens": 258
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Rillbox\",\n  \"invoice_number\": \"RBX:009875\",\n  \"invoice_date\": \"2026-08-01\",\n  \"subtotal\": 204.94,\n  \"tax\": 20.49,\n  \"total\": 225.43,\n  \"line_items\": [\n    {\n      \"description\": \"Archive storage, per terabyte per month\",\n      \"quantity\": 15,\n      \"unit_price\": 12.90,\n      \"amount\": 193.50\n    },\n    {\n      \"description\": \"Priority file retrieval, per gigabyte\",\n      \"quantity\": 286,\n      \"unit_price\": 0.04,\n      \"amount\": 11.44\n    }\n  ]\n}",
+  "api_seconds": 1.86,
+  "input_tokens": 1264,
+  "output_tokens": 213
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Plumvault\",\n  \"invoice_number\": \"v25-009271\",\n  \"invoice_date\": \"2025-09-01\",\n  \"subtotal\": 553.50,\n  \"tax\": null,\n  \"total\": 586.71,\n  \"line_items\": [\n    {\n      \"description\": \"Climate controlled art storage, per crate per month\",\n      \"quantity\": 5,\n      \"unit_price\": 89.00,\n      \"amount\": 445.00\n    },\n    {\n      \"description\": \"Condition photographs at intake, per artwork\",\n      \"quantity\": 7,\n      \"unit_price\": 15.50,\n      \"amount\": 108.50\n    }\n  ]\n}",
+  "api_seconds": 2.82,
+  "input_tokens": 1264,
+  "output_tokens": 208
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Cobbleton Auto Glass\",\n  \"invoice_number\": \"260311-5582\",\n  \"invoice_date\": null,\n  \"subtotal\": 769.00,\n  \"tax\": 65.37,\n  \"total\": 834.37,\n  \"line_items\": [\n    {\n      \"description\": \"Windshield, laminated, with sensor bracket\",\n      \"quantity\": 1,\n      \"unit_price\": 318.00,\n      \"amount\": 318.00\n    },\n    {\n      \"description\": \"Urethane adhesive kit\",\n      \"quantity\": 1,\n      \"unit_price\": 36.00,\n      \"amount\": 36.00\n    },\n    {\n      \"description\": \"Installation labor, per hour\",\n      \"quantity\": 2,\n      \"unit_price\": 95.00,\n      \"amount\": 190.00\n    },\n    {\n      \"description\": \"Camera calibration\",\n      \"quantity\": 1,\n      \"unit_price\": 225.00,\n      \"amount\": 225.00\n    }\n  ]\n}",
+  "api_seconds": 1.57,
+  "input_tokens": 1264,
+  "output_tokens": 305
+}

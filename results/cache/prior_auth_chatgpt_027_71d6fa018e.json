@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Mira Bellwren\",\n  \"member_id\": \"AQH-0047182\",\n  \"auth_number\": \"PT/26/38041\",\n  \"service\": \"outpatient physical therapy\",\n  \"approved_visits\": 12,\n  \"start_date\": \"2026-03-02\",\n  \"end_date\": \"2026-05-29\"\n}",
+  "api_seconds": 3.11,
+  "input_tokens": 1215,
+  "output_tokens": 114
+}

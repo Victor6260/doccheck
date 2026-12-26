@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Priya Lanternby\",\n  \"member_id\": \"MWK-0072-9915\",\n  \"auth_number\": \"MA7719043\",\n  \"service\": \"CT scan of the chest with contrast\",\n  \"approved_visits\": 1,\n  \"start_date\": \"2025-05-12\",\n  \"end_date\": \"2025-07-11\"\n}",
+  "api_seconds": 1.79,
+  "input_tokens": 1215,
+  "output_tokens": 116
+}

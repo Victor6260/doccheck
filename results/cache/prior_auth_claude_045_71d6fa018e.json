@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Beatrix Yarnolds\",\n  \"member_id\": \"TQ-305-88-117\",\n  \"auth_number\": \"TQM902216\",\n  \"service\": \"Outpatient mental health counseling\",\n  \"approved_visits\": 26,\n  \"start_date\": \"2025-10-20\",\n  \"end_date\": \"2026-04-19\"\n}",
+  "api_seconds": 1.44,
+  "input_tokens": 1215,
+  "output_tokens": 115
+}

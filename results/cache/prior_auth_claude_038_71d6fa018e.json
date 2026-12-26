@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Cornelius Babbington-Rook\",\n  \"member_id\": null,\n  \"auth_number\": \"DT-0660-218\",\n  \"service\": \"Stroke recovery day program\",\n  \"approved_visits\": 50,\n  \"start_date\": \"2026-06-15\",\n  \"end_date\": \"2026-11-13\"\n}",
+  "api_seconds": 1.7,
+  "input_tokens": 1215,
+  "output_tokens": 107
+}

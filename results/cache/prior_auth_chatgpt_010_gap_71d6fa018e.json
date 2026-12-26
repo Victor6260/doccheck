@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Gavin Elmshade\",\n  \"member_id\": null,\n  \"auth_number\": \"P-287491-C\",\n  \"service\": \"pulmonary rehabilitation\",\n  \"approved_visits\": 24,\n  \"start_date\": \"2025-10-13\",\n  \"end_date\": \"2026-02-27\"\n}",
+  "api_seconds": 2.2,
+  "input_tokens": 1186,
+  "output_tokens": 103
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Isolde Penhallowby\",\n  \"member_id\": \"NGF 04 882 316\",\n  \"auth_number\": \"NHF-9051-C\",\n  \"service\": \"Home ventilator care training\",\n  \"approved_visits\": 21,\n  \"start_date\": \"2026-09-14\",\n  \"end_date\": \"2026-12-13\"\n}",
+  "api_seconds": 3.07,
+  "input_tokens": 1215,
+  "output_tokens": 118
+}

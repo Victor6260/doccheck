@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Corvane Medical Equipment Leasing Corporation\",\n  \"invoice_number\": \"CMEL-LSE-0094412\",\n  \"invoice_date\": \"2025-09-02\",\n  \"subtotal\": 2595.00,\n  \"tax\": 181.65,\n  \"total\": 2776.65,\n  \"line_items\": [\n    {\n      \"description\": \"Portable ultrasound unit, monthly lease\",\n      \"quantity\": 2,\n      \"unit_price\": 685.00,\n      \"amount\": 1370.00\n    },\n    {\n      \"description\": \"Infusion pump, monthly lease\",\n      \"quantity\": 14,\n      \"unit_price\": 72.50,\n      \"amount\": 1015.00\n    },\n    {\n      \"description\": \"Preventive maintenance coverage, monthly\",\n      \"quantity\": 1,\n      \"unit_price\": 210.00,\n      \"amount\": 210.00\n    }\n  ]\n}",
+  "api_seconds": 5.37,
+  "input_tokens": 1264,
+  "output_tokens": 277
+}

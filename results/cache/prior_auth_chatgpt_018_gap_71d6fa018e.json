@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Mina Gorsewell\",\n  \"member_id\": \"ESN4902078C\",\n  \"auth_number\": \"DME.008149\",\n  \"service\": \"training in the use of a portable oxygen concentrator\",\n  \"approved_visits\": 2,\n  \"start_date\": \"2025-12-08\",\n  \"end_date\": null\n}",
+  "api_seconds": 2.34,
+  "input_tokens": 1215,
+  "output_tokens": 108
+}

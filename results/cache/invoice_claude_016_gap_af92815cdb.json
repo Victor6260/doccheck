@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Tillbrook Lumber Yard\",\n  \"invoice_number\": \"308816\",\n  \"invoice_date\": \"2025-08-13\",\n  \"subtotal\": 3605.34,\n  \"tax\": 207.31,\n  \"total\": 3812.65,\n  \"line_items\": [\n    {\n      \"description\": \"2 x 4 x 8 stud, kiln dried\",\n      \"quantity\": 220,\n      \"unit_price\": 3.89,\n      \"amount\": 855.80\n    },\n    {\n      \"description\": \"2 x 10 x 16 joist, No. 2 pine\",\n      \"quantity\": 34,\n      \"unit_price\": 24.60,\n      \"amount\": 836.40\n    },\n    {\n      \"description\": \"Plywood, 23/32 in. tongue and groove\",\n      \"quantity\": 42,\n      \"unit_price\": 39.75,\n      \"amount\": 1669.50\n    },\n    {\n      \"description\": \"Joist hanger, 2 x 10\",\n      \"quantity\": 68,\n      \"unit_price\": 2.18,\n      \"amount\": 148.24\n    },\n    {\n      \"description\": \"Construction adhesive, 28 oz tube\",\n      \"quantity\": 12,\n      \"unit_price\": 7.95,\n      \"amount\": 95.40\n    }\n  ]\n}",
+  "api_seconds": 4.69,
+  "input_tokens": 1264,
+  "output_tokens": 401
+}

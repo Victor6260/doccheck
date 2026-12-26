@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Juniper Spindle Honey House\",\n  \"invoice_number\": \"H0825-061\",\n  \"invoice_date\": \"2025-08-29\",\n  \"subtotal\": 893.40,\n  \"tax\": 17.87,\n  \"total\": 911.27,\n  \"line_items\": [\n    {\n      \"description\": \"Clover honey, case of 12 glass jars\",\n      \"quantity\": 8,\n      \"unit_price\": 71.40,\n      \"amount\": 571.20\n    },\n    {\n      \"description\": \"Cut comb honey, 8 ounce carton\",\n      \"quantity\": 36,\n      \"unit_price\": 8.95,\n      \"amount\": 322.20\n    }\n  ]\n}",
+  "api_seconds": 1.36,
+  "input_tokens": 1264,
+  "output_tokens": 218
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Clearwick Window Fashions\",\n  \"invoice_number\": \"20963\",\n  \"invoice_date\": \"2027-01-07\",\n  \"subtotal\": 1587.00,\n  \"tax\": 83.32,\n  \"total\": 1670.32,\n  \"line_items\": [\n    {\n      \"description\": \"Cellular shade, 34 x 60 in., light filtering\",\n      \"quantity\": 7,\n      \"unit_price\": 134.00,\n      \"amount\": 938.00\n    },\n    {\n      \"description\": \"Roller shade, blackout, 72 x 60 in.\",\n      \"quantity\": 2,\n      \"unit_price\": 212.00,\n      \"amount\": 424.00\n    },\n    {\n      \"description\": \"Installation, per window\",\n      \"quantity\": 9,\n      \"unit_price\": 25.00,\n      \"amount\": 225.00\n    }\n  ]\n}",
+  "api_seconds": 3.63,
+  "input_tokens": 1264,
+  "output_tokens": 278
+}
