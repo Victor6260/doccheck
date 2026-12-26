@@ -1,0 +1,28 @@
+{
+  "vendor_name": "Bellowsprig Organ Works",
+  "invoice_number": "BW 419 C",
+  "invoice_date": "2025-06-11",
+  "subtotal": "1288.80",
+  "tax": "0.00",
+  "total": "1288.80",
+  "line_items": [
+    {
+      "description": "Releather pedal bellows",
+      "quantity": 2,
+      "unit_price": "385.00",
+      "amount": "770.00"
+    },
+    {
+      "description": "Tune chapel pipe organ on site",
+      "quantity": 1,
+      "unit_price": "460.00",
+      "amount": "460.00"
+    },
+    {
+      "description": "Travel beyond workshop radius, per mile",
+      "quantity": 84,
+      "unit_price": "0.70",
+      "amount": "58.80"
+    }
+  ]
+}

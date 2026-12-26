@@ -1,0 +1,1038 @@
+[
+  {
+    "vendor_name": "Tarnwick Paper and Desk Co.",
+    "invoice_number": "TPD-118402",
+    "invoice_date": "2025-01-14",
+    "date_format": "%m/%d/%Y",
+    "tax_rate": "0.06",
+    "labels": {
+      "invoice_number": "Invoice No.",
+      "invoice_date": "Invoice Date",
+      "subtotal": "Subtotal",
+      "tax": "Sales Tax",
+      "total": "Total Due"
+    },
+    "line_items": [
+      {"description": "Copy paper, 20 lb, case of 10 reams", "quantity": 6, "unit_price": "41.75"},
+      {"description": "Gel pens, black, box of 12", "quantity": 10, "unit_price": "13.20"},
+      {"description": "Hanging file folders, letter size, box of 25", "quantity": 4, "unit_price": "17.95"}
+    ],
+    "extra_lines": ["PO Number: 77120", "Payment due: 02/13/2025"]
+  },
+  {
+    "vendor_name": "Grubb Hollow Plumbing",
+    "invoice_number": "4471",
+    "invoice_date": "2025-01-29",
+    "date_format": "%B %d, %Y",
+    "tax_rate": "0",
+    "labels": {
+      "invoice_number": "Job Invoice #",
+      "invoice_date": "Date of Service",
+      "subtotal": "Labor and Materials",
+      "tax": "Tax",
+      "total": "Please Pay"
+    },
+    "line_items": [
+      {"description": "Emergency call-out, burst pipe in basement", "quantity": 1, "unit_price": "185.00"},
+      {"description": "Plumber labor, per hour", "quantity": 3, "unit_price": "110.00"},
+      {"description": "Copper pipe, 3/4 in. x 10 ft", "quantity": 2, "unit_price": "46.80"},
+      {"description": "Ball valve, brass, 3/4 in.", "quantity": 1, "unit_price": "22.15"}
+    ],
+    "extra_lines": ["Work Order: 9083", "Next annual inspection: January 2026"]
+  },
+  {
+    "vendor_name": "Oskerby Freight Lines, Inc.",
+    "invoice_number": "OFL/25/000731",
+    "invoice_date": "2025-02-03",
+    "date_format": "%d %b %Y",
+    "tax_rate": "0",
+    "labels": {
+      "invoice_number": "Freight Bill Number",
+      "invoice_date": "Bill Date",
+      "subtotal": "Charges Before Tax",
+      "tax": "Tax Amount",
+      "total": "Total Charges"
+    },
+    "line_items": [
+      {"description": "Linehaul, 14 pallets, dry van", "quantity": 1, "unit_price": "1865.00"},
+      {"description": "Fuel surcharge", "quantity": 1, "unit_price": "298.40"},
+      {"description": "Liftgate delivery", "quantity": 1, "unit_price": "85.00"},
+      {"description": "Detention, per hour after first two hours", "quantity": 2, "unit_price": "70.00"}
+    ],
+    "extra_lines": ["Bill of Lading: 60044817", "Pickup date: 30 Jan 2025", "Delivered: 01 Feb 2025"]
+  },
+  {
+    "vendor_name": "Pim and Thistle Bakery",
+    "invoice_number": "W-0586",
+    "invoice_date": "2025-02-11",
+    "date_format": "%Y-%m-%d",
+    "tax_rate": "0.02",
+    "labels": {
+      "invoice_number": "Wholesale Invoice",
+      "invoice_date": "Date",
+      "subtotal": "Goods",
+      "tax": "Food Tax",
+      "total": "Total"
+    },
+    "line_items": [
+      {"description": "Sourdough loaf, 2 lb", "quantity": 24, "unit_price": "4.60"},
+      {"description": "Butter croissant, unbaked, frozen", "quantity": 96, "unit_price": "1.35"},
+      {"description": "Seeded rye loaf", "quantity": 12, "unit_price": "4.95"},
+      {"description": "Cinnamon morning bun, tray of 15", "quantity": 3, "unit_price": "27.00"},
+      {"description": "Burger bun, brioche, dozen", "quantity": 8, "unit_price": "9.50"}
+    ],
+    "extra_lines": ["Standing order: SO-31", "Delivery window: 5:00 AM to 6:30 AM"]
+  },
+  {
+    "vendor_name": "Quellmark Cloud Backup",
+    "invoice_number": "QCB-2025-02-90316",
+    "invoice_date": "2025-02-28",
+    "date_format": "%B %d, %Y",
+    "tax_rate": "0.0825",
+    "labels": {
+      "invoice_number": "Invoice ID",
+      "invoice_date": "Issued On",
+      "subtotal": "Net Amount",
+      "tax": "Taxes",
+      "total": "Amount Due"
+    },
+    "line_items": [
+      {"description": "Business backup plan, monthly, per seat", "quantity": 35, "unit_price": "7.00"},
+      {"description": "Extra storage, 1 TB block", "quantity": 4, "unit_price": "19.00"}
+    ],
+    "extra_lines": ["Billing period: February 1, 2025 to February 28, 2025", "Account ID: 5520-8841", "Auto-pay scheduled: March 7, 2025"]
+  },
+  {
+    "vendor_name": "Hobart Glen Landscaping and Snow Removal",
+    "invoice_number": "HG 2217",
+    "invoice_date": "2025-03-05",
+    "date_format": "%m/%d/%Y",
+    "tax_rate": "0.0635",
+    "labels": {
+      "invoice_number": "Invoice",
+      "invoice_date": "Billed",
+      "subtotal": "Sub-Total",
+      "tax": "State Sales Tax",
+      "total": "Balance Due"
+    },
+    "line_items": [
+      {"description": "Parking lot plowing, per visit", "quantity": 5, "unit_price": "240.00"},
+      {"description": "Walkway shoveling, per visit", "quantity": 5, "unit_price": "65.00"},
+      {"description": "Ice melt, 50 lb bag, applied", "quantity": 18, "unit_price": "31.50"}
+    ],
+    "extra_lines": ["Season contract: 2024-2025", "Site No. 14"]
+  },
+  {
+    "vendor_name": "Drs. Fennimore Vale Veterinary Clinic",
+    "invoice_number": "0032958",
+    "invoice_date": "2025-03-17",
+    "date_format": "%m/%d/%Y",
+    "tax_rate": "0",
+    "labels": {
+      "invoice_number": "Statement No.",
+      "invoice_date": "Visit Date",
+      "subtotal": "Services",
+      "tax": "Tax",
+      "total": "Amount Owed"
+    },
+    "line_items": [
+      {"description": "Wellness exam, canine", "quantity": 1, "unit_price": "68.00"},
+      {"description": "Rabies vaccine, 3 year", "quantity": 1, "unit_price": "29.00"},
+      {"description": "Heartworm antigen test", "quantity": 1, "unit_price": "47.50"},
+      {"description": "Nail trim", "quantity": 1, "unit_price": "18.00"},
+      {"description": "Flea and tick chew, 45 to 88 lb", "quantity": 6, "unit_price": "24.25"}
+    ],
+    "extra_lines": ["Patient: Biscuit", "Chart No. 11762", "Next vaccine due: 03/17/2028"]
+  },
+  {
+    "vendor_name": "Castellane Ridge Steel Fabricators",
+    "invoice_number": "CRSF-7-20814",
+    "invoice_date": "2025-03-26",
+    "date_format": "%d %b %Y",
+    "tax_rate": "0.07",
+    "labels": {
+      "invoice_number": "Invoice Number",
+      "invoice_date": "Invoice Date",
+      "subtotal": "Merchandise Total",
+      "tax": "Sales Tax",
+      "total": "Invoice Total"
+    },
+    "line_items": [
+      {"description": "Wide flange beam, W8x31, cut to 18 ft", "quantity": 8, "unit_price": "612.40"},
+      {"description": "Base plate, 1/2 in., 12 x 12, four holes", "quantity": 16, "unit_price": "38.75"},
+      {"description": "Shop primer, gray, per beam", "quantity": 8, "unit_price": "44.00"},
+      {"description": "Certified weld inspection", "quantity": 1, "unit_price": "325.00"}
+    ],
+    "extra_lines": ["Customer PO: 25-0319-B", "Drawing Rev. C dated 06 Mar 2025", "Terms: Net 45"]
+  },
+  {
+    "vendor_name": "Lumenfall Photography",
+    "invoice_number": "LF-MAR-09",
+    "invoice_date": "2025-03-31",
+    "date_format": "%B %d, %Y",
+    "tax_rate": "0.05",
+    "labels": {
+      "invoice_number": "Ref",
+      "invoice_date": "Date Issued",
+      "subtotal": "Session Fees",
+      "tax": "Tax",
+      "total": "Total Payable"
+    },
+    "line_items": [
+      {"description": "Product shoot, half day", "quantity": 1, "unit_price": "750.00"},
+      {"description": "Retouched image, high resolution", "quantity": 22, "unit_price": "18.00"}
+    ],
+    "extra_lines": ["Shoot date: March 19, 2025", "Usage license expires: March 19, 2027"]
+  },
+  {
+    "vendor_name": "Bexley Moor Dental Supply",
+    "invoice_number": "BMDS1049276",
+    "invoice_date": "2025-04-08",
+    "date_format": "%Y-%m-%d",
+    "tax_rate": "0.0475",
+    "labels": {
+      "invoice_number": "Document No.",
+      "invoice_date": "Document Date",
+      "subtotal": "Net Total",
+      "tax": "Tax",
+      "total": "Gross Total"
+    },
+    "line_items": [
+      {"description": "Nitrile exam gloves, medium, box of 200", "quantity": 20, "unit_price": "14.90"},
+      {"description": "Prophy paste, mint, medium grit, 200 cups", "quantity": 3, "unit_price": "52.35"},
+      {"description": "Saliva ejectors, clear, bag of 100", "quantity": 15, "unit_price": "5.10"},
+      {"description": "Patient bibs, blue, case of 500", "quantity": 2, "unit_price": "33.60"},
+      {"description": "Impression tray, perforated, upper large", "quantity": 12, "unit_price": "3.45"},
+      {"description": "Sterilization pouch, 3.5 x 9 in., box of 200", "quantity": 6, "unit_price": "16.75"}
+    ],
+    "extra_lines": ["Sales Order: 3300581", "Customer No. 40027", "Ship date: 2025-04-07"]
+  },
+  {
+    "vendor_name": "Nubbin Creek Farm",
+    "invoice_number": "183",
+    "invoice_date": "2025-04-19",
+    "date_format": "%m/%d/%Y",
+    "tax_rate": "0",
+    "labels": {
+      "invoice_number": "Invoice #",
+      "invoice_date": "Date",
+      "subtotal": "Subtotal",
+      "tax": "Tax",
+      "total": "Total"
+    },
+    "line_items": [
+      {"description": "Pasture eggs, dozen", "quantity": 40, "unit_price": "5.25"},
+      {"description": "Spring lettuce mix, 3 lb box", "quantity": 10, "unit_price": "21.00"},
+      {"description": "Radishes, bunch", "quantity": 36, "unit_price": "1.75"}
+    ],
+    "extra_lines": ["Harvested: 04/18/2025"]
+  },
+  {
+    "vendor_name": "Strand and Pellow Architects LLP",
+    "invoice_number": "2025.041.03",
+    "invoice_date": "2025-04-30",
+    "date_format": "%B %d, %Y",
+    "tax_rate": "0",
+    "labels": {
+      "invoice_number": "Fee Invoice No.",
+      "invoice_date": "Dated",
+      "subtotal": "Professional Fees",
+      "tax": "Applicable Tax",
+      "total": "Total This Invoice"
+    },
+    "line_items": [
+      {"description": "Design development, principal architect, hours", "quantity": 12, "unit_price": "215.00"},
+      {"description": "Design development, project architect, hours", "quantity": 46, "unit_price": "148.00"},
+      {"description": "Drafting support, hours", "quantity": 31, "unit_price": "92.00"},
+      {"description": "Large format printing, per sheet", "quantity": 54, "unit_price": "3.80"}
+    ],
+    "extra_lines": ["Project No. 2025.041", "Services rendered through April 25, 2025", "Interest of 1.5% per month applies after 30 days"]
+  },
+  {
+    "vendor_name": "Zephyrine HVAC Services",
+    "invoice_number": "ZH-55-3190",
+    "invoice_date": "2025-05-12",
+    "date_format": "%d %b %Y",
+    "tax_rate": "0.08",
+    "labels": {
+      "invoice_number": "Service Invoice No.",
+      "invoice_date": "Service Date",
+      "subtotal": "Subtotal",
+      "tax": "Sales Tax",
+      "total": "Total Amount Due"
+    },
+    "line_items": [
+      {"description": "Rooftop unit spring tune-up", "quantity": 4, "unit_price": "159.00"},
+      {"description": "Pleated filter, 20 x 25 x 2, MERV 8", "quantity": 16, "unit_price": "11.40"},
+      {"description": "Contactor, 30 amp, replaced on unit 3", "quantity": 1, "unit_price": "74.65"}
+    ],
+    "extra_lines": ["Technician ID: 207", "Maintenance agreement: MA-1882", "Next visit: 13 Oct 2025"]
+  },
+  {
+    "vendor_name": "Inkwell and Otter Print Shop",
+    "invoice_number": "J25-0714",
+    "invoice_date": "2025-05-20",
+    "date_format": "%m/%d/%Y",
+    "tax_rate": "0.0625",
+    "labels": {
+      "invoice_number": "Job/Invoice No.",
+      "invoice_date": "Completed",
+      "subtotal": "Print Subtotal",
+      "tax": "Sales Tax",
+      "total": "Total"
+    },
+    "line_items": [
+      {"description": "Business cards, 16 pt matte, box of 500", "quantity": 7, "unit_price": "48.00"},
+      {"description": "Tri-fold brochure, 100 lb gloss, per 1000", "quantity": 2, "unit_price": "312.00"},
+      {"description": "File setup and proof", "quantity": 1, "unit_price": "45.00"}
+    ],
+    "extra_lines": ["Proof approved: 05/13/2025", "Quote No. 4402"]
+  },
+  {
+    "vendor_name": "Wrenfield Janitorial Partners",
+    "invoice_number": "WJP-0525-88",
+    "invoice_date": "2025-05-31",
+    "date_format": "%B %d, %Y",
+    "tax_rate": "0.06",
+    "labels": {
+      "invoice_number": "Inv. No.",
+      "invoice_date": "Inv. Date",
+      "subtotal": "Services Subtotal",
+      "tax": "Tax",
+      "total": "Amount Payable"
+    },
+    "line_items": [
+      {"description": "Nightly office cleaning, 2nd floor, per night", "quantity": 21, "unit_price": "88.00"},
+      {"description": "Restroom supply restock", "quantity": 4, "unit_price": "56.25"},
+      {"description": "Interior window cleaning", "quantity": 1, "unit_price": "275.00"},
+      {"description": "Carpet extraction, conference room", "quantity": 2, "unit_price": "95.00"}
+    ],
+    "extra_lines": ["Service month: May 2025", "Contract No. C-6109", "Due upon receipt"]
+  },
+  {
+    "vendor_name": "Halvorsgate Marine Parts",
+    "invoice_number": "HMP00617-A",
+    "invoice_date": "2025-06-04",
+    "date_format": "%Y-%m-%d",
+    "tax_rate": "0.055",
+    "labels": {
+      "invoice_number": "Invoice Ref.",
+      "invoice_date": "Invoice Dt.",
+      "subtotal": "Parts Total",
+      "tax": "Tax",
+      "total": "Amount Due (USD)"
+    },
+    "line_items": [
+      {"description": "Raw water impeller kit, 6 blade", "quantity": 3, "unit_price": "42.90"},
+      {"description": "Dock line, 5/8 in. x 25 ft, navy", "quantity": 8, "unit_price": "36.00"},
+      {"description": "Bilge pump, 1100 GPH, 12 V", "quantity": 2, "unit_price": "61.49"},
+      {"description": "Zinc shaft anode, 1 in.", "quantity": 10, "unit_price": "9.85"},
+      {"description": "Marine grease cartridge, 14 oz", "quantity": 12, "unit_price": "8.30"},
+      {"description": "Stainless hose clamp, size 20, pack of 10", "quantity": 5, "unit_price": "14.60"},
+      {"description": "Navigation light bulb, LED, white", "quantity": 4, "unit_price": "27.75"}
+    ],
+    "extra_lines": ["Backorder shipment 2 of 2", "Original order date: 2025-05-16"]
+  },
+  {
+    "vendor_name": "Ravenna Spoke Bicycle Works",
+    "invoice_number": "RS#6640",
+    "invoice_date": "2025-06-16",
+    "date_format": "%m/%d/%Y",
+    "tax_rate": "0.1",
+    "labels": {
+      "invoice_number": "Ticket",
+      "invoice_date": "Ready On",
+      "subtotal": "Sub Total",
+      "tax": "Tax",
+      "total": "Total to Pay"
+    },
+    "line_items": [
+      {"description": "Full tune-up, geared bike", "quantity": 2, "unit_price": "120.00"},
+      {"description": "Chain, 11 speed", "quantity": 1, "unit_price": "39.99"},
+      {"description": "Tire, 700 x 32, puncture resistant", "quantity": 2, "unit_price": "54.95"},
+      {"description": "Brake pads, pair", "quantity": 3, "unit_price": "16.50"}
+    ],
+    "extra_lines": ["Drop-off date: 06/09/2025", "Frame serial: WK4408213"]
+  },
+  {
+    "vendor_name": "Orrin Lake Water Testing Laboratory",
+    "invoice_number": "LAB-250623-017",
+    "invoice_date": "2025-06-23",
+    "date_format": "%d %b %Y",
+    "tax_rate": "0",
+    "labels": {
+      "invoice_number": "Lab Invoice Number",
+      "invoice_date": "Report Date",
+      "subtotal": "Testing Charges",
+      "tax": "Tax",
+      "total": "Total Charges Due"
+    },
+    "line_items": [
+      {"description": "Coliform bacteria screen, per sample", "quantity": 12, "unit_price": "32.00"},
+      {"description": "Lead and copper panel, per sample", "quantity": 6, "unit_price": "58.00"},
+      {"description": "Nitrate analysis, per sample", "quantity": 6, "unit_price": "24.50"}
+    ],
+    "extra_lines": ["Chain of Custody: 88150", "Samples received: 17 Jun 2025"]
+  },
+  {
+    "vendor_name": "Mossbank Event Rentals",
+    "invoice_number": "EVT-3308",
+    "invoice_date": "2025-07-01",
+    "date_format": "%B %d, %Y",
+    "tax_rate": "0.0725",
+    "labels": {
+      "invoice_number": "Rental Invoice #",
+      "invoice_date": "Invoice Issued",
+      "subtotal": "Rental Subtotal",
+      "tax": "Rental Tax",
+      "total": "Grand Total"
+    },
+    "line_items": [
+      {"description": "Frame tent, 40 x 60 ft, white", "quantity": 1, "unit_price": "2150.00"},
+      {"description": "Round table, 60 in.", "quantity": 18, "unit_price": "12.00"},
+      {"description": "Folding chair, white resin", "quantity": 144, "unit_price": "4.25"},
+      {"description": "Linen, ivory, 120 in. round", "quantity": 18, "unit_price": "16.50"},
+      {"description": "String lights, 50 ft strand", "quantity": 10, "unit_price": "28.00"},
+      {"description": "Dance floor panel, 4 x 4 ft", "quantity": 25, "unit_price": "19.00"},
+      {"description": "Patio heater, propane", "quantity": 2, "unit_price": "75.00"},
+      {"description": "Delivery, setup and teardown", "quantity": 1, "unit_price": "480.00"}
+    ],
+    "extra_lines": ["Event date: July 19, 2025", "Reservation: 71-2204", "Pickup: July 21, 2025"]
+  },
+  {
+    "vendor_name": "Dunmarrow IT Consulting",
+    "invoice_number": "DIT-2025-0042",
+    "invoice_date": "2025-07-10",
+    "date_format": "%Y-%m-%d",
+    "tax_rate": "0",
+    "labels": {
+      "invoice_number": "Invoice Number",
+      "invoice_date": "Issue Date",
+      "subtotal": "Subtotal",
+      "tax": "Tax",
+      "total": "Total (USD)"
+    },
+    "line_items": [
+      {"description": "Network assessment, onsite, per day", "quantity": 2, "unit_price": "1200.00"},
+      {"description": "Firewall configuration, per hour", "quantity": 9, "unit_price": "155.00"}
+    ],
+    "extra_lines": ["Statement of Work: SOW-7", "Due date: 2025-08-09"]
+  },
+  {
+    "vendor_name": "Peppercorn Vale Catering",
+    "invoice_number": "PVC 0719-2",
+    "invoice_date": "2025-07-19",
+    "date_format": "%m/%d/%Y",
+    "tax_rate": "0.08875",
+    "labels": {
+      "invoice_number": "Catering Invoice",
+      "invoice_date": "Event/Invoice Date",
+      "subtotal": "Food and Service",
+      "tax": "Meals Tax",
+      "total": "Total Due"
+    },
+    "line_items": [
+      {"description": "Buffet lunch, per guest", "quantity": 65, "unit_price": "23.50"},
+      {"description": "Vegetarian plate, per guest", "quantity": 9, "unit_price": "21.00"},
+      {"description": "Iced tea and lemonade station", "quantity": 1, "unit_price": "140.00"},
+      {"description": "Serving staff, per person, 5 hour shift", "quantity": 4, "unit_price": "175.00"}
+    ],
+    "extra_lines": ["Guest count confirmed: 74", "Contract signed: 06/02/2025"]
+  },
+  {
+    "vendor_name": "Kestrelton Security Systems",
+    "invoice_number": "A90-117-554",
+    "invoice_date": "2025-08-01",
+    "date_format": "%d %b %Y",
+    "tax_rate": "0.065",
+    "labels": {
+      "invoice_number": "Billing Reference",
+      "invoice_date": "Billing Date",
+      "subtotal": "Current Charges",
+      "tax": "Taxes and Fees",
+      "total": "Pay This Amount"
+    },
+    "line_items": [
+      {"description": "Alarm monitoring, quarterly", "quantity": 1, "unit_price": "134.85"},
+      {"description": "Door contact sensor, wireless", "quantity": 5, "unit_price": "33.00"},
+      {"description": "Keypad replacement, installed", "quantity": 1, "unit_price": "119.00"}
+    ],
+    "extra_lines": ["Service period: 01 Aug 2025 to 31 Oct 2025", "Customer Number: 0048213", "Permit No. 25-5519"]
+  },
+  {
+    "vendor_name": "Tillbrook Lumber Yard",
+    "invoice_number": "308816",
+    "invoice_date": "2025-08-13",
+    "date_format": "%m/%d/%Y",
+    "tax_rate": "0.0575",
+    "labels": {
+      "invoice_number": "Invoice No",
+      "invoice_date": "Sale Date",
+      "subtotal": "Taxable Amount",
+      "tax": "Tax",
+      "total": "Total"
+    },
+    "line_items": [
+      {"description": "2 x 4 x 8 stud, kiln dried", "quantity": 220, "unit_price": "3.89"},
+      {"description": "2 x 10 x 16 joist, No. 2 pine", "quantity": 34, "unit_price": "24.60"},
+      {"description": "Plywood, 23/32 in. tongue and groove", "quantity": 42, "unit_price": "39.75"},
+      {"description": "Joist hanger, 2 x 10", "quantity": 68, "unit_price": "2.18"},
+      {"description": "Construction adhesive, 28 oz tube", "quantity": 12, "unit_price": "7.95"}
+    ],
+    "extra_lines": ["Load ticket: 51127", "Job: Lot 9, Fern Hollow Road", "Discount of 1% if paid by 08/23/2025"]
+  },
+  {
+    "vendor_name": "Yarrow and Finch Tutoring",
+    "invoice_number": "YF-AUG25-12",
+    "invoice_date": "2025-08-27",
+    "date_format": "%B %d, %Y",
+    "tax_rate": "0",
+    "labels": {
+      "invoice_number": "Invoice",
+      "invoice_date": "Date",
+      "subtotal": "Tuition",
+      "tax": "Tax",
+      "total": "Total Owing"
+    },
+    "line_items": [
+      {"description": "Algebra tutoring, 60 minute session", "quantity": 8, "unit_price": "62.00"},
+      {"description": "Workbook, algebra level 2", "quantity": 1, "unit_price": "24.00"}
+    ],
+    "extra_lines": ["Student ID: 1093", "Fall term begins September 8, 2025"]
+  },
+  {
+    "vendor_name": "Corvane Medical Equipment Leasing Corporation",
+    "invoice_number": "CMEL-LSE-0094412",
+    "invoice_date": "2025-09-02",
+    "date_format": "%Y-%m-%d",
+    "tax_rate": "0.07",
+    "labels": {
+      "invoice_number": "Lease Invoice Number",
+      "invoice_date": "Statement Date",
+      "subtotal": "Lease Charges",
+      "tax": "Use Tax",
+      "total": "Total Payment Due"
+    },
+    "line_items": [
+      {"description": "Portable ultrasound unit, monthly lease", "quantity": 2, "unit_price": "685.00"},
+      {"description": "Infusion pump, monthly lease", "quantity": 14, "unit_price": "72.50"},
+      {"description": "Preventive maintenance coverage, monthly", "quantity": 1, "unit_price": "210.00"}
+    ],
+    "extra_lines": ["Lease No. 30-77185", "Payment 17 of 36", "Lease ends: 2027-04-30"]
+  },
+  {
+    "vendor_name": "Hexley Street Coffee Roasters",
+    "invoice_number": "HSC25-1186",
+    "invoice_date": "2025-09-15",
+    "date_format": "%d %b %Y",
+    "tax_rate": "0.01",
+    "labels": {
+      "invoice_number": "Order Invoice",
+      "invoice_date": "Roast and Ship Date",
+      "subtotal": "Item Total",
+      "tax": "Grocery Tax",
+      "total": "Order Total"
+    },
+    "line_items": [
+      {"description": "House blend, whole bean, 5 lb bag", "quantity": 12, "unit_price": "58.00"},
+      {"description": "Decaf, whole bean, 5 lb bag", "quantity": 3, "unit_price": "63.50"},
+      {"description": "Espresso blend, whole bean, 5 lb bag", "quantity": 8, "unit_price": "61.00"},
+      {"description": "Paper filters, 12 cup, pack of 1000", "quantity": 2, "unit_price": "17.25"}
+    ],
+    "extra_lines": ["Roast lot: 0915-C", "Best by: 15 Mar 2026"]
+  },
+  {
+    "vendor_name": "Brackwater Towing",
+    "invoice_number": "T-77093",
+    "invoice_date": "2025-09-21",
+    "date_format": "%m/%d/%Y",
+    "tax_rate": "0",
+    "labels": {
+      "invoice_number": "Tow Ticket #",
+      "invoice_date": "Tow Date",
+      "subtotal": "Fees",
+      "tax": "Tax",
+      "total": "Total Fees Due"
+    },
+    "line_items": [
+      {"description": "Hook-up fee, light duty", "quantity": 1, "unit_price": "95.00"},
+      {"description": "Mileage, per loaded mile", "quantity": 27, "unit_price": "4.50"},
+      {"description": "After hours surcharge", "quantity": 1, "unit_price": "50.00"}
+    ],
+    "extra_lines": ["Truck No. 6", "Dispatch time: 11:42 PM", "Odometer: 84,310"]
+  },
+  {
+    "vendor_name": "Solvane Industrial Adhesives",
+    "invoice_number": "SIA-90-88124-01",
+    "invoice_date": "2025-10-06",
+    "date_format": "%B %d, %Y",
+    "tax_rate": "0.0445",
+    "labels": {
+      "invoice_number": "Commercial Invoice No.",
+      "invoice_date": "Invoice Date",
+      "subtotal": "Total Before Tax",
+      "tax": "Sales and Use Tax",
+      "total": "Total Invoice Amount"
+    },
+    "line_items": [
+      {"description": "Two-part epoxy, 5 gallon kit", "quantity": 9, "unit_price": "386.00"},
+      {"description": "Static mixing nozzle, bag of 50", "quantity": 4, "unit_price": "71.20"},
+      {"description": "Solvent cleaner, 1 gallon", "quantity": 12, "unit_price": "29.95"},
+      {"description": "Hazardous material handling", "quantity": 1, "unit_price": "65.00"}
+    ],
+    "extra_lines": ["Purchase Order: 4500019382", "Batch: EP-2508-44", "Payment terms: 2% 10, Net 30"]
+  },
+  {
+    "vendor_name": "Little Quarry Daycare",
+    "invoice_number": "OCT-41",
+    "invoice_date": "2025-10-10",
+    "date_format": "%m/%d/%Y",
+    "tax_rate": "0",
+    "labels": {
+      "invoice_number": "Bill No.",
+      "invoice_date": "Bill Date",
+      "subtotal": "Care Charges",
+      "tax": "Tax",
+      "total": "Family Total"
+    },
+    "line_items": [
+      {"description": "Toddler room, full week", "quantity": 4, "unit_price": "295.00"},
+      {"description": "Late pickup, per 15 minutes", "quantity": 2, "unit_price": "10.00"},
+      {"description": "Field trip fee, pumpkin farm", "quantity": 1, "unit_price": "14.00"}
+    ],
+    "extra_lines": ["Family account: 0067", "Closed: 11/27/2025 and 11/28/2025"]
+  },
+  {
+    "vendor_name": "Varrick and Stowe Translation Services",
+    "invoice_number": "VS/2025/318",
+    "invoice_date": "2025-10-22",
+    "date_format": "%d %b %Y",
+    "tax_rate": "0",
+    "labels": {
+      "invoice_number": "Our Reference",
+      "invoice_date": "Date of Invoice",
+      "subtotal": "Net",
+      "tax": "Tax",
+      "total": "Total Payable"
+    },
+    "line_items": [
+      {"description": "Technical manual, German to English, per 100 words", "quantity": 184, "unit_price": "17.00"},
+      {"description": "Second reviewer pass, per hour", "quantity": 11, "unit_price": "58.00"},
+      {"description": "Certified translation stamp, per document", "quantity": 2, "unit_price": "35.00"}
+    ],
+    "extra_lines": ["Your Reference: MAN-0425-DE", "Files delivered: 20 Oct 2025"]
+  },
+  {
+    "vendor_name": "Ember Knoll Chimney and Hearth",
+    "invoice_number": "EK-8850",
+    "invoice_date": "2025-11-03",
+    "date_format": "%B %d, %Y",
+    "tax_rate": "0.06",
+    "labels": {
+      "invoice_number": "Work Order/Invoice",
+      "invoice_date": "Work Performed",
+      "subtotal": "Job Subtotal",
+      "tax": "Tax",
+      "total": "Job Total"
+    },
+    "line_items": [
+      {"description": "Chimney sweep and level 1 inspection", "quantity": 2, "unit_price": "219.00"},
+      {"description": "Stainless chimney cap, 13 x 13 in., installed", "quantity": 1, "unit_price": "248.00"}
+    ],
+    "extra_lines": ["Certificate No. 25-3071", "Reinspect by: November 3, 2026"]
+  },
+  {
+    "vendor_name": "Nettlecombe Uniform and Linen",
+    "invoice_number": "R12-4490781",
+    "invoice_date": "2025-11-14",
+    "date_format": "%m/%d/%Y",
+    "tax_rate": "0.0675",
+    "labels": {
+      "invoice_number": "Delivery Invoice",
+      "invoice_date": "Delivery Date",
+      "subtotal": "Weekly Charges",
+      "tax": "Sales Tax",
+      "total": "Total This Delivery"
+    },
+    "line_items": [
+      {"description": "Chef coat, white, weekly rental", "quantity": 22, "unit_price": "1.95"},
+      {"description": "Bib apron, black, weekly rental", "quantity": 40, "unit_price": "0.85"},
+      {"description": "Bar towel, weekly rental", "quantity": 150, "unit_price": "0.22"},
+      {"description": "Floor mat, 4 x 6 ft, weekly rental", "quantity": 5, "unit_price": "6.40"},
+      {"description": "Lost garment replacement", "quantity": 1, "unit_price": "27.50"},
+      {"description": "Route service charge", "quantity": 1, "unit_price": "12.00"}
+    ],
+    "extra_lines": ["Route 12, Stop 31", "Next delivery: 11/21/2025", "Customer No. 209944"]
+  },
+  {
+    "vendor_name": "Aldergrove Signal Radio Advertising",
+    "invoice_number": "AGS-1125-0063",
+    "invoice_date": "2025-11-30",
+    "date_format": "%Y-%m-%d",
+    "tax_rate": "0",
+    "labels": {
+      "invoice_number": "Broadcast Invoice",
+      "invoice_date": "Broadcast Month End",
+      "subtotal": "Gross Billing",
+      "tax": "Tax",
+      "total": "Net Due"
+    },
+    "line_items": [
+      {"description": "30 second spot, morning drive", "quantity": 40, "unit_price": "85.00"},
+      {"description": "30 second spot, midday", "quantity": 30, "unit_price": "52.00"},
+      {"description": "Spot production, voice and mix", "quantity": 1, "unit_price": "250.00"}
+    ],
+    "extra_lines": ["Flight dates: 2025-11-03 to 2025-11-30", "Contract: 18807", "Estimate No. 553"]
+  },
+  {
+    "vendor_name": "Pocketful of Pine Toys",
+    "invoice_number": "PPT-000219",
+    "invoice_date": "2025-12-05",
+    "date_format": "%B %d, %Y",
+    "tax_rate": "0.045",
+    "labels": {
+      "invoice_number": "Invoice Number",
+      "invoice_date": "Order Date",
+      "subtotal": "Merchandise",
+      "tax": "Tax",
+      "total": "You Owe"
+    },
+    "line_items": [
+      {"description": "Wooden train set, 24 piece", "quantity": 15, "unit_price": "34.00"},
+      {"description": "Stacking animals, set of 6", "quantity": 20, "unit_price": "18.50"},
+      {"description": "Maple building blocks, 50 count", "quantity": 12, "unit_price": "29.00"},
+      {"description": "Pull-along duck", "quantity": 24, "unit_price": "11.75"},
+      {"description": "Counter display rack", "quantity": 1, "unit_price": "40.00"}
+    ],
+    "extra_lines": ["Ship by: December 9, 2025", "Retailer code: NW-58"]
+  },
+  {
+    "vendor_name": "Greyloch Court Reporting",
+    "invoice_number": "GCR.12.7718",
+    "invoice_date": "2025-12-18",
+    "date_format": "%d %b %Y",
+    "tax_rate": "0",
+    "labels": {
+      "invoice_number": "Transcript Invoice No.",
+      "invoice_date": "Invoiced",
+      "subtotal": "Reporting Fees",
+      "tax": "Tax",
+      "total": "Total Due"
+    },
+    "line_items": [
+      {"description": "Deposition transcript, original, per page", "quantity": 212, "unit_price": "4.85"},
+      {"description": "Appearance fee, half day", "quantity": 1, "unit_price": "175.00"},
+      {"description": "Exhibit scanning, per page", "quantity": 96, "unit_price": "0.35"}
+    ],
+    "extra_lines": ["Case No. 25-CV-04417", "Deposition date: 04 Dec 2025", "Pages 1 through 212"]
+  },
+  {
+    "vendor_name": "Fathom and Rye Restaurant Equipment",
+    "invoice_number": "FR26-00015",
+    "invoice_date": "2026-01-07",
+    "date_format": "%m/%d/%Y",
+    "tax_rate": "0.0775",
+    "labels": {
+      "invoice_number": "Invoice #",
+      "invoice_date": "Invoice Date",
+      "subtotal": "Equipment Subtotal",
+      "tax": "Sales Tax",
+      "total": "Invoice Balance"
+    },
+    "line_items": [
+      {"description": "Undercounter refrigerator, 48 in.", "quantity": 1, "unit_price": "2389.00"},
+      {"description": "Stainless prep table, 30 x 72 in.", "quantity": 2, "unit_price": "344.00"},
+      {"description": "Sheet pan rack, 20 tier, with casters", "quantity": 3, "unit_price": "142.50"},
+      {"description": "Freight and inside delivery", "quantity": 1, "unit_price": "265.00"}
+    ],
+    "extra_lines": ["Serial No. UR48-7730926", "Warranty ends: 01/07/2029"]
+  },
+  {
+    "vendor_name": "Thornapple Accounting Group",
+    "invoice_number": "10277-26",
+    "invoice_date": "2026-01-23",
+    "date_format": "%B %d, %Y",
+    "tax_rate": "0",
+    "labels": {
+      "invoice_number": "Client Invoice",
+      "invoice_date": "Date Prepared",
+      "subtotal": "Fees for Services",
+      "tax": "Sales Tax",
+      "total": "Total Fees"
+    },
+    "line_items": [
+      {"description": "Monthly bookkeeping, December", "quantity": 1, "unit_price": "425.00"},
+      {"description": "Payroll processing, per employee", "quantity": 19, "unit_price": "6.50"},
+      {"description": "Year-end contractor forms, each", "quantity": 7, "unit_price": "12.00"}
+    ],
+    "extra_lines": ["Client No. 10277", "Engagement letter dated November 14, 2025", "Payable by February 22, 2026"]
+  },
+  {
+    "vendor_name": "Wickersham Falls Community Theater",
+    "invoice_number": "GRP-26-08",
+    "invoice_date": "2026-02-02",
+    "date_format": "%m/%d/%Y",
+    "tax_rate": "0.03",
+    "labels": {
+      "invoice_number": "Group Sales Invoice",
+      "invoice_date": "Booked On",
+      "subtotal": "Ticket Subtotal",
+      "tax": "Admission Tax",
+      "total": "Total for Group"
+    },
+    "line_items": [
+      {"description": "Matinee ticket, student", "quantity": 58, "unit_price": "9.00"},
+      {"description": "Matinee ticket, chaperone", "quantity": 6, "unit_price": "14.00"}
+    ],
+    "extra_lines": ["Performance: 03/12/2026 at 1:00 PM", "Seats held until 02/20/2026", "Confirmation: 7QK-331"]
+  },
+  {
+    "vendor_name": "Ironvale Tool and Die",
+    "invoice_number": "ITD 60519",
+    "invoice_date": "2026-02-17",
+    "date_format": "%d %b %Y",
+    "tax_rate": "0.06",
+    "labels": {
+      "invoice_number": "Inv #",
+      "invoice_date": "Inv Date",
+      "subtotal": "Sub-total",
+      "tax": "Tax",
+      "total": "Total Amount"
+    },
+    "line_items": [
+      {"description": "Progressive die repair, station 4", "quantity": 1, "unit_price": "1940.00"},
+      {"description": "Punch, D2 steel, 0.375 in.", "quantity": 12, "unit_price": "47.30"},
+      {"description": "Surface grinding, per hour", "quantity": 7, "unit_price": "88.00"},
+      {"description": "Tryout run, per hour", "quantity": 2, "unit_price": "125.00"}
+    ],
+    "extra_lines": ["Your PO: M-20177", "Part No. 88-1406 Rev 2", "Packing slip: 33018"]
+  },
+  {
+    "vendor_name": "Saffron Ladder Yoga Studio",
+    "invoice_number": "SL-2026-019",
+    "invoice_date": "2026-03-01",
+    "date_format": "%Y-%m-%d",
+    "tax_rate": "0",
+    "labels": {
+      "invoice_number": "Invoice Code",
+      "invoice_date": "Created",
+      "subtotal": "Class Fees",
+      "tax": "Tax",
+      "total": "Amount to Pay"
+    },
+    "line_items": [
+      {"description": "Workplace yoga class, 45 minutes, onsite", "quantity": 8, "unit_price": "110.00"}
+    ],
+    "extra_lines": ["Classes held: 2026-02-03 to 2026-02-26", "Pay by: 2026-03-15"]
+  },
+  {
+    "vendor_name": "Cobbleton Auto Glass",
+    "invoice_number": "CAG-31-4096",
+    "invoice_date": "2026-03-13",
+    "date_format": "%m/%d/%Y",
+    "tax_rate": "0.085",
+    "labels": {
+      "invoice_number": "Repair Invoice No.",
+      "invoice_date": "Date In",
+      "subtotal": "Parts and Labor",
+      "tax": "Sales Tax",
+      "total": "Total Repair Cost"
+    },
+    "line_items": [
+      {"description": "Windshield, laminated, with sensor bracket", "quantity": 1, "unit_price": "318.00"},
+      {"description": "Urethane adhesive kit", "quantity": 1, "unit_price": "36.00"},
+      {"description": "Installation labor, per hour", "quantity": 2, "unit_price": "95.00"},
+      {"description": "Camera calibration", "quantity": 1, "unit_price": "225.00"}
+    ],
+    "extra_lines": ["Claim No. 260311-5582", "Deductible: $250.00", "Mileage in: 52,087"]
+  },
+  {
+    "vendor_name": "Underhill and Crane Moving Company",
+    "invoice_number": "UC-MV-5521",
+    "invoice_date": "2026-03-28",
+    "date_format": "%B %d, %Y",
+    "tax_rate": "0",
+    "labels": {
+      "invoice_number": "Move Number",
+      "invoice_date": "Move Date",
+      "subtotal": "Moving Charges",
+      "tax": "Tax",
+      "total": "Final Amount Due"
+    },
+    "line_items": [
+      {"description": "Three movers and truck, per hour", "quantity": 7, "unit_price": "189.00"},
+      {"description": "Wardrobe box", "quantity": 6, "unit_price": "17.00"},
+      {"description": "Mattress cover, queen", "quantity": 2, "unit_price": "9.50"},
+      {"description": "Piano handling, upright", "quantity": 1, "unit_price": "150.00"}
+    ],
+    "extra_lines": ["Estimate No. 5498 dated March 10, 2026", "Crew leader ID: 42"]
+  },
+  {
+    "vendor_name": "Brindlecopse Digital Marketing",
+    "invoice_number": "BDM_0000874",
+    "invoice_date": "2026-04-15",
+    "date_format": "%Y-%m-%d",
+    "tax_rate": "0",
+    "labels": {
+      "invoice_number": "Invoice No.",
+      "invoice_date": "Issued",
+      "subtotal": "Subtotal",
+      "tax": "Tax",
+      "total": "Balance Payable"
+    },
+    "line_items": [
+      {"description": "Search campaign management, April", "quantity": 1, "unit_price": "1350.00"},
+      {"description": "Blog article, 1200 words", "quantity": 4, "unit_price": "280.00"},
+      {"description": "Email newsletter design and send", "quantity": 2, "unit_price": "195.00"},
+      {"description": "Landing page revision, per hour", "quantity": 5, "unit_price": "105.00"},
+      {"description": "Monthly performance report", "quantity": 1, "unit_price": "120.00"}
+    ],
+    "extra_lines": ["Campaign ID: 660-218-4409", "Ad spend billed separately", "Retainer renews: 2026-07-01"]
+  },
+  {
+    "vendor_name": "Osgood Fen Pest Control",
+    "invoice_number": "00918-Q2",
+    "invoice_date": "2026-05-06",
+    "date_format": "%d %b %Y",
+    "tax_rate": "0.07",
+    "labels": {
+      "invoice_number": "Service Ticket",
+      "invoice_date": "Treatment Date",
+      "subtotal": "Service Charge",
+      "tax": "Tax",
+      "total": "Total Now Due"
+    },
+    "line_items": [
+      {"description": "Quarterly exterior treatment", "quantity": 1, "unit_price": "129.00"},
+      {"description": "Rodent bait station, serviced", "quantity": 8, "unit_price": "11.00"}
+    ],
+    "extra_lines": ["License No. PC-40881", "Next service: 05 Aug 2026"]
+  },
+  {
+    "vendor_name": "Meridian Tack and Feed",
+    "invoice_number": "MTF-5-1734",
+    "invoice_date": "2026-05-22",
+    "date_format": "%m/%d/%Y",
+    "tax_rate": "0.04",
+    "labels": {
+      "invoice_number": "Charge Invoice #",
+      "invoice_date": "Purchase Date",
+      "subtotal": "Sale Subtotal",
+      "tax": "Tax",
+      "total": "Charge Total"
+    },
+    "line_items": [
+      {"description": "Sweet feed, 50 lb bag", "quantity": 20, "unit_price": "18.75"},
+      {"description": "Timothy hay, square bale", "quantity": 60, "unit_price": "9.25"},
+      {"description": "Mineral block, 40 lb", "quantity": 4, "unit_price": "13.60"},
+      {"description": "Nylon halter, full size, red", "quantity": 3, "unit_price": "15.99"},
+      {"description": "Fly spray, 32 oz", "quantity": 6, "unit_price": "22.45"},
+      {"description": "Rubber feed pan, 8 qt", "quantity": 5, "unit_price": "10.80"},
+      {"description": "Pine shavings, 8 cu ft bale", "quantity": 30, "unit_price": "7.15"}
+    ],
+    "extra_lines": ["Farm account: 612", "Loaded at Dock 2", "Last payment received: 05/04/2026"]
+  },
+  {
+    "vendor_name": "Highmoor Elevator Inspection Bureau",
+    "invoice_number": "HEIB-INS-26-1408",
+    "invoice_date": "2026-06-11",
+    "date_format": "%B %d, %Y",
+    "tax_rate": "0",
+    "labels": {
+      "invoice_number": "Inspection Invoice No.",
+      "invoice_date": "Date of Inspection",
+      "subtotal": "Inspection Fees",
+      "tax": "Tax",
+      "total": "Total Remittance"
+    },
+    "line_items": [
+      {"description": "Annual inspection, hydraulic elevator", "quantity": 3, "unit_price": "240.00"},
+      {"description": "Five-year load test, witnessed", "quantity": 1, "unit_price": "410.00"},
+      {"description": "Certificate filing fee", "quantity": 3, "unit_price": "35.00"}
+    ],
+    "extra_lines": ["Building ID: 04-22917", "Certificates expire June 30, 2027"]
+  },
+  {
+    "vendor_name": "Juniper Slate Roofing",
+    "invoice_number": "JSR2607-3",
+    "invoice_date": "2026-07-09",
+    "date_format": "%d %b %Y",
+    "tax_rate": "0.05",
+    "labels": {
+      "invoice_number": "Progress Invoice",
+      "invoice_date": "Billing Date",
+      "subtotal": "Work Completed",
+      "tax": "Materials Tax",
+      "total": "Amount Now Due"
+    },
+    "line_items": [
+      {"description": "Tear-off of existing shingles, per square", "quantity": 28, "unit_price": "95.00"},
+      {"description": "Architectural shingles, installed, per square", "quantity": 28, "unit_price": "365.00"},
+      {"description": "Ice and water barrier, per roll", "quantity": 6, "unit_price": "88.50"},
+      {"description": "Ridge vent, per 4 ft section", "quantity": 15, "unit_price": "21.00"},
+      {"description": "Dumpster, 20 yard", "quantity": 1, "unit_price": "525.00"}
+    ],
+    "extra_lines": ["Permit: BLD-26-00833", "Progress billing 2 of 3", "Contract date: 18 May 2026"]
+  },
+  {
+    "vendor_name": "Velloway Stationers and Engraving",
+    "invoice_number": "V-26-H-442",
+    "invoice_date": "2026-08-20",
+    "date_format": "%m/%d/%Y",
+    "tax_rate": "0.09",
+    "labels": {
+      "invoice_number": "Reference No.",
+      "invoice_date": "Dated",
+      "subtotal": "Sum of Items",
+      "tax": "Sales Tax",
+      "total": "Total Payable"
+    },
+    "line_items": [
+      {"description": "Engraved invitation suite, per set", "quantity": 125, "unit_price": "6.80"},
+      {"description": "Envelope addressing, per envelope", "quantity": 125, "unit_price": "1.10"},
+      {"description": "Copper plate, custom monogram", "quantity": 1, "unit_price": "160.00"}
+    ],
+    "extra_lines": ["Order No. 442", "Ceremony date: 10/17/2026", "Reply cards due: 09/25/2026"]
+  },
+  {
+    "vendor_name": "Northumber Bay Seafood Distributors",
+    "invoice_number": "NBSD-1009-5573",
+    "invoice_date": "2026-10-09",
+    "date_format": "%Y-%m-%d",
+    "tax_rate": "0",
+    "labels": {
+      "invoice_number": "Sales Invoice",
+      "invoice_date": "Ship Date",
+      "subtotal": "Product Total",
+      "tax": "Tax",
+      "total": "Invoice Amount"
+    },
+    "line_items": [
+      {"description": "Atlantic cod fillet, skinless, per lb", "quantity": 80, "unit_price": "9.40"},
+      {"description": "Littleneck clams, 100 count bag", "quantity": 5, "unit_price": "38.00"},
+      {"description": "Sea scallops, dry pack, per lb", "quantity": 25, "unit_price": "24.75"},
+      {"description": "Crushed ice, 20 lb bag", "quantity": 10, "unit_price": "3.50"}
+    ],
+    "extra_lines": ["Harvest tag: MB-7-2210", "Use by: 2026-10-14", "Net weight: 105 lb plus shellfish"]
+  },
+  {
+    "vendor_name": "Clearwick Window Fashions",
+    "invoice_number": "CW-INV-73351",
+    "invoice_date": "2026-12-08",
+    "date_format": "%B %d, %Y",
+    "tax_rate": "0.0525",
+    "labels": {
+      "invoice_number": "Invoice Num.",
+      "invoice_date": "Installation Date",
+      "subtotal": "Pre-Tax Amount",
+      "tax": "Tax Charged",
+      "total": "Total With Tax"
+    },
+    "line_items": [
+      {"description": "Cellular shade, 34 x 60 in., light filtering", "quantity": 7, "unit_price": "134.00"},
+      {"description": "Roller shade, blackout, 72 x 60 in.", "quantity": 2, "unit_price": "212.00"},
+      {"description": "Installation, per window", "quantity": 9, "unit_price": "25.00"}
+    ],
+    "extra_lines": ["Quote valid through December 31, 2026", "Showroom order: 20963", "Payment due: January 7, 2027"]
+  }
+]

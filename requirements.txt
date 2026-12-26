@@ -2,3 +2,6 @@ pydantic>=2
 pyyaml
 reportlab
 pytest
+pypdfium2
+pillow
+numpy

@@ -1,0 +1,58 @@
+{
+  "vendor_name": "Kindlefen Native Plant Nursery",
+  "invoice_number": "NUR-61705",
+  "invoice_date": "2026-03-23",
+  "subtotal": "1189.45",
+  "tax": "77.31",
+  "total": "1266.76",
+  "line_items": [
+    {
+      "description": "Blue flag iris, quart pot",
+      "quantity": 32,
+      "unit_price": "7.20",
+      "amount": "230.40"
+    },
+    {
+      "description": "Soft rush, tray of 18 plugs",
+      "quantity": 5,
+      "unit_price": "41.50",
+      "amount": "207.50"
+    },
+    {
+      "description": "Swamp milkweed, gallon pot",
+      "quantity": 16,
+      "unit_price": "10.95",
+      "amount": "175.20"
+    },
+    {
+      "description": "Red twig dogwood, 3 gallon pot",
+      "quantity": 8,
+      "unit_price": "26.00",
+      "amount": "208.00"
+    },
+    {
+      "description": "Coir erosion mat, 50 foot roll",
+      "quantity": 3,
+      "unit_price": "59.80",
+      "amount": "179.40"
+    },
+    {
+      "description": "Hardwood stakes, bundle of 20",
+      "quantity": 6,
+      "unit_price": "12.45",
+      "amount": "74.70"
+    },
+    {
+      "description": "Plant identification marker",
+      "quantity": 35,
+      "unit_price": "0.55",
+      "amount": "19.25"
+    },
+    {
+      "description": "Flatbed delivery to planting site",
+      "quantity": 1,
+      "unit_price": "95.00",
+      "amount": "95.00"
+    }
+  ]
+}

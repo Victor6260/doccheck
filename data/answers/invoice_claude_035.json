@@ -1,0 +1,28 @@
+{
+  "vendor_name": "Zephyrine HVAC Services",
+  "invoice_number": null,
+  "invoice_date": "2025-05-12",
+  "subtotal": "893.05",
+  "tax": "71.44",
+  "total": "964.49",
+  "line_items": [
+    {
+      "description": "Rooftop unit spring tune-up",
+      "quantity": 4,
+      "unit_price": "159.00",
+      "amount": "636.00"
+    },
+    {
+      "description": "Pleated filter, 20 x 25 x 2, MERV 8",
+      "quantity": 16,
+      "unit_price": "11.40",
+      "amount": "182.40"
+    },
+    {
+      "description": "Contactor, 30 amp, replaced on unit 3",
+      "quantity": 1,
+      "unit_price": "74.65",
+      "amount": "74.65"
+    }
+  ]
+}

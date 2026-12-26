@@ -1,0 +1,40 @@
+{
+  "vendor_name": "Drumlark Court Resurfacing",
+  "invoice_number": "CR/3126-B",
+  "invoice_date": "2026-05-08",
+  "subtotal": "6811.40",
+  "tax": "476.80",
+  "total": "7288.20",
+  "line_items": [
+    {
+      "description": "Clean and prepare outdoor tennis court",
+      "quantity": 3,
+      "unit_price": "340.00",
+      "amount": "1020.00"
+    },
+    {
+      "description": "Fill surface cracks, per linear foot",
+      "quantity": 126,
+      "unit_price": "4.75",
+      "amount": "598.50"
+    },
+    {
+      "description": "Apply two acrylic color coats, per court",
+      "quantity": 3,
+      "unit_price": "1460.00",
+      "amount": "4380.00"
+    },
+    {
+      "description": "Paint regulation doubles lines, per court",
+      "quantity": 3,
+      "unit_price": "225.00",
+      "amount": "675.00"
+    },
+    {
+      "description": "Replace center strap anchor",
+      "quantity": 2,
+      "unit_price": "68.95",
+      "amount": "137.90"
+    }
+  ]
+}

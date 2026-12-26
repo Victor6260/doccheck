@@ -1,0 +1,34 @@
+{
+  "vendor_name": "Ravenna Spoke Bicycle Works",
+  "invoice_number": "RS#6640",
+  "invoice_date": "2025-06-16",
+  "subtotal": "439.39",
+  "tax": "43.94",
+  "total": "483.33",
+  "line_items": [
+    {
+      "description": "Full tune-up, geared bike",
+      "quantity": 2,
+      "unit_price": "120.00",
+      "amount": "240.00"
+    },
+    {
+      "description": "Chain, 11 speed",
+      "quantity": 1,
+      "unit_price": "39.99",
+      "amount": "39.99"
+    },
+    {
+      "description": "Tire, 700 x 32, puncture resistant",
+      "quantity": 2,
+      "unit_price": "54.95",
+      "amount": "109.90"
+    },
+    {
+      "description": "Brake pads, pair",
+      "quantity": 3,
+      "unit_price": "16.50",
+      "amount": "49.50"
+    }
+  ]
+}

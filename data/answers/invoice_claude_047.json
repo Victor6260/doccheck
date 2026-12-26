@@ -1,0 +1,28 @@
+{
+  "vendor_name": "Inkwell and Otter Print Shop",
+  "invoice_number": "J25-0714",
+  "invoice_date": "2025-05-20",
+  "subtotal": "1005.00",
+  "tax": "62.81",
+  "total": "1067.81",
+  "line_items": [
+    {
+      "description": "Business cards, 16 pt matte, box of 500",
+      "quantity": 7,
+      "unit_price": "48.00",
+      "amount": "336.00"
+    },
+    {
+      "description": "Tri-fold brochure, 100 lb gloss, per 1000",
+      "quantity": 2,
+      "unit_price": "312.00",
+      "amount": "624.00"
+    },
+    {
+      "description": "File setup and proof",
+      "quantity": 1,
+      "unit_price": "45.00",
+      "amount": "45.00"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "vendor_name": "Chimeburrow Audio Description",
+  "invoice_number": "AD-06-26-7B",
+  "invoice_date": "2026-06-26",
+  "subtotal": "1573.00",
+  "tax": "0.00",
+  "total": "1573.00",
+  "line_items": [
+    {
+      "description": "Write descriptive narration, per finished minute",
+      "quantity": 48,
+      "unit_price": "18.50",
+      "amount": "888.00"
+    },
+    {
+      "description": "Narration recording session",
+      "quantity": 1,
+      "unit_price": "425.00",
+      "amount": "425.00"
+    },
+    {
+      "description": "Mix narration into stereo master",
+      "quantity": 1,
+      "unit_price": "260.00",
+      "amount": "260.00"
+    }
+  ]
+}

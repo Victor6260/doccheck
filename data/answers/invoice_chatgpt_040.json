@@ -1,0 +1,34 @@
+{
+  "vendor_name": "Bristlemoon Chimney Sweep",
+  "invoice_number": "SW-8/26-303",
+  "invoice_date": "2026-08-24",
+  "subtotal": "1005.75",
+  "tax": null,
+  "total": "1071.12",
+  "line_items": [
+    {
+      "description": "Sweep masonry fireplace flue",
+      "quantity": 3,
+      "unit_price": "149.00",
+      "amount": "447.00"
+    },
+    {
+      "description": "Video inspection of flue liner",
+      "quantity": 1,
+      "unit_price": "95.00",
+      "amount": "95.00"
+    },
+    {
+      "description": "Fit stainless rain cap",
+      "quantity": 2,
+      "unit_price": "172.50",
+      "amount": "345.00"
+    },
+    {
+      "description": "Seal chimney crown hairline cracks",
+      "quantity": 1,
+      "unit_price": "118.75",
+      "amount": "118.75"
+    }
+  ]
+}

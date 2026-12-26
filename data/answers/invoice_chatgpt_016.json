@@ -1,0 +1,58 @@
+{
+  "vendor_name": "Everquoin Parcel Systems",
+  "invoice_number": "PS00064002",
+  "invoice_date": "2025-11-06",
+  "subtotal": "1519.39",
+  "tax": "123.45",
+  "total": "1642.84",
+  "line_items": [
+    {
+      "description": "Thermal shipping label, roll of 500",
+      "quantity": 16,
+      "unit_price": "14.25",
+      "amount": "228.00"
+    },
+    {
+      "description": "Padded paper mailer, 9 by 12 inch",
+      "quantity": 750,
+      "unit_price": "0.43",
+      "amount": "322.50"
+    },
+    {
+      "description": "Reinforced packing tape, case of 24 rolls",
+      "quantity": 3,
+      "unit_price": "92.80",
+      "amount": "278.40"
+    },
+    {
+      "description": "Handheld tape dispenser",
+      "quantity": 6,
+      "unit_price": "12.99",
+      "amount": "77.94"
+    },
+    {
+      "description": "Corrugated book wrap, bundle of 25",
+      "quantity": 10,
+      "unit_price": "17.60",
+      "amount": "176.00"
+    },
+    {
+      "description": "Paper void fill, 900 foot roll",
+      "quantity": 4,
+      "unit_price": "38.75",
+      "amount": "155.00"
+    },
+    {
+      "description": "Parcel scale with remote display",
+      "quantity": 2,
+      "unit_price": "124.90",
+      "amount": "249.80"
+    },
+    {
+      "description": "Thermal printer cleaning pen",
+      "quantity": 5,
+      "unit_price": "6.35",
+      "amount": "31.75"
+    }
+  ]
+}

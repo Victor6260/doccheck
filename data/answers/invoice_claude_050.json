@@ -1,0 +1,34 @@
+{
+  "vendor_name": "Cobbleton Auto Glass",
+  "invoice_number": "CAG-31-4096",
+  "invoice_date": "2026-03-13",
+  "subtotal": "769.00",
+  "tax": "65.37",
+  "total": "834.37",
+  "line_items": [
+    {
+      "description": "Windshield, laminated, with sensor bracket",
+      "quantity": 1,
+      "unit_price": "318.00",
+      "amount": "318.00"
+    },
+    {
+      "description": "Urethane adhesive kit",
+      "quantity": 1,
+      "unit_price": "36.00",
+      "amount": "36.00"
+    },
+    {
+      "description": "Installation labor, per hour",
+      "quantity": 2,
+      "unit_price": "95.00",
+      "amount": "190.00"
+    },
+    {
+      "description": "Camera calibration",
+      "quantity": 1,
+      "unit_price": "225.00",
+      "amount": "225.00"
+    }
+  ]
+}

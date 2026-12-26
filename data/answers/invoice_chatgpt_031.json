@@ -1,0 +1,34 @@
+{
+  "vendor_name": "Ashpetal Mosaic House",
+  "invoice_number": null,
+  "invoice_date": "2025-01-27",
+  "subtotal": "491.25",
+  "tax": "49.13",
+  "total": "540.38",
+  "line_items": [
+    {
+      "description": "Sea green glass tile, sheet of 144",
+      "quantity": 22,
+      "unit_price": "14.85",
+      "amount": "326.70"
+    },
+    {
+      "description": "Ivory border tile, 12 inch strip",
+      "quantity": 16,
+      "unit_price": "7.00",
+      "amount": "112.00"
+    },
+    {
+      "description": "White grout, 2 pound pouch",
+      "quantity": 3,
+      "unit_price": "11.25",
+      "amount": "33.75"
+    },
+    {
+      "description": "Rubber grout float",
+      "quantity": 2,
+      "unit_price": "9.40",
+      "amount": "18.80"
+    }
+  ]
+}

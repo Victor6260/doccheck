@@ -1,0 +1,52 @@
+{
+  "vendor_name": "Dovelt Lantern and Stage Power",
+  "invoice_number": "DLS-0099/10",
+  "invoice_date": "2026-10-05",
+  "subtotal": "1596.50",
+  "tax": "151.67",
+  "total": "1748.17",
+  "line_items": [
+    {
+      "description": "Battery uplight, weekend rental",
+      "quantity": 24,
+      "unit_price": "22.00",
+      "amount": "528.00"
+    },
+    {
+      "description": "Lighting control desk, weekend rental",
+      "quantity": 1,
+      "unit_price": "185.00",
+      "amount": "185.00"
+    },
+    {
+      "description": "Outdoor cable ramp, 3 foot section",
+      "quantity": 10,
+      "unit_price": "11.50",
+      "amount": "115.00"
+    },
+    {
+      "description": "Power distribution box, weekend rental",
+      "quantity": 2,
+      "unit_price": "65.00",
+      "amount": "130.00"
+    },
+    {
+      "description": "Stage power setup crew, per hour",
+      "quantity": 4,
+      "unit_price": "120.00",
+      "amount": "480.00"
+    },
+    {
+      "description": "Late night equipment collection",
+      "quantity": 1,
+      "unit_price": "145.00",
+      "amount": "145.00"
+    },
+    {
+      "description": "Replacement lens cap",
+      "quantity": 3,
+      "unit_price": "4.50",
+      "amount": "13.50"
+    }
+  ]
+}

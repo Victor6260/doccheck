@@ -1,0 +1,46 @@
+{
+  "vendor_name": "Nettlecombe Uniform and Linen",
+  "invoice_number": "R12-4490781",
+  "invoice_date": "2025-11-14",
+  "subtotal": "181.40",
+  "tax": "12.24",
+  "total": "193.64",
+  "line_items": [
+    {
+      "description": "Chef coat, white, weekly rental",
+      "quantity": 22,
+      "unit_price": "1.95",
+      "amount": "42.90"
+    },
+    {
+      "description": "Bib apron, black, weekly rental",
+      "quantity": 40,
+      "unit_price": "0.85",
+      "amount": "34.00"
+    },
+    {
+      "description": "Bar towel, weekly rental",
+      "quantity": 150,
+      "unit_price": "0.22",
+      "amount": "33.00"
+    },
+    {
+      "description": "Floor mat, 4 x 6 ft, weekly rental",
+      "quantity": 5,
+      "unit_price": "6.40",
+      "amount": "32.00"
+    },
+    {
+      "description": "Lost garment replacement",
+      "quantity": 1,
+      "unit_price": "27.50",
+      "amount": "27.50"
+    },
+    {
+      "description": "Route service charge",
+      "quantity": 1,
+      "unit_price": "12.00",
+      "amount": "12.00"
+    }
+  ]
+}

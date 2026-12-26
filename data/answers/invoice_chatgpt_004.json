@@ -1,0 +1,40 @@
+{
+  "vendor_name": "Fablemoor Museum Mounts",
+  "invoice_number": "EXH.125.049",
+  "invoice_date": "2025-12-29",
+  "subtotal": "2328.10",
+  "tax": "139.69",
+  "total": "2467.79",
+  "line_items": [
+    {
+      "description": "Custom brass stand for ceramic vessel",
+      "quantity": 7,
+      "unit_price": "164.50",
+      "amount": "1151.50"
+    },
+    {
+      "description": "Clear acrylic book cradle, adjustable",
+      "quantity": 4,
+      "unit_price": "98.00",
+      "amount": "392.00"
+    },
+    {
+      "description": "Archival padding for display supports, per set",
+      "quantity": 11,
+      "unit_price": "12.60",
+      "amount": "138.60"
+    },
+    {
+      "description": "Powder coating, matte charcoal finish",
+      "quantity": 7,
+      "unit_price": "25.00",
+      "amount": "175.00"
+    },
+    {
+      "description": "On-site case fitting, per hour",
+      "quantity": 6,
+      "unit_price": "78.50",
+      "amount": "471.00"
+    }
+  ]
+}

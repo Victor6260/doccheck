@@ -1,0 +1,28 @@
+{
+  "vendor_name": "Orrin Lake Water Testing Laboratory",
+  "invoice_number": "LAB-250623-017",
+  "invoice_date": null,
+  "subtotal": "879.00",
+  "tax": "0.00",
+  "total": "879.00",
+  "line_items": [
+    {
+      "description": "Coliform bacteria screen, per sample",
+      "quantity": 12,
+      "unit_price": "32.00",
+      "amount": "384.00"
+    },
+    {
+      "description": "Lead and copper panel, per sample",
+      "quantity": 6,
+      "unit_price": "58.00",
+      "amount": "348.00"
+    },
+    {
+      "description": "Nitrate analysis, per sample",
+      "quantity": 6,
+      "unit_price": "24.50",
+      "amount": "147.00"
+    }
+  ]
+}

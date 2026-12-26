@@ -1,0 +1,28 @@
+{
+  "vendor_name": "Rookfern Records Transfer",
+  "invoice_number": "000018-FY25",
+  "invoice_date": "2025-08-05",
+  "subtotal": "1246.80",
+  "tax": "0.00",
+  "total": "1246.80",
+  "line_items": [
+    {
+      "description": "Letter size document scanning, per image",
+      "quantity": 12840,
+      "unit_price": "0.07",
+      "amount": "898.80"
+    },
+    {
+      "description": "Indexing by folder and year, per folder",
+      "quantity": 216,
+      "unit_price": "1.25",
+      "amount": "270.00"
+    },
+    {
+      "description": "Return of archive cartons by courier",
+      "quantity": 1,
+      "unit_price": "78.00",
+      "amount": "78.00"
+    }
+  ]
+}

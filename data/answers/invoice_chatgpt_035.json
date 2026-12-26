@@ -1,0 +1,52 @@
+{
+  "vendor_name": "Frostlatch Commercial Refrigeration",
+  "invoice_number": "FC-26-9832-A",
+  "invoice_date": "2026-12-14",
+  "subtotal": "743.05",
+  "tax": "65.95",
+  "total": null,
+  "line_items": [
+    {
+      "description": "After-hours walk-in cooler service call",
+      "quantity": 1,
+      "unit_price": "165.00",
+      "amount": "165.00"
+    },
+    {
+      "description": "Evaporator fan motor, 115 volt",
+      "quantity": 1,
+      "unit_price": "218.65",
+      "amount": "218.65"
+    },
+    {
+      "description": "Fan blade, 8 inch",
+      "quantity": 1,
+      "unit_price": "31.90",
+      "amount": "31.90"
+    },
+    {
+      "description": "Insulated wire connector",
+      "quantity": 6,
+      "unit_price": "0.85",
+      "amount": "5.10"
+    },
+    {
+      "description": "Installation labor, per hour",
+      "quantity": 2,
+      "unit_price": "98.00",
+      "amount": "196.00"
+    },
+    {
+      "description": "Condenser coil cleaning",
+      "quantity": 1,
+      "unit_price": "46.50",
+      "amount": "46.50"
+    },
+    {
+      "description": "Door gasket, cut to length",
+      "quantity": 2,
+      "unit_price": "39.95",
+      "amount": "79.90"
+    }
+  ]
+}

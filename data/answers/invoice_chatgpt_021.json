@@ -1,0 +1,34 @@
+{
+  "vendor_name": "Dewspoke",
+  "invoice_number": "00073491",
+  "invoice_date": "2026-06-18",
+  "subtotal": "376.70",
+  "tax": "31.08",
+  "total": "407.78",
+  "line_items": [
+    {
+      "description": "Cargo bike rear wheel rebuild",
+      "quantity": 2,
+      "unit_price": "86.00",
+      "amount": "172.00"
+    },
+    {
+      "description": "Stainless spoke with brass nipple",
+      "quantity": 72,
+      "unit_price": "1.15",
+      "amount": "82.80"
+    },
+    {
+      "description": "Rim tape, 24 inch",
+      "quantity": 2,
+      "unit_price": "5.95",
+      "amount": "11.90"
+    },
+    {
+      "description": "Hydraulic brake bleed",
+      "quantity": 4,
+      "unit_price": "27.50",
+      "amount": "110.00"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "vendor_name": "Brindlecopse Digital Marketing",
+  "invoice_number": "BDM_0000874",
+  "invoice_date": "2026-04-15",
+  "subtotal": "3505.00",
+  "tax": "0.00",
+  "total": "3505.00",
+  "line_items": [
+    {
+      "description": "Search campaign management, April",
+      "quantity": 1,
+      "unit_price": "1350.00",
+      "amount": "1350.00"
+    },
+    {
+      "description": "Blog article, 1200 words",
+      "quantity": 4,
+      "unit_price": "280.00",
+      "amount": "1120.00"
+    },
+    {
+      "description": "Email newsletter design and send",
+      "quantity": 2,
+      "unit_price": "195.00",
+      "amount": "390.00"
+    },
+    {
+      "description": "Landing page revision, per hour",
+      "quantity": 5,
+      "unit_price": "105.00",
+      "amount": "525.00"
+    },
+    {
+      "description": "Monthly performance report",
+      "quantity": 1,
+      "unit_price": "120.00",
+      "amount": "120.00"
+    }
+  ]
+}

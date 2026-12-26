@@ -1,0 +1,58 @@
+{
+  "vendor_name": "Pebblewisp Soapmaking Supplies",
+  "invoice_number": "PW/06582/1",
+  "invoice_date": "2026-07-06",
+  "subtotal": "509.75",
+  "tax": "44.60",
+  "total": "554.35",
+  "line_items": [
+    {
+      "description": "Unscented glycerin soap base, 10 pound block",
+      "quantity": 5,
+      "unit_price": "34.80",
+      "amount": "174.00"
+    },
+    {
+      "description": "Silicone loaf mold with wooden cradle",
+      "quantity": 4,
+      "unit_price": "29.95",
+      "amount": "119.80"
+    },
+    {
+      "description": "Crinkle cut soap blade",
+      "quantity": 2,
+      "unit_price": "8.50",
+      "amount": "17.00"
+    },
+    {
+      "description": "Dried lavender buds, 8 ounce pouch",
+      "quantity": 3,
+      "unit_price": "12.85",
+      "amount": "38.55"
+    },
+    {
+      "description": "Ground oatmeal, 1 pound bag",
+      "quantity": 2,
+      "unit_price": "6.45",
+      "amount": "12.90"
+    },
+    {
+      "description": "Kraft paper soap sleeve",
+      "quantity": 400,
+      "unit_price": "0.16",
+      "amount": "64.00"
+    },
+    {
+      "description": "Round seal labels, roll of 250",
+      "quantity": 2,
+      "unit_price": "7.25",
+      "amount": "14.50"
+    },
+    {
+      "description": "Slatted curing rack",
+      "quantity": 3,
+      "unit_price": "23.00",
+      "amount": "69.00"
+    }
+  ]
+}

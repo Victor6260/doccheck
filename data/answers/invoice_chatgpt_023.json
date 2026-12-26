@@ -1,0 +1,16 @@
+{
+  "vendor_name": "Hushweft",
+  "invoice_number": "26/00104",
+  "invoice_date": "2026-01-29",
+  "subtotal": "297.00",
+  "tax": "11.88",
+  "total": "308.88",
+  "line_items": [
+    {
+      "description": "Acoustic curtain rental for rehearsal room, per panel",
+      "quantity": 12,
+      "unit_price": "24.75",
+      "amount": "297.00"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "vendor_name": "Aldergrove Signal Radio Advertising",
+  "invoice_number": "AGS-1125-0063",
+  "invoice_date": "2025-11-30",
+  "subtotal": "5210.00",
+  "tax": "0.00",
+  "total": "5210.00",
+  "line_items": [
+    {
+      "description": "30 second spot, morning drive",
+      "quantity": 40,
+      "unit_price": "85.00",
+      "amount": "3400.00"
+    },
+    {
+      "description": "30 second spot, midday",
+      "quantity": 30,
+      "unit_price": "52.00",
+      "amount": "1560.00"
+    },
+    {
+      "description": "Spot production, voice and mix",
+      "quantity": 1,
+      "unit_price": "250.00",
+      "amount": "250.00"
+    }
+  ]
+}

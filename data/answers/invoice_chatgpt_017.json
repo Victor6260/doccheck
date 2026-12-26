@@ -1,0 +1,40 @@
+{
+  "vendor_name": "Cinderleap Kiln Furniture Co.",
+  "invoice_number": "28641-K",
+  "invoice_date": "2026-11-09",
+  "subtotal": "613.90",
+  "tax": "46.04",
+  "total": "659.94",
+  "line_items": [
+    {
+      "description": "Half round kiln shelf, 21 inch",
+      "quantity": 8,
+      "unit_price": "52.95",
+      "amount": "423.60"
+    },
+    {
+      "description": "Square kiln post, 3 inch",
+      "quantity": 24,
+      "unit_price": "3.25",
+      "amount": "78.00"
+    },
+    {
+      "description": "Square kiln post, 6 inch",
+      "quantity": 12,
+      "unit_price": "4.80",
+      "amount": "57.60"
+    },
+    {
+      "description": "Kiln wash, 5 pound bag",
+      "quantity": 2,
+      "unit_price": "17.60",
+      "amount": "35.20"
+    },
+    {
+      "description": "Vent plug, tapered",
+      "quantity": 3,
+      "unit_price": "6.50",
+      "amount": "19.50"
+    }
+  ]
+}

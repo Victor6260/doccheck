@@ -1,0 +1,22 @@
+{
+  "vendor_name": "Lumenfall Photography",
+  "invoice_number": "LF-MAR-09",
+  "invoice_date": null,
+  "subtotal": "1146.00",
+  "tax": "57.30",
+  "total": "1203.30",
+  "line_items": [
+    {
+      "description": "Product shoot, half day",
+      "quantity": 1,
+      "unit_price": "750.00",
+      "amount": "750.00"
+    },
+    {
+      "description": "Retouched image, high resolution",
+      "quantity": 22,
+      "unit_price": "18.00",
+      "amount": "396.00"
+    }
+  ]
+}

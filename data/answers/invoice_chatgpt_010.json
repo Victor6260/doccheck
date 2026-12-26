@@ -1,0 +1,28 @@
+{
+  "vendor_name": "Glyphmere",
+  "invoice_number": "G-0316.26.02",
+  "invoice_date": "2026-03-16",
+  "subtotal": "1385.00",
+  "tax": "0.00",
+  "total": "1385.00",
+  "line_items": [
+    {
+      "description": "Desktop typeface license for editorial team, per user",
+      "quantity": 9,
+      "unit_price": "65.00",
+      "amount": "585.00"
+    },
+    {
+      "description": "Annual web font license for one domain",
+      "quantity": 1,
+      "unit_price": "320.00",
+      "amount": "320.00"
+    },
+    {
+      "description": "Custom tabular numeral set",
+      "quantity": 1,
+      "unit_price": "480.00",
+      "amount": "480.00"
+    }
+  ]
+}

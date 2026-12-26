@@ -1,0 +1,34 @@
+{
+  "vendor_name": "Strand and Pellow Architects LLP",
+  "invoice_number": "2025.041.03",
+  "invoice_date": "2025-04-30",
+  "subtotal": "12445.20",
+  "tax": "0.00",
+  "total": "12445.20",
+  "line_items": [
+    {
+      "description": "Design development, principal architect, hours",
+      "quantity": 12,
+      "unit_price": "215.00",
+      "amount": "2580.00"
+    },
+    {
+      "description": "Design development, project architect, hours",
+      "quantity": 46,
+      "unit_price": "148.00",
+      "amount": "6808.00"
+    },
+    {
+      "description": "Drafting support, hours",
+      "quantity": 31,
+      "unit_price": "92.00",
+      "amount": "2852.00"
+    },
+    {
+      "description": "Large format printing, per sheet",
+      "quantity": 54,
+      "unit_price": "3.80",
+      "amount": "205.20"
+    }
+  ]
+}

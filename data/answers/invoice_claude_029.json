@@ -1,0 +1,22 @@
+{
+  "vendor_name": "Quellmark Cloud Backup",
+  "invoice_number": "QCB-2025-02-90316",
+  "invoice_date": "2025-02-28",
+  "subtotal": "321.00",
+  "tax": "26.48",
+  "total": "347.48",
+  "line_items": [
+    {
+      "description": "Business backup plan, monthly, per seat",
+      "quantity": 35,
+      "unit_price": "7.00",
+      "amount": "245.00"
+    },
+    {
+      "description": "Extra storage, 1 TB block",
+      "quantity": 4,
+      "unit_price": "19.00",
+      "amount": "76.00"
+    }
+  ]
+}

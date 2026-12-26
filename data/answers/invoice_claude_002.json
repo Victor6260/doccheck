@@ -1,0 +1,34 @@
+{
+  "vendor_name": "Solvane Industrial Adhesives",
+  "invoice_number": "SIA-90-88124-01",
+  "invoice_date": "2025-10-06",
+  "subtotal": "4183.20",
+  "tax": "186.15",
+  "total": "4369.35",
+  "line_items": [
+    {
+      "description": "Two-part epoxy, 5 gallon kit",
+      "quantity": 9,
+      "unit_price": "386.00",
+      "amount": "3474.00"
+    },
+    {
+      "description": "Static mixing nozzle, bag of 50",
+      "quantity": 4,
+      "unit_price": "71.20",
+      "amount": "284.80"
+    },
+    {
+      "description": "Solvent cleaner, 1 gallon",
+      "quantity": 12,
+      "unit_price": "29.95",
+      "amount": "359.40"
+    },
+    {
+      "description": "Hazardous material handling",
+      "quantity": 1,
+      "unit_price": "65.00",
+      "amount": "65.00"
+    }
+  ]
+}

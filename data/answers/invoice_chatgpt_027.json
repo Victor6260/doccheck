@@ -1,0 +1,46 @@
+{
+  "vendor_name": "Bramblequay Bakery Supply",
+  "invoice_number": "BQ80852",
+  "invoice_date": "2026-02-04",
+  "subtotal": "608.30",
+  "tax": "30.42",
+  "total": "638.72",
+  "line_items": [
+    {
+      "description": "Fluted tart rings, set of 6",
+      "quantity": 5,
+      "unit_price": "32.00",
+      "amount": "160.00"
+    },
+    {
+      "description": "Half sheet pan, heavy aluminum",
+      "quantity": 12,
+      "unit_price": "13.75",
+      "amount": "165.00"
+    },
+    {
+      "description": "Reusable pastry bag, 18 inch",
+      "quantity": 6,
+      "unit_price": "8.95",
+      "amount": "53.70"
+    },
+    {
+      "description": "Window cake box, pack of 25",
+      "quantity": 4,
+      "unit_price": "21.40",
+      "amount": "85.60"
+    },
+    {
+      "description": "Round cake board, 10 inch",
+      "quantity": 100,
+      "unit_price": "0.68",
+      "amount": "68.00"
+    },
+    {
+      "description": "Cooling rack for half sheet pan",
+      "quantity": 8,
+      "unit_price": "9.50",
+      "amount": "76.00"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "vendor_name": "Little Quarry Daycare",
+  "invoice_number": "OCT-41",
+  "invoice_date": "2025-10-10",
+  "subtotal": "1214.00",
+  "tax": "0.00",
+  "total": "1214.00",
+  "line_items": [
+    {
+      "description": "Toddler room, full week",
+      "quantity": 4,
+      "unit_price": "295.00",
+      "amount": "1180.00"
+    },
+    {
+      "description": "Late pickup, per 15 minutes",
+      "quantity": 2,
+      "unit_price": "10.00",
+      "amount": "20.00"
+    },
+    {
+      "description": "Field trip fee, pumpkin farm",
+      "quantity": 1,
+      "unit_price": "14.00",
+      "amount": "14.00"
+    }
+  ]
+}

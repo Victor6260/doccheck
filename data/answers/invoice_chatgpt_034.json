@@ -1,0 +1,22 @@
+{
+  "vendor_name": "Snowtiller Rail Yard Clearing",
+  "invoice_number": "Y26-3660-Z",
+  "invoice_date": "2026-12-31",
+  "subtotal": "2734.50",
+  "tax": "246.11",
+  "total": null,
+  "line_items": [
+    {
+      "description": "Loader and operator for platform snow removal, per hour",
+      "quantity": 9,
+      "unit_price": "178.50",
+      "amount": "1606.50"
+    },
+    {
+      "description": "Haul snow to disposal site, per truckload",
+      "quantity": 12,
+      "unit_price": "94.00",
+      "amount": "1128.00"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "vendor_name": "Seven Larks Mobile Weighbridge Testing",
+  "invoice_number": "SL.402/26",
+  "invoice_date": "2026-02-17",
+  "subtotal": "1125.00",
+  "tax": "0.00",
+  "total": "1125.00",
+  "line_items": [
+    {
+      "description": "Truck scale accuracy test with certified weights",
+      "quantity": 1,
+      "unit_price": "1125.00",
+      "amount": "1125.00"
+    }
+  ]
+}

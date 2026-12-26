@@ -1,0 +1,28 @@
+{
+  "vendor_name": "Siltglass Geotechnical Instruments",
+  "invoice_number": "SGI/26/0903-A",
+  "invoice_date": "2026-09-03",
+  "subtotal": "1798.60",
+  "tax": "152.88",
+  "total": "1951.48",
+  "line_items": [
+    {
+      "description": "Digital borehole water level meter, 100 foot reel",
+      "quantity": 2,
+      "unit_price": "735.00",
+      "amount": "1470.00"
+    },
+    {
+      "description": "Spare stainless probe tip",
+      "quantity": 4,
+      "unit_price": "48.95",
+      "amount": "195.80"
+    },
+    {
+      "description": "Padded field case",
+      "quantity": 2,
+      "unit_price": "66.40",
+      "amount": "132.80"
+    }
+  ]
+}

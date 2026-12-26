@@ -1,0 +1,22 @@
+{
+  "vendor_name": "Hillquaver Dialect Coaching",
+  "invoice_number": "2025.6.19-D",
+  "invoice_date": "2025-06-19",
+  "subtotal": "1025.00",
+  "tax": "0.00",
+  "total": null,
+  "line_items": [
+    {
+      "description": "Group dialect rehearsal, two hour session",
+      "quantity": 4,
+      "unit_price": "215.00",
+      "amount": "860.00"
+    },
+    {
+      "description": "Custom pronunciation recording for cast",
+      "quantity": 1,
+      "unit_price": "165.00",
+      "amount": "165.00"
+    }
+  ]
+}

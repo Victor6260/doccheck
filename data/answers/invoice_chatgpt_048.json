@@ -1,0 +1,22 @@
+{
+  "vendor_name": "Juniper Spindle Honey House",
+  "invoice_number": "H0825-061",
+  "invoice_date": "2025-08-29",
+  "subtotal": "893.40",
+  "tax": "17.87",
+  "total": "911.27",
+  "line_items": [
+    {
+      "description": "Clover honey, case of 12 glass jars",
+      "quantity": 8,
+      "unit_price": "71.40",
+      "amount": "571.20"
+    },
+    {
+      "description": "Cut comb honey, 8 ounce carton",
+      "quantity": 36,
+      "unit_price": "8.95",
+      "amount": "322.20"
+    }
+  ]
+}

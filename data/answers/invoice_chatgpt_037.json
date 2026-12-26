@@ -1,0 +1,40 @@
+{
+  "vendor_name": "Sprucetide Window Fittings",
+  "invoice_number": "W-10284-03",
+  "invoice_date": "2025-03-31",
+  "subtotal": "806.70",
+  "tax": null,
+  "total": "881.32",
+  "line_items": [
+    {
+      "description": "Brushed brass sash lock",
+      "quantity": 18,
+      "unit_price": "13.95",
+      "amount": "251.10"
+    },
+    {
+      "description": "Matching sash lift, pair",
+      "quantity": 18,
+      "unit_price": "9.60",
+      "amount": "172.80"
+    },
+    {
+      "description": "Braided cotton sash cord, 100 foot hank",
+      "quantity": 3,
+      "unit_price": "24.20",
+      "amount": "72.60"
+    },
+    {
+      "description": "Recessed pulley, 2 inch",
+      "quantity": 36,
+      "unit_price": "7.85",
+      "amount": "282.60"
+    },
+    {
+      "description": "Slotted brass screws, box of 50",
+      "quantity": 4,
+      "unit_price": "6.90",
+      "amount": "27.60"
+    }
+  ]
+}

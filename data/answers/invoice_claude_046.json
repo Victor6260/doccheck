@@ -1,0 +1,22 @@
+{
+  "vendor_name": "Osgood Fen Pest Control",
+  "invoice_number": "00918-Q2",
+  "invoice_date": "2026-05-06",
+  "subtotal": "217.00",
+  "tax": "15.19",
+  "total": "232.19",
+  "line_items": [
+    {
+      "description": "Quarterly exterior treatment",
+      "quantity": 1,
+      "unit_price": "129.00",
+      "amount": "129.00"
+    },
+    {
+      "description": "Rodent bait station, serviced",
+      "quantity": 8,
+      "unit_price": "11.00",
+      "amount": "88.00"
+    }
+  ]
+}

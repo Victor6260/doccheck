@@ -1,0 +1,28 @@
+{
+  "vendor_name": "Highmoor Elevator Inspection Bureau",
+  "invoice_number": "HEIB-INS-26-1408",
+  "invoice_date": "2026-06-11",
+  "subtotal": "1235.00",
+  "tax": "0.00",
+  "total": null,
+  "line_items": [
+    {
+      "description": "Annual inspection, hydraulic elevator",
+      "quantity": 3,
+      "unit_price": "240.00",
+      "amount": "720.00"
+    },
+    {
+      "description": "Five-year load test, witnessed",
+      "quantity": 1,
+      "unit_price": "410.00",
+      "amount": "410.00"
+    },
+    {
+      "description": "Certificate filing fee",
+      "quantity": 3,
+      "unit_price": "35.00",
+      "amount": "105.00"
+    }
+  ]
+}

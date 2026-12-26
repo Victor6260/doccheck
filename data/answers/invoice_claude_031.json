@@ -1,0 +1,40 @@
+{
+  "vendor_name": "Drs. Fennimore Vale Veterinary Clinic",
+  "invoice_number": null,
+  "invoice_date": "2025-03-17",
+  "subtotal": "308.00",
+  "tax": "0.00",
+  "total": "308.00",
+  "line_items": [
+    {
+      "description": "Wellness exam, canine",
+      "quantity": 1,
+      "unit_price": "68.00",
+      "amount": "68.00"
+    },
+    {
+      "description": "Rabies vaccine, 3 year",
+      "quantity": 1,
+      "unit_price": "29.00",
+      "amount": "29.00"
+    },
+    {
+      "description": "Heartworm antigen test",
+      "quantity": 1,
+      "unit_price": "47.50",
+      "amount": "47.50"
+    },
+    {
+      "description": "Nail trim",
+      "quantity": 1,
+      "unit_price": "18.00",
+      "amount": "18.00"
+    },
+    {
+      "description": "Flea and tick chew, 45 to 88 lb",
+      "quantity": 6,
+      "unit_price": "24.25",
+      "amount": "145.50"
+    }
+  ]
+}

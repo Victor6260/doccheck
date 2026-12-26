@@ -1,0 +1,28 @@
+{
+  "vendor_name": "Greyloch Court Reporting",
+  "invoice_number": "GCR.12.7718",
+  "invoice_date": "2025-12-18",
+  "subtotal": "1236.80",
+  "tax": "0.00",
+  "total": "1236.80",
+  "line_items": [
+    {
+      "description": "Deposition transcript, original, per page",
+      "quantity": 212,
+      "unit_price": "4.85",
+      "amount": "1028.20"
+    },
+    {
+      "description": "Appearance fee, half day",
+      "quantity": 1,
+      "unit_price": "175.00",
+      "amount": "175.00"
+    },
+    {
+      "description": "Exhibit scanning, per page",
+      "quantity": 96,
+      "unit_price": "0.35",
+      "amount": "33.60"
+    }
+  ]
+}

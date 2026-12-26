@@ -1,0 +1,28 @@
+{
+  "vendor_name": "Corvane Medical Equipment Leasing Corporation",
+  "invoice_number": "CMEL-LSE-0094412",
+  "invoice_date": "2025-09-02",
+  "subtotal": "2595.00",
+  "tax": "181.65",
+  "total": "2776.65",
+  "line_items": [
+    {
+      "description": "Portable ultrasound unit, monthly lease",
+      "quantity": 2,
+      "unit_price": "685.00",
+      "amount": "1370.00"
+    },
+    {
+      "description": "Infusion pump, monthly lease",
+      "quantity": 14,
+      "unit_price": "72.50",
+      "amount": "1015.00"
+    },
+    {
+      "description": "Preventive maintenance coverage, monthly",
+      "quantity": 1,
+      "unit_price": "210.00",
+      "amount": "210.00"
+    }
+  ]
+}

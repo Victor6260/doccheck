@@ -1,0 +1,40 @@
+{
+  "vendor_name": "Juniper Slate Roofing",
+  "invoice_number": "JSR2607-3",
+  "invoice_date": "2026-07-09",
+  "subtotal": "14251.00",
+  "tax": "712.55",
+  "total": "14963.55",
+  "line_items": [
+    {
+      "description": "Tear-off of existing shingles, per square",
+      "quantity": 28,
+      "unit_price": "95.00",
+      "amount": "2660.00"
+    },
+    {
+      "description": "Architectural shingles, installed, per square",
+      "quantity": 28,
+      "unit_price": "365.00",
+      "amount": "10220.00"
+    },
+    {
+      "description": "Ice and water barrier, per roll",
+      "quantity": 6,
+      "unit_price": "88.50",
+      "amount": "531.00"
+    },
+    {
+      "description": "Ridge vent, per 4 ft section",
+      "quantity": 15,
+      "unit_price": "21.00",
+      "amount": "315.00"
+    },
+    {
+      "description": "Dumpster, 20 yard",
+      "quantity": 1,
+      "unit_price": "525.00",
+      "amount": "525.00"
+    }
+  ]
+}

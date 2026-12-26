@@ -1,0 +1,52 @@
+{
+  "vendor_name": "Meridian Tack and Feed",
+  "invoice_number": "MTF-5-1734",
+  "invoice_date": "2026-05-22",
+  "subtotal": "1435.57",
+  "tax": "57.42",
+  "total": null,
+  "line_items": [
+    {
+      "description": "Sweet feed, 50 lb bag",
+      "quantity": 20,
+      "unit_price": "18.75",
+      "amount": "375.00"
+    },
+    {
+      "description": "Timothy hay, square bale",
+      "quantity": 60,
+      "unit_price": "9.25",
+      "amount": "555.00"
+    },
+    {
+      "description": "Mineral block, 40 lb",
+      "quantity": 4,
+      "unit_price": "13.60",
+      "amount": "54.40"
+    },
+    {
+      "description": "Nylon halter, full size, red",
+      "quantity": 3,
+      "unit_price": "15.99",
+      "amount": "47.97"
+    },
+    {
+      "description": "Fly spray, 32 oz",
+      "quantity": 6,
+      "unit_price": "22.45",
+      "amount": "134.70"
+    },
+    {
+      "description": "Rubber feed pan, 8 qt",
+      "quantity": 5,
+      "unit_price": "10.80",
+      "amount": "54.00"
+    },
+    {
+      "description": "Pine shavings, 8 cu ft bale",
+      "quantity": 30,
+      "unit_price": "7.15",
+      "amount": "214.50"
+    }
+  ]
+}

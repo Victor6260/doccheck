@@ -1,0 +1,34 @@
+{
+  "vendor_name": "Hexley Street Coffee Roasters",
+  "invoice_number": "HSC25-1186",
+  "invoice_date": "2025-09-15",
+  "subtotal": "1409.00",
+  "tax": "14.09",
+  "total": "1423.09",
+  "line_items": [
+    {
+      "description": "House blend, whole bean, 5 lb bag",
+      "quantity": 12,
+      "unit_price": "58.00",
+      "amount": "696.00"
+    },
+    {
+      "description": "Decaf, whole bean, 5 lb bag",
+      "quantity": 3,
+      "unit_price": "63.50",
+      "amount": "190.50"
+    },
+    {
+      "description": "Espresso blend, whole bean, 5 lb bag",
+      "quantity": 8,
+      "unit_price": "61.00",
+      "amount": "488.00"
+    },
+    {
+      "description": "Paper filters, 12 cup, pack of 1000",
+      "quantity": 2,
+      "unit_price": "17.25",
+      "amount": "34.50"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "vendor_name": "Velloraft Aerial Surveys",
+  "invoice_number": "AS.25.0312.B",
+  "invoice_date": "2025-03-12",
+  "subtotal": "2450.00",
+  "tax": "0.00",
+  "total": "2450.00",
+  "line_items": [
+    {
+      "description": "Aerial contour survey of west retention basin",
+      "quantity": 1,
+      "unit_price": "2450.00",
+      "amount": "2450.00"
+    }
+  ]
+}

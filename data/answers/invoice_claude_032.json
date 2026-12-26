@@ -1,0 +1,22 @@
+{
+  "vendor_name": "Yarrow and Finch Tutoring",
+  "invoice_number": "YF-AUG25-12",
+  "invoice_date": null,
+  "subtotal": "520.00",
+  "tax": "0.00",
+  "total": "520.00",
+  "line_items": [
+    {
+      "description": "Algebra tutoring, 60 minute session",
+      "quantity": 8,
+      "unit_price": "62.00",
+      "amount": "496.00"
+    },
+    {
+      "description": "Workbook, algebra level 2",
+      "quantity": 1,
+      "unit_price": "24.00",
+      "amount": "24.00"
+    }
+  ]
+}
