@@ -1,0 +1,28 @@
+{
+  "vendor_name": "Clearwick Window Fashions",
+  "invoice_number": null,
+  "invoice_date": "2026-12-08",
+  "subtotal": "1587.00",
+  "tax": "83.32",
+  "total": "1670.32",
+  "line_items": [
+    {
+      "description": "Cellular shade, 34 x 60 in., light filtering",
+      "quantity": 7,
+      "unit_price": "134.00",
+      "amount": "938.00"
+    },
+    {
+      "description": "Roller shade, blackout, 72 x 60 in.",
+      "quantity": 2,
+      "unit_price": "212.00",
+      "amount": "424.00"
+    },
+    {
+      "description": "Installation, per window",
+      "quantity": 9,
+      "unit_price": "25.00",
+      "amount": "225.00"
+    }
+  ]
+}

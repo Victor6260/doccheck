@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"concerns\",\n    \"quote\": \"concerns Nadia Crossmere\",\n    \"value\": \"Nadia Crossmere\"\n  },\n  \"member_id\": {\n    \"label\": \"member ID is\",\n    \"quote\": \"member ID is MTR-029871-00\",\n    \"value\": \"MTR-029871-00\"\n  },\n  \"auth_number\": {\n    \"label\": \"authorization\",\n    \"quote\": \"authorization 60174293\",\n    \"value\": \"60174293\"\n  },\n  \"service\": {\n    \"label\": \"for\",\n    \"quote\": \"for individual nutrition counseling\",\n    \"value\": \"individual nutrition counseling\"\n  },\n  \"approved_visits\": {\n    \"label\": \"approved\",\n    \"quote\": \"approved 6 appointments\",\n    \"value\": 6\n  },\n  \"start_date\": {\n    \"label\": \"on or after\",\n    \"quote\": \"on or after 07/01/2025\",\n    \"value\": \"2025-07-01\"\n  },\n  \"end_date\": {\n    \"label\": \"on or before\",\n    \"quote\": \"on or before 12/31/2025\",\n    \"value\": \"2025-12-31\"\n  }\n}",
+  "api_seconds": 2.74,
+  "input_tokens": 1375,
+  "output_tokens": 352
+}

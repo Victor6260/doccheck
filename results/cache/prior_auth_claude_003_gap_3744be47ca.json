@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"We called on behalf of your plan and left a message, but we also want you to have this in writing,\",\n    \"quote\": \"We called on behalf of your plan and left a message, but we also want you to have this in writing,\\nAugustin Pellerby.\",\n    \"value\": \"Augustin Pellerby\"\n  },\n  \"member_id\": {\n    \"label\": \"give us your member ID,\",\n    \"quote\": \"give us your member ID, CDW-41-6638-9\",\n    \"value\": \"CDW-41-6638-9\"\n  },\n  \"auth_number\": {\n    \"label\": \"approval number,\",\n    \"quote\": \"approval number, CWA118250\",\n    \"value\": \"CWA118250\"\n  },\n  \"service\": {\n    \"label\": \"Augustin Pellerby.\",\n    \"quote\": \"Augustin Pellerby. Low vision rehabilitation\",\n    \"value\": \"Low vision rehabilitation\"\n  },\n  \"approved_visits\": {\n    \"label\": \"is approved. You can go to\",\n    \"quote\": \"is approved. You can go to\\n__________ visits\",\n    \"value\": null\n  },\n  \"start_date\": {\n    \"label\": \"beginning\",\n    \"quote\": \"beginning\\n2026-05-18\",\n    \"value\": \"2026-05-18\"\n  },\n  \"end_date\": {\n    \"label\": \"and finishing by\",\n    \"quote\": \"and finishing by 2026-10-17.\",\n    \"value\": \"2026-10-17\"\n  }\n}",
+  "api_seconds": 4.23,
+  "input_tokens": 1375,
+  "output_tokens": 422
+}

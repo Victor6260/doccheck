@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Ashpetal Mosaic House\",\n  \"invoice_number\": \"00093/25-M\",\n  \"invoice_date\": \"2025-01-29\",\n  \"subtotal\": 491.25,\n  \"tax\": 49.13,\n  \"total\": 540.38,\n  \"line_items\": [\n    {\n      \"description\": \"Sea green glass tile, sheet of 144\",\n      \"quantity\": 22,\n      \"unit_price\": 14.85,\n      \"amount\": 326.70\n    },\n    {\n      \"description\": \"Ivory border tile, 12 inch strip\",\n      \"quantity\": 16,\n      \"unit_price\": 7.00,\n      \"amount\": 112.00\n    },\n    {\n      \"description\": \"White grout, 2 pound pouch\",\n      \"quantity\": 3,\n      \"unit_price\": 11.25,\n      \"amount\": 33.75\n    },\n    {\n      \"description\": \"Rubber grout float\",\n      \"quantity\": 2,\n      \"unit_price\": 9.40,\n      \"amount\": 18.80\n    }\n  ]\n}",
+  "api_seconds": 1.47,
+  "input_tokens": 1264,
+  "output_tokens": 321
+}

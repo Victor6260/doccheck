@@ -1,0 +1,40 @@
+{
+  "vendor_name": "Pocketful of Pine Toys",
+  "invoice_number": "PPT-000219",
+  "invoice_date": "2025-12-05",
+  "subtotal": "1550.00",
+  "tax": null,
+  "total": "1619.75",
+  "line_items": [
+    {
+      "description": "Wooden train set, 24 piece",
+      "quantity": 15,
+      "unit_price": "34.00",
+      "amount": "510.00"
+    },
+    {
+      "description": "Stacking animals, set of 6",
+      "quantity": 20,
+      "unit_price": "18.50",
+      "amount": "370.00"
+    },
+    {
+      "description": "Maple building blocks, 50 count",
+      "quantity": 12,
+      "unit_price": "29.00",
+      "amount": "348.00"
+    },
+    {
+      "description": "Pull-along duck",
+      "quantity": 24,
+      "unit_price": "11.75",
+      "amount": "282.00"
+    },
+    {
+      "description": "Counter display rack",
+      "quantity": 1,
+      "unit_price": "40.00",
+      "amount": "40.00"
+    }
+  ]
+}

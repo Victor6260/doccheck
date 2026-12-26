@@ -1,0 +1,46 @@
+{
+  "vendor_name": "Mothwick Film Lab",
+  "invoice_number": "MFL25100577",
+  "invoice_date": "2025-10-10",
+  "subtotal": "508.60",
+  "tax": null,
+  "total": "549.29",
+  "line_items": [
+    {
+      "description": "Black and white film processing, per roll",
+      "quantity": 14,
+      "unit_price": "11.50",
+      "amount": "161.00"
+    },
+    {
+      "description": "High resolution scan, per negative",
+      "quantity": 37,
+      "unit_price": "2.95",
+      "amount": "109.15"
+    },
+    {
+      "description": "Archival negative sleeve",
+      "quantity": 14,
+      "unit_price": "0.80",
+      "amount": "11.20"
+    },
+    {
+      "description": "Contact sheet, 8 by 10 inch",
+      "quantity": 14,
+      "unit_price": "6.75",
+      "amount": "94.50"
+    },
+    {
+      "description": "Luster print, 16 by 20 inch",
+      "quantity": 5,
+      "unit_price": "24.90",
+      "amount": "124.50"
+    },
+    {
+      "description": "Rigid print mailer",
+      "quantity": 1,
+      "unit_price": "8.25",
+      "amount": "8.25"
+    }
+  ]
+}

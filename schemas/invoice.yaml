@@ -1,11 +1,11 @@
 name: invoice
 fields:
-  vendor_name:    {type: text,  required: true,  description: Company that issued the invoice}
-  invoice_number: {type: text,  required: true,  description: Unique invoice ID}
-  invoice_date:   {type: date,  required: true,  description: Date the invoice was issued}
-  subtotal:       {type: money, required: false, description: Amount before tax}
-  tax:            {type: money, required: false, description: Tax amount}
-  total:          {type: money, required: true,  description: Final amount due}
+  vendor_name:    {type: text,  required: true,  verify: [spelling], description: Company that issued the invoice}
+  invoice_number: {type: text,  required: true,  verify: [label, spelling], description: Unique invoice ID}
+  invoice_date:   {type: date,  required: true,  verify: [label], description: Date the invoice was issued}
+  subtotal:       {type: money, required: false, verify: [label], description: Amount before tax}
+  tax:            {type: money, required: false, verify: [label], description: Tax amount}
+  total:          {type: money, required: true,  verify: [label], description: Final amount due}
   line_items:
     type: list
     required: true

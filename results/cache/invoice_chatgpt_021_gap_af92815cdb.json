@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Dewspoke\",\n  \"invoice_number\": \"00073419\",\n  \"invoice_date\": \"2026-06-18\",\n  \"subtotal\": 376.70,\n  \"tax\": 31.08,\n  \"total\": 407.78,\n  \"line_items\": [\n    {\n      \"description\": \"Cargo bike rear wheel rebuild\",\n      \"quantity\": 2,\n      \"unit_price\": 86.00,\n      \"amount\": 172.00\n    },\n    {\n      \"description\": \"Stainless spoke with brass nipple\",\n      \"quantity\": 72,\n      \"unit_price\": 1.15,\n      \"amount\": 82.80\n    },\n    {\n      \"description\": \"Rim tape, 24 inch\",\n      \"quantity\": 2,\n      \"unit_price\": 5.95,\n      \"amount\": 11.90\n    },\n    {\n      \"description\": \"Hydraulic brake bleed\",\n      \"quantity\": 4,\n      \"unit_price\": 27.50,\n      \"amount\": 110.00\n    }\n  ]\n}",
+  "api_seconds": 1.66,
+  "input_tokens": 1272,
+  "output_tokens": 307
+}

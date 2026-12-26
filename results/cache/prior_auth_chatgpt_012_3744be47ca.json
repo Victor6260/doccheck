@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Dear\",\n    \"quote\": \"Dear Aviva Wicksong\",\n    \"value\": \"Aviva Wicksong\"\n  },\n  \"member_id\": {\n    \"label\": \"member ID\",\n    \"quote\": \"member ID HQ-530-809-2\",\n    \"value\": \"HQ-530-809-2\"\n  },\n  \"auth_number\": {\n    \"label\": \"authorization\",\n    \"quote\": \"authorization 604495/HH\",\n    \"value\": \"604495/HH\"\n  },\n  \"service\": {\n    \"label\": \"visits for\",\n    \"quote\": \"visits for home health aide assistance\",\n    \"value\": \"home health aide assistance\"\n  },\n  \"approved_visits\": {\n    \"label\": \"approved\",\n    \"quote\": \"approved 45 visits\",\n    \"value\": 45\n  },\n  \"start_date\": {\n    \"label\": \"begin\",\n    \"quote\": \"begin 01 Mar 2026\",\n    \"value\": \"2026-03-01\"\n  },\n  \"end_date\": {\n    \"label\": \"through\",\n    \"quote\": \"through 31 May 2026\",\n    \"value\": \"2026-05-31\"\n  }\n}",
+  "api_seconds": 2.87,
+  "input_tokens": 1375,
+  "output_tokens": 343
+}

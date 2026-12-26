@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Request approved for\",\n    \"quote\": \"Request approved for Ottoline Greavesby.\",\n    \"value\": \"Ottoline Greavesby\"\n  },\n  \"member_id\": {\n    \"label\": \"Member ID on file:\",\n    \"quote\": \"Member ID on file: SEP-770034-01.\",\n    \"value\": \"SEP-770034-01\"\n  },\n  \"auth_number\": {\n    \"label\": \"authorization\",\n    \"quote\": \"authorization POOL-A-5128\",\n    \"value\": \"POOL-A-5128\"\n  },\n  \"service\": {\n    \"label\": \"covered service is\",\n    \"quote\": \"covered service is Custom orthotic fitting\",\n    \"value\": \"Custom orthotic fitting\"\n  },\n  \"approved_visits\": {\n    \"label\": \"limited to\",\n    \"quote\": \"limited to 2 visits.\",\n    \"value\": 2\n  },\n  \"start_date\": {\n    \"label\": \"dates of service\",\n    \"quote\": \"dates of service 07/06/2026\",\n    \"value\": \"2026-07-06\"\n  },\n  \"end_date\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  }\n}",
+  "api_seconds": 2.12,
+  "input_tokens": 1375,
+  "output_tokens": 338
+}

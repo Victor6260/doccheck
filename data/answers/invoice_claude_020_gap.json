@@ -1,0 +1,34 @@
+{
+  "vendor_name": "Fathom and Rye Restaurant Equipment",
+  "invoice_number": "FR26-00015",
+  "invoice_date": "2026-01-07",
+  "subtotal": "3769.50",
+  "tax": "292.14",
+  "total": null,
+  "line_items": [
+    {
+      "description": "Undercounter refrigerator, 48 in.",
+      "quantity": 1,
+      "unit_price": "2389.00",
+      "amount": "2389.00"
+    },
+    {
+      "description": "Stainless prep table, 30 x 72 in.",
+      "quantity": 2,
+      "unit_price": "344.00",
+      "amount": "688.00"
+    },
+    {
+      "description": "Sheet pan rack, 20 tier, with casters",
+      "quantity": 3,
+      "unit_price": "142.50",
+      "amount": "427.50"
+    },
+    {
+      "description": "Freight and inside delivery",
+      "quantity": 1,
+      "unit_price": "265.00",
+      "amount": "265.00"
+    }
+  ]
+}

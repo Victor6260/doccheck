@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"contact\",\n    \"quote\": \"contact Alaric Stonebridgeley to\",\n    \"value\": \"Alaric Stonebridgeley\"\n  },\n  \"member_id\": {\n    \"label\": \"ID\",\n    \"quote\": \"ID RHF 2209-7714\",\n    \"value\": \"RHF 2209-7714\"\n  },\n  \"auth_number\": {\n    \"label\": \"authorization\",\n    \"quote\": \"authorization RK/2025/4413\",\n    \"value\": \"RK/2025/4413\"\n  },\n  \"service\": {\n    \"label\": \"arrange\",\n    \"quote\": \"arrange Oxygen equipment setup and training\",\n    \"value\": \"Oxygen equipment setup and training\"\n  },\n  \"approved_visits\": {\n    \"label\": \"approved\",\n    \"quote\": \"approved 3 visits\",\n    \"value\": 3\n  },\n  \"start_date\": {\n    \"label\": \"from\",\n    \"quote\": \"from 2025-11-17\",\n    \"value\": \"2025-11-17\"\n  },\n  \"end_date\": {\n    \"label\": \"to\",\n    \"quote\": \"to 2025-12-31\",\n    \"value\": \"2025-12-31\"\n  }\n}",
+  "api_seconds": 2.88,
+  "input_tokens": 1375,
+  "output_tokens": 351
+}

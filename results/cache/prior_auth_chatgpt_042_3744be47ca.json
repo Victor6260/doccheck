@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"chart for\",\n    \"quote\": \"chart for Isla Quillstone\",\n    \"value\": \"Isla Quillstone\"\n  },\n  \"member_id\": {\n    \"label\": \"member\",\n    \"quote\": \"member CBH 81156009\",\n    \"value\": \"CBH 81156009\"\n  },\n  \"auth_number\": {\n    \"label\": \"authorization\",\n    \"quote\": \"authorization RDX.CB.00528\",\n    \"value\": \"RDX.CB.00528\"\n  },\n  \"service\": {\n    \"label\": \"requested\",\n    \"quote\": \"requested CT scan of the sinuses\",\n    \"value\": \"CT scan of the sinuses\"\n  },\n  \"approved_visits\": {\n    \"label\": \"visit allowance\",\n    \"quote\": \"entered 1 as the visit allowance\",\n    \"value\": 1\n  },\n  \"start_date\": {\n    \"label\": \"period\",\n    \"quote\": \"period 03/03/2025 through\",\n    \"value\": \"2025-03-03\"\n  },\n  \"end_date\": {\n    \"label\": \"period\",\n    \"quote\": \"through 04/02/2025\",\n    \"value\": \"2025-04-02\"\n  }\n}",
+  "api_seconds": 1.75,
+  "input_tokens": 1375,
+  "output_tokens": 350
+}

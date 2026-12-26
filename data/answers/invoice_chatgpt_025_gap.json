@@ -1,0 +1,28 @@
+{
+  "vendor_name": "Whistleford Pet Shuttle",
+  "invoice_number": "TRP#25148",
+  "invoice_date": "2025-05-28",
+  "subtotal": "271.50",
+  "tax": null,
+  "total": "279.65",
+  "line_items": [
+    {
+      "description": "Shelter to foster center shuttle, one way",
+      "quantity": 3,
+      "unit_price": "58.00",
+      "amount": "174.00"
+    },
+    {
+      "description": "Large travel crate rental, per trip",
+      "quantity": 6,
+      "unit_price": "8.75",
+      "amount": "52.50"
+    },
+    {
+      "description": "Waiting time, per 15 minutes",
+      "quantity": 5,
+      "unit_price": "9.00",
+      "amount": "45.00"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "vendor_name": "Saffron Ladder Yoga Studio",
+  "invoice_number": "SL-2026-019",
+  "invoice_date": "2026-03-01",
+  "subtotal": "880.00",
+  "tax": "0.00",
+  "total": null,
+  "line_items": [
+    {
+      "description": "Workplace yoga class, 45 minutes, onsite",
+      "quantity": 8,
+      "unit_price": "110.00",
+      "amount": "880.00"
+    }
+  ]
+}

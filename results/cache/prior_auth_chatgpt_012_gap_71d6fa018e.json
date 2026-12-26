@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Aviva Wicksong\",\n  \"member_id\": null,\n  \"auth_number\": \"604495/HH\",\n  \"service\": \"home health aide assistance\",\n  \"approved_visits\": 45,\n  \"start_date\": \"2026-03-01\",\n  \"end_date\": \"2026-05-31\"\n}",
+  "api_seconds": 1.62,
+  "input_tokens": 1215,
+  "output_tokens": 103
+}

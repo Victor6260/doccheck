@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Fablemoor Museum Mounts\",\n  \"invoice_number\": \"EXH.125.049\",\n  \"invoice_date\": \"2025-12-29\",\n  \"subtotal\": 2328.10,\n  \"tax\": 139.69,\n  \"total\": null,\n  \"line_items\": [\n    {\n      \"description\": \"Custom brass stand for ceramic vessel\",\n      \"quantity\": 7,\n      \"unit_price\": 164.50,\n      \"amount\": 1151.50\n    },\n    {\n      \"description\": \"Clear acrylic book cradle, adjustable\",\n      \"quantity\": 4,\n      \"unit_price\": 98.00,\n      \"amount\": 392.00\n    },\n    {\n      \"description\": \"Archival padding for display supports, per set\",\n      \"quantity\": 11,\n      \"unit_price\": 12.60,\n      \"amount\": 138.60\n    },\n    {\n      \"description\": \"Powder coating, matte charcoal finish\",\n      \"quantity\": 7,\n      \"unit_price\": 25.00,\n      \"amount\": 175.00\n    },\n    {\n      \"description\": \"On-site case fitting, per hour\",\n      \"quantity\": 6,\n      \"unit_price\": 78.50,\n      \"amount\": 471.00\n    }\n  ]\n}",
+  "api_seconds": 1.77,
+  "input_tokens": 1264,
+  "output_tokens": 376
+}

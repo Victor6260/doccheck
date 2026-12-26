@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": null,\n    \"quote\": \"Augustin Pellerby\",\n    \"value\": \"Augustin Pellerby\"\n  },\n  \"member_id\": {\n    \"label\": \"member ID\",\n    \"quote\": \"member ID, CDW-41-6638-9\",\n    \"value\": \"CDW-41-6638-9\"\n  },\n  \"auth_number\": {\n    \"label\": \"approval number\",\n    \"quote\": \"approval number, CWA118250\",\n    \"value\": \"CWA118250\"\n  },\n  \"service\": {\n    \"label\": null,\n    \"quote\": \"Low vision rehabilitation\",\n    \"value\": \"Low vision rehabilitation\"\n  },\n  \"approved_visits\": {\n    \"label\": \"visits\",\n    \"quote\": \"14 visits\",\n    \"value\": 14\n  },\n  \"start_date\": {\n    \"label\": \"beginning\",\n    \"quote\": \"beginning 2026-05-18\",\n    \"value\": \"2026-05-18\"\n  },\n  \"end_date\": {\n    \"label\": \"finishing by\",\n    \"quote\": \"finishing by 2026-10-17\",\n    \"value\": \"2026-10-17\"\n  }\n}",
+  "api_seconds": 5.19,
+  "input_tokens": 1375,
+  "output_tokens": 346
+}

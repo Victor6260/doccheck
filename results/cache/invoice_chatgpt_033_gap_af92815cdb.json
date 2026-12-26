@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Copper Finch and Thimble Costume Rentals\",\n  \"invoice_number\": \"R-5816/2\",\n  \"invoice_date\": \"2025-05-19\",\n  \"subtotal\": 365.25,\n  \"tax\": 22.83,\n  \"total\": 388.08,\n  \"line_items\": [\n    {\n      \"description\": \"Velvet tailcoat, one week hire\",\n      \"quantity\": 3,\n      \"unit_price\": 48.0,\n      \"amount\": 144.0\n    },\n    {\n      \"description\": \"Striped waistcoat, one week hire\",\n      \"quantity\": 6,\n      \"unit_price\": 17.5,\n      \"amount\": 105.0\n    },\n    {\n      \"description\": \"Felt top hat, one week hire\",\n      \"quantity\": 5,\n      \"unit_price\": 12.0,\n      \"amount\": 60.0\n    },\n    {\n      \"description\": \"Post-show garment cleaning\",\n      \"quantity\": 9,\n      \"unit_price\": 6.25,\n      \"amount\": 56.25\n    }\n  ]\n}",
+  "api_seconds": 2.02,
+  "input_tokens": 1272,
+  "output_tokens": 312
+}

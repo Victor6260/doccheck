@@ -1,0 +1,16 @@
+{
+  "vendor_name": "Pipnook",
+  "invoice_number": "PN-6439",
+  "invoice_date": null,
+  "subtotal": "765.00",
+  "tax": "0.00",
+  "total": "765.00",
+  "line_items": [
+    {
+      "description": "Annual license for classroom reading journals, per seat",
+      "quantity": 180,
+      "unit_price": "4.25",
+      "amount": "765.00"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"To the family of\",\n    \"quote\": \"To the family of Mateo Quillfeather\",\n    \"value\": \"Mateo Quillfeather\"\n  },\n  \"member_id\": {\n    \"label\": \"member ID is\",\n    \"quote\": \"child's member ID is TRH-A-3384\",\n    \"value\": \"TRH-A-3384\"\n  },\n  \"auth_number\": {\n    \"label\": \"approval number is\",\n    \"quote\": \"The approval number is 2025-04-77310\",\n    \"value\": \"2025-04-77310\"\n  },\n  \"service\": {\n    \"label\": \"approve\",\n    \"quote\": \"approve Applied behavior analysis\",\n    \"value\": \"Applied behavior analysis\"\n  },\n  \"approved_visits\": {\n    \"label\": \"up to\",\n    \"quote\": \"up to 60 visits\",\n    \"value\": 60\n  },\n  \"start_date\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"end_date\": {\n    \"label\": \"ends on\",\n    \"quote\": \"ends on October 31, 2025\",\n    \"value\": \"2025-10-31\"\n  }\n}",
+  "api_seconds": 1.52,
+  "input_tokens": 1375,
+  "output_tokens": 341
+}

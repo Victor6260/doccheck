@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Grubb Hollow Plumbing\",\n    \"value\": \"Grubb Hollow Plumbing\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Work Order\",\n    \"quote\": \"Work Order: 9083\",\n    \"value\": \"9083\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Date of Service\",\n    \"quote\": \"Date of Service: January 29, 2025\",\n    \"value\": \"2025-01-29\"\n  },\n  \"subtotal\": {\n    \"label\": \"Labor and Materials\",\n    \"quote\": \"Labor and Materials\\n$630.75\",\n    \"value\": 630.75\n  },\n  \"tax\": {\n    \"label\": \"Tax\",\n    \"quote\": \"Tax\\n$0.00\",\n    \"value\": 0.00\n  },\n  \"total\": {\n    \"label\": \"Please Pay\",\n    \"quote\": \"Please Pay\\n$630.75\",\n    \"value\": 630.75\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Emergency call-out, burst pipe in basement\",\n      \"quantity\": 1,\n      \"unit_price\": 185.00,\n      \"amount\": 185.00\n    },\n    {\n      \"description\": \"Plumber labor, per hour\",\n      \"quantity\": 3,\n      \"unit_price\": 110.00,\n      \"amount\": 330.00\n    },\n    {\n      \"description\": \"Copper pipe, 3/4 in. x 10 ft\",\n      \"quantity\": 2,\n      \"unit_price\": 46.80,\n      \"amount\": 93.60\n    },\n    {\n      \"description\": \"Ball valve, brass, 3/4 in.\",\n      \"quantity\": 1,\n      \"unit_price\": 22.15,\n      \"amount\": 22.15\n    }\n  ]\n}",
+  "api_seconds": 3.48,
+  "input_tokens": 1424,
+  "output_tokens": 527
+}

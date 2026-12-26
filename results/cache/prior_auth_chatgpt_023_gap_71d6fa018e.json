@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Kaya Ellersprig\",\n  \"member_id\": null,\n  \"auth_number\": \"26/BR/04961\",\n  \"service\": \"breast MRI with contrast\",\n  \"approved_visits\": 1,\n  \"start_date\": \"2026-01-19\",\n  \"end_date\": \"2026-03-19\"\n}",
+  "api_seconds": 5.82,
+  "input_tokens": 1215,
+  "output_tokens": 106
+}

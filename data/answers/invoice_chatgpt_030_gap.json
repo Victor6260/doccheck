@@ -1,0 +1,34 @@
+{
+  "vendor_name": "Lintelbud Stone Repair",
+  "invoice_number": "LBR-9-2605",
+  "invoice_date": "2026-05-27",
+  "subtotal": "3529.20",
+  "tax": "194.11",
+  "total": null,
+  "line_items": [
+    {
+      "description": "Repoint limestone joints, per linear foot",
+      "quantity": 148,
+      "unit_price": "16.90",
+      "amount": "2501.20"
+    },
+    {
+      "description": "Carve matching sill end block",
+      "quantity": 2,
+      "unit_price": "325.00",
+      "amount": "650.00"
+    },
+    {
+      "description": "Rolling scaffold rental, per day",
+      "quantity": 4,
+      "unit_price": "56.50",
+      "amount": "226.00"
+    },
+    {
+      "description": "Protective window covering",
+      "quantity": 8,
+      "unit_price": "19.00",
+      "amount": "152.00"
+    }
+  ]
+}

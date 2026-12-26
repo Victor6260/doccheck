@@ -1,0 +1,28 @@
+{
+  "vendor_name": "Nubbin Creek Farm",
+  "invoice_number": "183",
+  "invoice_date": null,
+  "subtotal": "483.00",
+  "tax": "0.00",
+  "total": "483.00",
+  "line_items": [
+    {
+      "description": "Pasture eggs, dozen",
+      "quantity": 40,
+      "unit_price": "5.25",
+      "amount": "210.00"
+    },
+    {
+      "description": "Spring lettuce mix, 3 lb box",
+      "quantity": 10,
+      "unit_price": "21.00",
+      "amount": "210.00"
+    },
+    {
+      "description": "Radishes, bunch",
+      "quantity": 36,
+      "unit_price": "1.75",
+      "amount": "63.00"
+    }
+  ]
+}

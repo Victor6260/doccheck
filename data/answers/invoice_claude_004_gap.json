@@ -1,0 +1,22 @@
+{
+  "vendor_name": "Ember Knoll Chimney and Hearth",
+  "invoice_number": "EK-8850",
+  "invoice_date": "2025-11-03",
+  "subtotal": "686.00",
+  "tax": "41.16",
+  "total": null,
+  "line_items": [
+    {
+      "description": "Chimney sweep and level 1 inspection",
+      "quantity": 2,
+      "unit_price": "219.00",
+      "amount": "438.00"
+    },
+    {
+      "description": "Stainless chimney cap, 13 x 13 in., installed",
+      "quantity": 1,
+      "unit_price": "248.00",
+      "amount": "248.00"
+    }
+  ]
+}

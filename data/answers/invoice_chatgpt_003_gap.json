@@ -1,0 +1,28 @@
+{
+  "vendor_name": "Kettlemere Wayfinding",
+  "invoice_number": "KM-0058-R1",
+  "invoice_date": "2025-07-07",
+  "subtotal": "1454.00",
+  "tax": null,
+  "total": "1584.86",
+  "line_items": [
+    {
+      "description": "Raised letter room sign with tactile dots",
+      "quantity": 18,
+      "unit_price": "44.50",
+      "amount": "801.00"
+    },
+    {
+      "description": "Double-sided corridor arrow sign",
+      "quantity": 4,
+      "unit_price": "86.25",
+      "amount": "345.00"
+    },
+    {
+      "description": "Wall mount installation, per sign",
+      "quantity": 22,
+      "unit_price": "14.00",
+      "amount": "308.00"
+    }
+  ]
+}

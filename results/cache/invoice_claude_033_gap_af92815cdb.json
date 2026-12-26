@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Underhill and Crane Moving Company\",\n  \"invoice_number\": null,\n  \"invoice_date\": \"2026-03-10\",\n  \"subtotal\": 1594.00,\n  \"tax\": null,\n  \"total\": 1594.00,\n  \"line_items\": [\n    {\n      \"description\": \"Three movers and truck, per hour\",\n      \"quantity\": 7,\n      \"unit_price\": 189.00,\n      \"amount\": 1323.00\n    },\n    {\n      \"description\": \"Wardrobe box\",\n      \"quantity\": 6,\n      \"unit_price\": 17.00,\n      \"amount\": 102.00\n    },\n    {\n      \"description\": \"Mattress cover, queen\",\n      \"quantity\": 2,\n      \"unit_price\": 9.50,\n      \"amount\": 19.00\n    },\n    {\n      \"description\": \"Piano handling, upright\",\n      \"quantity\": 1,\n      \"unit_price\": 150.00,\n      \"amount\": 150.00\n    }\n  ]\n}",
+  "api_seconds": 2.86,
+  "input_tokens": 1242,
+  "output_tokens": 301
+}

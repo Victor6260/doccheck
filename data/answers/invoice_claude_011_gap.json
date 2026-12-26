@@ -1,0 +1,34 @@
+{
+  "vendor_name": "Grubb Hollow Plumbing",
+  "invoice_number": null,
+  "invoice_date": "2025-01-29",
+  "subtotal": "630.75",
+  "tax": "0.00",
+  "total": "630.75",
+  "line_items": [
+    {
+      "description": "Emergency call-out, burst pipe in basement",
+      "quantity": 1,
+      "unit_price": "185.00",
+      "amount": "185.00"
+    },
+    {
+      "description": "Plumber labor, per hour",
+      "quantity": 3,
+      "unit_price": "110.00",
+      "amount": "330.00"
+    },
+    {
+      "description": "Copper pipe, 3/4 in. x 10 ft",
+      "quantity": 2,
+      "unit_price": "46.80",
+      "amount": "93.60"
+    },
+    {
+      "description": "Ball valve, brass, 3/4 in.",
+      "quantity": 1,
+      "unit_price": "22.15",
+      "amount": "22.15"
+    }
+  ]
+}

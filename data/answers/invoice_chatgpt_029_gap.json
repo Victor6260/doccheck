@@ -1,0 +1,22 @@
+{
+  "vendor_name": "Rillbox",
+  "invoice_number": "RBX:009875",
+  "invoice_date": "2026-08-01",
+  "subtotal": "204.94",
+  "tax": null,
+  "total": "225.43",
+  "line_items": [
+    {
+      "description": "Archive storage, per terabyte per month",
+      "quantity": 15,
+      "unit_price": "12.90",
+      "amount": "193.50"
+    },
+    {
+      "description": "Priority file retrieval, per gigabyte",
+      "quantity": 286,
+      "unit_price": "0.04",
+      "amount": "11.44"
+    }
+  ]
+}

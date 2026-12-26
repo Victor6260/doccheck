@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Nadia Crossmere\",\n  \"member_id\": \"MTR-029871-00\",\n  \"auth_number\": \"60174293\",\n  \"service\": \"individual nutrition counseling\",\n  \"approved_visits\": 6,\n  \"start_date\": \"2025-07-01\",\n  \"end_date\": null\n}",
+  "api_seconds": 1.81,
+  "input_tokens": 1215,
+  "output_tokens": 102
+}

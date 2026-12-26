@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Henrike Dovecote\",\n    \"quote\": \"Henrike Dovecote\",\n    \"value\": \"Henrike Dovecote\"\n  },\n  \"member_id\": {\n    \"label\": \"EMC-771-Q\",\n    \"quote\": \"EMC-771-Q\",\n    \"value\": \"EMC-771-Q\"\n  },\n  \"auth_number\": {\n    \"label\": \"20251215-083\",\n    \"quote\": \"20251215-083\",\n    \"value\": \"20251215-083\"\n  },\n  \"service\": {\n    \"label\": \"Nutrition counseling\",\n    \"quote\": \"Nutrition counseling\",\n    \"value\": \"Nutrition counseling\"\n  },\n  \"approved_visits\": {\n    \"label\": \"7 at most\",\n    \"quote\": \"7\",\n    \"value\": 7\n  },\n  \"start_date\": {\n    \"label\": \"December 15, 2025\",\n    \"quote\": \"December 15, 2025\",\n    \"value\": \"2025-12-15\"\n  },\n  \"end_date\": {\n    \"label\": \"June 14, 2026\",\n    \"quote\": \"June 14, 2026\",\n    \"value\": \"2026-06-14\"\n  }\n}",
+  "api_seconds": 1.62,
+  "input_tokens": 1375,
+  "output_tokens": 367
+}

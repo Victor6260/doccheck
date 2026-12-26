@@ -1,0 +1,34 @@
+{
+  "vendor_name": "Orchard Kestrel Cold Press",
+  "invoice_number": "P1583-25",
+  "invoice_date": "2025-09-24",
+  "subtotal": "667.90",
+  "tax": "16.70",
+  "total": null,
+  "line_items": [
+    {
+      "description": "Pear nectar, case of 12 bottles",
+      "quantity": 9,
+      "unit_price": "33.60",
+      "amount": "302.40"
+    },
+    {
+      "description": "Cloudy apple juice, 5 gallon box",
+      "quantity": 4,
+      "unit_price": "28.90",
+      "amount": "115.60"
+    },
+    {
+      "description": "Apple and quince blend, case of 12 bottles",
+      "quantity": 6,
+      "unit_price": "38.40",
+      "amount": "230.40"
+    },
+    {
+      "description": "Sample bottles, pack of 6",
+      "quantity": 2,
+      "unit_price": "9.75",
+      "amount": "19.50"
+    }
+  ]
+}

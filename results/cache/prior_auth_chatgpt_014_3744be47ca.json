@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Dear\",\n    \"quote\": \"Dear Asha Nettleby\",\n    \"value\": \"Asha Nettleby\"\n  },\n  \"member_id\": {\n    \"label\": \"member ID\",\n    \"quote\": \"member ID OWM 488264 A\",\n    \"value\": \"OWM 488264 A\"\n  },\n  \"auth_number\": {\n    \"label\": \"authorization\",\n    \"quote\": \"authorization TR-00978-25\",\n    \"value\": \"TR-00978-25\"\n  },\n  \"service\": {\n    \"label\": \"approval of\",\n    \"quote\": \"approval of home dialysis training\",\n    \"value\": \"home dialysis training\"\n  },\n  \"approved_visits\": {\n    \"label\": \"up to\",\n    \"quote\": \"up to 18 visits\",\n    \"value\": 18\n  },\n  \"start_date\": {\n    \"label\": \"runs from\",\n    \"quote\": \"April 07, 2025\",\n    \"value\": \"2025-04-07\"\n  },\n  \"end_date\": {\n    \"label\": \"through\",\n    \"quote\": \"June 06, 2025\",\n    \"value\": \"2025-06-06\"\n  }\n}",
+  "api_seconds": 2.61,
+  "input_tokens": 1375,
+  "output_tokens": 344
+}

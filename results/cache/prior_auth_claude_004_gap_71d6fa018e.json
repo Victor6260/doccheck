@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Alaric Stonebridgeley\",\n  \"member_id\": \"RHF 2209-7714\",\n  \"auth_number\": \"RK/2025/4413\",\n  \"service\": \"Oxygen equipment setup and training\",\n  \"approved_visits\": 3,\n  \"start_date\": null,\n  \"end_date\": \"2025-12-31\"\n}",
+  "api_seconds": 2.57,
+  "input_tokens": 1215,
+  "output_tokens": 108
+}

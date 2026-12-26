@@ -1,0 +1,28 @@
+{
+  "vendor_name": "Pondrivet Toy Restoration",
+  "invoice_number": "REST-85c",
+  "invoice_date": null,
+  "subtotal": "270.00",
+  "tax": "20.25",
+  "total": "290.25",
+  "line_items": [
+    {
+      "description": "Repair clockwork train winding mechanism",
+      "quantity": 1,
+      "unit_price": "92.00",
+      "amount": "92.00"
+    },
+    {
+      "description": "Turn replacement wooden carriage wheel",
+      "quantity": 8,
+      "unit_price": "6.50",
+      "amount": "52.00"
+    },
+    {
+      "description": "Match and retouch enamel paint, per hour",
+      "quantity": 3,
+      "unit_price": "42.00",
+      "amount": "126.00"
+    }
+  ]
+}

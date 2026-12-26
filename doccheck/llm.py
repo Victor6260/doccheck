@@ -14,11 +14,12 @@ from google.genai import errors, types
 
 load_dotenv()  # reads GEMINI_API_KEY from the .env file, which git ignores
 MODEL = os.environ.get("DOCCHECK_MODEL", "gemini-3.8-flash")
-SECONDS_BETWEEN_CALLS = 7  # stay under the free tier's requests-per-minute limit
+SECONDS_BETWEEN_CALLS = 6  # from start to start, to stay under the free tier's requests-per-minute limit
 CACHE = Path("results/cache")
 RETRY_WAITS = [10, 30, 60]
 TIMEOUT = 120  # seconds before a silent request is tried again
-used = []  # one saved reply per document in this run
+used = {}  # document name -> its saved replies in this run
+last_call = 0.0
 
 
 def page_image(pdf_path):
@@ -52,14 +53,20 @@ def call(contents, config):
         time.sleep(wait)
 
 
-def ask(pdf_path, prompt, **config):
+def ask(pdf_path, prompt, send_image=True, **config):
     """Return Gemini's JSON reply as a dict. Reuse the saved reply if nothing changed."""
+    global last_call
     settings = json.dumps([MODEL, prompt, config], sort_keys=True)
     key = hashlib.sha256(settings.encode()).hexdigest()[:10]
     path = CACHE / f"{Path(pdf_path).stem}_{key}.json"
     if not path.exists():
-        image = types.Part.from_bytes(data=page_image(pdf_path), mime_type="image/png")
-        reply, seconds = call([image, prompt], {"response_mime_type": "application/json", **config})
+        contents = [prompt]
+        if send_image:
+            image = types.Part.from_bytes(data=page_image(pdf_path), mime_type="image/png")
+            contents = [image, prompt]
+        time.sleep(max(0, last_call + SECONDS_BETWEEN_CALLS - time.time()))
+        last_call = time.time()
+        reply, seconds = call(contents, {"response_mime_type": "application/json", **config})
         usage = reply.usage_metadata
         CACHE.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps({
@@ -67,9 +74,8 @@ def ask(pdf_path, prompt, **config):
             "input_tokens": usage.prompt_token_count or 0,
             "output_tokens": (usage.candidates_token_count or 0) + (usage.thoughts_token_count or 0),
         }, indent=2))
-        time.sleep(SECONDS_BETWEEN_CALLS)
     saved = json.loads(path.read_text())
-    used.append(saved)
+    used.setdefault(Path(pdf_path).stem, []).append(saved)
     try:
         data = json.loads(saved["text"] or "")
     except json.JSONDecodeError:
@@ -82,10 +88,11 @@ def ask(pdf_path, prompt, **config):
 def report():
     """Typical time and average tokens per document."""
     def average(name):
-        return sum(reply[name] for reply in used) / len(used)
+        return sum(reply[name] for replies in used.values() for reply in replies) / len(used)
 
     # Replies saved by the first version have no clean time, because it included waiting.
-    times = [reply["api_seconds"] for reply in used if "api_seconds" in reply]
+    times = [sum(reply["api_seconds"] for reply in replies) for replies in used.values()
+             if all("api_seconds" in reply for reply in replies)]
     speed = f"median {median(times):.1f} s" if times else "time not measured"
     return (f"{MODEL}: {speed}, {average('input_tokens'):.0f} input tokens "
             f"and {average('output_tokens'):.0f} output tokens per document")

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Gideon Marchbanksly\",\n  \"member_id\": \"SEHF-448-21-7\",\n  \"auth_number\": \"SC/PA/06618\",\n  \"service\": \"Chiropractic care\",\n  \"approved_visits\": 10,\n  \"start_date\": \"2025-05-27\",\n  \"end_date\": null\n}",
+  "api_seconds": 2.97,
+  "input_tokens": 1215,
+  "output_tokens": 104
+}

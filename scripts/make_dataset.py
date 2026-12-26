@@ -1,4 +1,4 @@
-"""Turn the AI-written content in data/raw/ into 200 PDFs with answer keys.
+"""Turn the AI-written content in data/raw/ into 400 PDFs with answer keys.
 
 Run from the project root:  python scripts/make_dataset.py
 
@@ -6,6 +6,11 @@ Output
   data/docs/<id>.pdf       the document
   data/answers/<id>.json   the correct values (null = not in the document)
   data/manifest.csv        split, type, source and condition of every document
+
+core: 200 documents, one per piece of content, in five conditions.
+gap:  200 more, the same content again with one field removed. They were added
+      after the dev results showed that the LLM fills in missing fields. Each
+      one stays in the same split as its core document, so nothing leaks.
 
 The AI only wrote the content. Totals, layout, damage and the dev/test split
 are decided here, with a fixed seed, so the same input gives the same dataset.
@@ -16,6 +21,7 @@ import json
 import random
 import re
 import shutil
+from collections import Counter
 from datetime import date
 from decimal import ROUND_HALF_UP, Decimal
 from pathlib import Path
@@ -37,6 +43,7 @@ HANDWRITING = "assets/Caveat.ttf"
 SOURCES = ["claude", "chatgpt"]
 DOC_TYPES = {"invoice": "invoices", "prior_auth": "prior_auths"}
 CONDITIONS = ["clean", "blurry", "rotated", "missing", "handwritten"]
+GAP_DAMAGE = ["clean", "blurry", "rotated"]
 DEV_PER_GROUP = 4  # each source + type + condition group has 10 docs: 4 dev, 6 test
 
 # Fields that may be removed to test whether a model invents a value.
@@ -73,8 +80,8 @@ def show_date(raw, field):
     return date.fromisoformat(raw[field]).strftime(raw["date_format"])
 
 
-def choose_missing(rng, doc_type, raw):
-    """Pick a field to remove whose value does not also appear in the extra text."""
+def removable_fields(doc_type, raw):
+    """Fields that can be removed because their value is not also in the extra text."""
     other_text = " ".join(raw.get("extra_lines", [])) + raw.get("letter_text", "")
     options = []
     for field in REMOVABLE[doc_type]:
@@ -83,7 +90,7 @@ def choose_missing(rng, doc_type, raw):
             if re.search(rf"(?<!\w){re.escape(shown)}(?!\w)", other_text):
                 continue
         options.append(field)
-    return rng.choice(options)
+    return options
 
 
 # ---------- Page layout ----------
@@ -224,11 +231,27 @@ DAMAGE = {"blurry": blur, "rotated": rotate, "handwritten": handwrite}
 
 # ---------- Main ----------
 
+def write_document(doc_id, doc_type, raw, rng, missing, damage):
+    is_invoice = doc_type == "invoice"
+    answer = invoice_answer(raw) if is_invoice else prior_auth_answer(raw)
+    make_story = invoice_story if is_invoice else prior_auth_story
+    pdf = build_pdf(make_story(rng, raw, answer, missing))
+    if damage in DAMAGE:
+        pdf = to_pdf(DAMAGE[damage](rng, to_image(pdf)))
+    if missing:
+        answer[missing] = None
+    (DATA / "docs" / f"{doc_id}.pdf").write_bytes(pdf)
+    text = json.dumps(answer, indent=2, default=str)
+    (DATA / "answers" / f"{doc_id}.json").write_text(text + "\n")
+
+
 def main():
     for folder in ("docs", "answers"):
         shutil.rmtree(DATA / folder, ignore_errors=True)
         (DATA / folder).mkdir(parents=True)
-    manifest = []
+    core, gap = [], []
+    removed = Counter()  # keeps the removed fields evenly spread
+    position = Counter()  # keeps the damage types evenly spread
     for source in SOURCES:
         for doc_type, file_name in DOC_TYPES.items():
             records = json.loads((DATA / "raw" / f"{source}_{file_name}.json").read_text())
@@ -239,22 +262,24 @@ def main():
                 condition = CONDITIONS[index // 10]
                 split = "dev" if index % 10 < DEV_PER_GROUP else "test"
 
-                is_invoice = doc_type == "invoice"
-                answer = invoice_answer(raw) if is_invoice else prior_auth_answer(raw)
-                missing = choose_missing(rng, doc_type, raw) if condition == "missing" else ""
-                make_story = invoice_story if is_invoice else prior_auth_story
-                pdf = build_pdf(make_story(rng, raw, answer, missing))
-                if condition in DAMAGE:
-                    pdf = to_pdf(DAMAGE[condition](rng, to_image(pdf)))
-                if missing:
-                    answer[missing] = None
+                options = removable_fields(doc_type, raw)
+                missing = rng.choice(options) if condition == "missing" else ""
+                write_document(doc_id, doc_type, raw, rng, missing, condition)
+                row = {"id": doc_id, "set": "core", "split": split, "doc_type": doc_type,
+                       "source": source, "condition": condition, "missing_field": missing}
+                core.append(row)
 
-                (DATA / "docs" / f"{doc_id}.pdf").write_bytes(pdf)
-                text = json.dumps(answer, indent=2, default=str)
-                (DATA / "answers" / f"{doc_id}.json").write_text(text + "\n")
-                manifest.append({"id": doc_id, "split": split, "doc_type": doc_type,
-                                 "source": source, "condition": condition,
-                                 "missing_field": missing})
+                # The same content again, with a different field removed.
+                options = [field for field in options if field != missing]
+                field = min(options, key=lambda name: removed[split, name])
+                removed[split, field] += 1
+                damage = GAP_DAMAGE[position[source, doc_type, split] % len(GAP_DAMAGE)]
+                position[source, doc_type, split] += 1
+                gap_id = f"{doc_id}_gap"
+                write_document(gap_id, doc_type, raw, random.Random(f"{SEED}-{gap_id}"), field, damage)
+                gap.append({**row, "id": gap_id, "set": "gap", "missing_field": field,
+                            "condition": f"gap {damage}"})
+    manifest = core + gap
     with open(DATA / "manifest.csv", "w", newline="") as file:
         writer = csv.DictWriter(file, fieldnames=manifest[0])
         writer.writeheader()

@@ -1,0 +1,28 @@
+{
+  "vendor_name": "Kestrelton Security Systems",
+  "invoice_number": "A90-117-554",
+  "invoice_date": "2025-08-01",
+  "subtotal": "418.85",
+  "tax": null,
+  "total": "446.08",
+  "line_items": [
+    {
+      "description": "Alarm monitoring, quarterly",
+      "quantity": 1,
+      "unit_price": "134.85",
+      "amount": "134.85"
+    },
+    {
+      "description": "Door contact sensor, wireless",
+      "quantity": 5,
+      "unit_price": "33.00",
+      "amount": "165.00"
+    },
+    {
+      "description": "Keypad replacement, installed",
+      "quantity": 1,
+      "unit_price": "119.00",
+      "amount": "119.00"
+    }
+  ]
+}

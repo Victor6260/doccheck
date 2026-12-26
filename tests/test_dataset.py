@@ -14,12 +14,23 @@ def answer(row):
     return json.loads((DATA / "answers" / f"{row['id']}.json").read_text())
 
 
-def test_split_is_80_dev_120_test():
-    assert Counter(row["split"] for row in ROWS) == {"dev": 80, "test": 120}
+def test_both_sets_are_split_80_to_120():
+    for name in ("core", "gap"):
+        splits = Counter(row["split"] for row in ROWS if row["set"] == name)
+        assert splits == {"dev": 80, "test": 120}
+
+
+def test_gap_documents_stay_with_their_original():
+    split = {row["id"]: row["split"] for row in ROWS}
+    for row in ROWS:
+        if row["set"] == "gap":
+            assert row["missing_field"]
+            assert row["split"] == split[row["id"].removesuffix("_gap")]
 
 
 def test_every_group_is_split_the_same_way():
-    groups = Counter((r["source"], r["doc_type"], r["condition"], r["split"]) for r in ROWS)
+    groups = Counter((r["source"], r["doc_type"], r["condition"], r["split"]) for r in ROWS
+                     if r["set"] == "core")
     assert len(groups) == 40
     assert all(count == (4 if key[3] == "dev" else 6) for key, count in groups.items())
 

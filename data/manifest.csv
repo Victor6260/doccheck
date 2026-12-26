@@ -1,201 +1,401 @@
-id,split,doc_type,source,condition,missing_field
-invoice_claude_001,dev,invoice,claude,clean,
-invoice_claude_002,dev,invoice,claude,clean,
-invoice_claude_003,dev,invoice,claude,clean,
-invoice_claude_004,dev,invoice,claude,clean,
-invoice_claude_005,test,invoice,claude,clean,
-invoice_claude_006,test,invoice,claude,clean,
-invoice_claude_007,test,invoice,claude,clean,
-invoice_claude_008,test,invoice,claude,clean,
-invoice_claude_009,test,invoice,claude,clean,
-invoice_claude_010,test,invoice,claude,clean,
-invoice_claude_011,dev,invoice,claude,blurry,
-invoice_claude_012,dev,invoice,claude,blurry,
-invoice_claude_013,dev,invoice,claude,blurry,
-invoice_claude_014,dev,invoice,claude,blurry,
-invoice_claude_015,test,invoice,claude,blurry,
-invoice_claude_016,test,invoice,claude,blurry,
-invoice_claude_017,test,invoice,claude,blurry,
-invoice_claude_018,test,invoice,claude,blurry,
-invoice_claude_019,test,invoice,claude,blurry,
-invoice_claude_020,test,invoice,claude,blurry,
-invoice_claude_021,dev,invoice,claude,rotated,
-invoice_claude_022,dev,invoice,claude,rotated,
-invoice_claude_023,dev,invoice,claude,rotated,
-invoice_claude_024,dev,invoice,claude,rotated,
-invoice_claude_025,test,invoice,claude,rotated,
-invoice_claude_026,test,invoice,claude,rotated,
-invoice_claude_027,test,invoice,claude,rotated,
-invoice_claude_028,test,invoice,claude,rotated,
-invoice_claude_029,test,invoice,claude,rotated,
-invoice_claude_030,test,invoice,claude,rotated,
-invoice_claude_031,dev,invoice,claude,missing,invoice_number
-invoice_claude_032,dev,invoice,claude,missing,invoice_date
-invoice_claude_033,dev,invoice,claude,missing,invoice_number
-invoice_claude_034,dev,invoice,claude,missing,total
-invoice_claude_035,test,invoice,claude,missing,invoice_number
-invoice_claude_036,test,invoice,claude,missing,invoice_date
-invoice_claude_037,test,invoice,claude,missing,invoice_date
-invoice_claude_038,test,invoice,claude,missing,total
-invoice_claude_039,test,invoice,claude,missing,invoice_date
-invoice_claude_040,test,invoice,claude,missing,invoice_number
-invoice_claude_041,dev,invoice,claude,handwritten,
-invoice_claude_042,dev,invoice,claude,handwritten,
-invoice_claude_043,dev,invoice,claude,handwritten,
-invoice_claude_044,dev,invoice,claude,handwritten,
-invoice_claude_045,test,invoice,claude,handwritten,
-invoice_claude_046,test,invoice,claude,handwritten,
-invoice_claude_047,test,invoice,claude,handwritten,
-invoice_claude_048,test,invoice,claude,handwritten,
-invoice_claude_049,test,invoice,claude,handwritten,
-invoice_claude_050,test,invoice,claude,handwritten,
-prior_auth_claude_001,dev,prior_auth,claude,clean,
-prior_auth_claude_002,dev,prior_auth,claude,clean,
-prior_auth_claude_003,dev,prior_auth,claude,clean,
-prior_auth_claude_004,dev,prior_auth,claude,clean,
-prior_auth_claude_005,test,prior_auth,claude,clean,
-prior_auth_claude_006,test,prior_auth,claude,clean,
-prior_auth_claude_007,test,prior_auth,claude,clean,
-prior_auth_claude_008,test,prior_auth,claude,clean,
-prior_auth_claude_009,test,prior_auth,claude,clean,
-prior_auth_claude_010,test,prior_auth,claude,clean,
-prior_auth_claude_011,dev,prior_auth,claude,blurry,
-prior_auth_claude_012,dev,prior_auth,claude,blurry,
-prior_auth_claude_013,dev,prior_auth,claude,blurry,
-prior_auth_claude_014,dev,prior_auth,claude,blurry,
-prior_auth_claude_015,test,prior_auth,claude,blurry,
-prior_auth_claude_016,test,prior_auth,claude,blurry,
-prior_auth_claude_017,test,prior_auth,claude,blurry,
-prior_auth_claude_018,test,prior_auth,claude,blurry,
-prior_auth_claude_019,test,prior_auth,claude,blurry,
-prior_auth_claude_020,test,prior_auth,claude,blurry,
-prior_auth_claude_021,dev,prior_auth,claude,rotated,
-prior_auth_claude_022,dev,prior_auth,claude,rotated,
-prior_auth_claude_023,dev,prior_auth,claude,rotated,
-prior_auth_claude_024,dev,prior_auth,claude,rotated,
-prior_auth_claude_025,test,prior_auth,claude,rotated,
-prior_auth_claude_026,test,prior_auth,claude,rotated,
-prior_auth_claude_027,test,prior_auth,claude,rotated,
-prior_auth_claude_028,test,prior_auth,claude,rotated,
-prior_auth_claude_029,test,prior_auth,claude,rotated,
-prior_auth_claude_030,test,prior_auth,claude,rotated,
-prior_auth_claude_031,dev,prior_auth,claude,missing,member_id
-prior_auth_claude_032,dev,prior_auth,claude,missing,auth_number
-prior_auth_claude_033,dev,prior_auth,claude,missing,end_date
-prior_auth_claude_034,dev,prior_auth,claude,missing,auth_number
-prior_auth_claude_035,test,prior_auth,claude,missing,end_date
-prior_auth_claude_036,test,prior_auth,claude,missing,approved_visits
-prior_auth_claude_037,test,prior_auth,claude,missing,auth_number
-prior_auth_claude_038,test,prior_auth,claude,missing,member_id
-prior_auth_claude_039,test,prior_auth,claude,missing,end_date
-prior_auth_claude_040,test,prior_auth,claude,missing,end_date
-prior_auth_claude_041,dev,prior_auth,claude,handwritten,
-prior_auth_claude_042,dev,prior_auth,claude,handwritten,
-prior_auth_claude_043,dev,prior_auth,claude,handwritten,
-prior_auth_claude_044,dev,prior_auth,claude,handwritten,
-prior_auth_claude_045,test,prior_auth,claude,handwritten,
-prior_auth_claude_046,test,prior_auth,claude,handwritten,
-prior_auth_claude_047,test,prior_auth,claude,handwritten,
-prior_auth_claude_048,test,prior_auth,claude,handwritten,
-prior_auth_claude_049,test,prior_auth,claude,handwritten,
-prior_auth_claude_050,test,prior_auth,claude,handwritten,
-invoice_chatgpt_001,dev,invoice,chatgpt,clean,
-invoice_chatgpt_002,dev,invoice,chatgpt,clean,
-invoice_chatgpt_003,dev,invoice,chatgpt,clean,
-invoice_chatgpt_004,dev,invoice,chatgpt,clean,
-invoice_chatgpt_005,test,invoice,chatgpt,clean,
-invoice_chatgpt_006,test,invoice,chatgpt,clean,
-invoice_chatgpt_007,test,invoice,chatgpt,clean,
-invoice_chatgpt_008,test,invoice,chatgpt,clean,
-invoice_chatgpt_009,test,invoice,chatgpt,clean,
-invoice_chatgpt_010,test,invoice,chatgpt,clean,
-invoice_chatgpt_011,dev,invoice,chatgpt,blurry,
-invoice_chatgpt_012,dev,invoice,chatgpt,blurry,
-invoice_chatgpt_013,dev,invoice,chatgpt,blurry,
-invoice_chatgpt_014,dev,invoice,chatgpt,blurry,
-invoice_chatgpt_015,test,invoice,chatgpt,blurry,
-invoice_chatgpt_016,test,invoice,chatgpt,blurry,
-invoice_chatgpt_017,test,invoice,chatgpt,blurry,
-invoice_chatgpt_018,test,invoice,chatgpt,blurry,
-invoice_chatgpt_019,test,invoice,chatgpt,blurry,
-invoice_chatgpt_020,test,invoice,chatgpt,blurry,
-invoice_chatgpt_021,dev,invoice,chatgpt,rotated,
-invoice_chatgpt_022,dev,invoice,chatgpt,rotated,
-invoice_chatgpt_023,dev,invoice,chatgpt,rotated,
-invoice_chatgpt_024,dev,invoice,chatgpt,rotated,
-invoice_chatgpt_025,test,invoice,chatgpt,rotated,
-invoice_chatgpt_026,test,invoice,chatgpt,rotated,
-invoice_chatgpt_027,test,invoice,chatgpt,rotated,
-invoice_chatgpt_028,test,invoice,chatgpt,rotated,
-invoice_chatgpt_029,test,invoice,chatgpt,rotated,
-invoice_chatgpt_030,test,invoice,chatgpt,rotated,
-invoice_chatgpt_031,dev,invoice,chatgpt,missing,invoice_number
-invoice_chatgpt_032,dev,invoice,chatgpt,missing,tax
-invoice_chatgpt_033,dev,invoice,chatgpt,missing,tax
-invoice_chatgpt_034,dev,invoice,chatgpt,missing,total
-invoice_chatgpt_035,test,invoice,chatgpt,missing,total
-invoice_chatgpt_036,test,invoice,chatgpt,missing,invoice_number
-invoice_chatgpt_037,test,invoice,chatgpt,missing,tax
-invoice_chatgpt_038,test,invoice,chatgpt,missing,tax
-invoice_chatgpt_039,test,invoice,chatgpt,missing,total
-invoice_chatgpt_040,test,invoice,chatgpt,missing,tax
-invoice_chatgpt_041,dev,invoice,chatgpt,handwritten,
-invoice_chatgpt_042,dev,invoice,chatgpt,handwritten,
-invoice_chatgpt_043,dev,invoice,chatgpt,handwritten,
-invoice_chatgpt_044,dev,invoice,chatgpt,handwritten,
-invoice_chatgpt_045,test,invoice,chatgpt,handwritten,
-invoice_chatgpt_046,test,invoice,chatgpt,handwritten,
-invoice_chatgpt_047,test,invoice,chatgpt,handwritten,
-invoice_chatgpt_048,test,invoice,chatgpt,handwritten,
-invoice_chatgpt_049,test,invoice,chatgpt,handwritten,
-invoice_chatgpt_050,test,invoice,chatgpt,handwritten,
-prior_auth_chatgpt_001,dev,prior_auth,chatgpt,clean,
-prior_auth_chatgpt_002,dev,prior_auth,chatgpt,clean,
-prior_auth_chatgpt_003,dev,prior_auth,chatgpt,clean,
-prior_auth_chatgpt_004,dev,prior_auth,chatgpt,clean,
-prior_auth_chatgpt_005,test,prior_auth,chatgpt,clean,
-prior_auth_chatgpt_006,test,prior_auth,chatgpt,clean,
-prior_auth_chatgpt_007,test,prior_auth,chatgpt,clean,
-prior_auth_chatgpt_008,test,prior_auth,chatgpt,clean,
-prior_auth_chatgpt_009,test,prior_auth,chatgpt,clean,
-prior_auth_chatgpt_010,test,prior_auth,chatgpt,clean,
-prior_auth_chatgpt_011,dev,prior_auth,chatgpt,blurry,
-prior_auth_chatgpt_012,dev,prior_auth,chatgpt,blurry,
-prior_auth_chatgpt_013,dev,prior_auth,chatgpt,blurry,
-prior_auth_chatgpt_014,dev,prior_auth,chatgpt,blurry,
-prior_auth_chatgpt_015,test,prior_auth,chatgpt,blurry,
-prior_auth_chatgpt_016,test,prior_auth,chatgpt,blurry,
-prior_auth_chatgpt_017,test,prior_auth,chatgpt,blurry,
-prior_auth_chatgpt_018,test,prior_auth,chatgpt,blurry,
-prior_auth_chatgpt_019,test,prior_auth,chatgpt,blurry,
-prior_auth_chatgpt_020,test,prior_auth,chatgpt,blurry,
-prior_auth_chatgpt_021,dev,prior_auth,chatgpt,rotated,
-prior_auth_chatgpt_022,dev,prior_auth,chatgpt,rotated,
-prior_auth_chatgpt_023,dev,prior_auth,chatgpt,rotated,
-prior_auth_chatgpt_024,dev,prior_auth,chatgpt,rotated,
-prior_auth_chatgpt_025,test,prior_auth,chatgpt,rotated,
-prior_auth_chatgpt_026,test,prior_auth,chatgpt,rotated,
-prior_auth_chatgpt_027,test,prior_auth,chatgpt,rotated,
-prior_auth_chatgpt_028,test,prior_auth,chatgpt,rotated,
-prior_auth_chatgpt_029,test,prior_auth,chatgpt,rotated,
-prior_auth_chatgpt_030,test,prior_auth,chatgpt,rotated,
-prior_auth_chatgpt_031,dev,prior_auth,chatgpt,missing,member_id
-prior_auth_chatgpt_032,dev,prior_auth,chatgpt,missing,end_date
-prior_auth_chatgpt_033,dev,prior_auth,chatgpt,missing,approved_visits
-prior_auth_chatgpt_034,dev,prior_auth,chatgpt,missing,end_date
-prior_auth_chatgpt_035,test,prior_auth,chatgpt,missing,start_date
-prior_auth_chatgpt_036,test,prior_auth,chatgpt,missing,start_date
-prior_auth_chatgpt_037,test,prior_auth,chatgpt,missing,approved_visits
-prior_auth_chatgpt_038,test,prior_auth,chatgpt,missing,approved_visits
-prior_auth_chatgpt_039,test,prior_auth,chatgpt,missing,auth_number
-prior_auth_chatgpt_040,test,prior_auth,chatgpt,missing,end_date
-prior_auth_chatgpt_041,dev,prior_auth,chatgpt,handwritten,
-prior_auth_chatgpt_042,dev,prior_auth,chatgpt,handwritten,
-prior_auth_chatgpt_043,dev,prior_auth,chatgpt,handwritten,
-prior_auth_chatgpt_044,dev,prior_auth,chatgpt,handwritten,
-prior_auth_chatgpt_045,test,prior_auth,chatgpt,handwritten,
-prior_auth_chatgpt_046,test,prior_auth,chatgpt,handwritten,
-prior_auth_chatgpt_047,test,prior_auth,chatgpt,handwritten,
-prior_auth_chatgpt_048,test,prior_auth,chatgpt,handwritten,
-prior_auth_chatgpt_049,test,prior_auth,chatgpt,handwritten,
-prior_auth_chatgpt_050,test,prior_auth,chatgpt,handwritten,
+id,set,split,doc_type,source,condition,missing_field
+invoice_claude_001,core,dev,invoice,claude,clean,
+invoice_claude_002,core,dev,invoice,claude,clean,
+invoice_claude_003,core,dev,invoice,claude,clean,
+invoice_claude_004,core,dev,invoice,claude,clean,
+invoice_claude_005,core,test,invoice,claude,clean,
+invoice_claude_006,core,test,invoice,claude,clean,
+invoice_claude_007,core,test,invoice,claude,clean,
+invoice_claude_008,core,test,invoice,claude,clean,
+invoice_claude_009,core,test,invoice,claude,clean,
+invoice_claude_010,core,test,invoice,claude,clean,
+invoice_claude_011,core,dev,invoice,claude,blurry,
+invoice_claude_012,core,dev,invoice,claude,blurry,
+invoice_claude_013,core,dev,invoice,claude,blurry,
+invoice_claude_014,core,dev,invoice,claude,blurry,
+invoice_claude_015,core,test,invoice,claude,blurry,
+invoice_claude_016,core,test,invoice,claude,blurry,
+invoice_claude_017,core,test,invoice,claude,blurry,
+invoice_claude_018,core,test,invoice,claude,blurry,
+invoice_claude_019,core,test,invoice,claude,blurry,
+invoice_claude_020,core,test,invoice,claude,blurry,
+invoice_claude_021,core,dev,invoice,claude,rotated,
+invoice_claude_022,core,dev,invoice,claude,rotated,
+invoice_claude_023,core,dev,invoice,claude,rotated,
+invoice_claude_024,core,dev,invoice,claude,rotated,
+invoice_claude_025,core,test,invoice,claude,rotated,
+invoice_claude_026,core,test,invoice,claude,rotated,
+invoice_claude_027,core,test,invoice,claude,rotated,
+invoice_claude_028,core,test,invoice,claude,rotated,
+invoice_claude_029,core,test,invoice,claude,rotated,
+invoice_claude_030,core,test,invoice,claude,rotated,
+invoice_claude_031,core,dev,invoice,claude,missing,invoice_number
+invoice_claude_032,core,dev,invoice,claude,missing,invoice_date
+invoice_claude_033,core,dev,invoice,claude,missing,invoice_number
+invoice_claude_034,core,dev,invoice,claude,missing,total
+invoice_claude_035,core,test,invoice,claude,missing,invoice_number
+invoice_claude_036,core,test,invoice,claude,missing,invoice_date
+invoice_claude_037,core,test,invoice,claude,missing,invoice_date
+invoice_claude_038,core,test,invoice,claude,missing,total
+invoice_claude_039,core,test,invoice,claude,missing,invoice_date
+invoice_claude_040,core,test,invoice,claude,missing,invoice_number
+invoice_claude_041,core,dev,invoice,claude,handwritten,
+invoice_claude_042,core,dev,invoice,claude,handwritten,
+invoice_claude_043,core,dev,invoice,claude,handwritten,
+invoice_claude_044,core,dev,invoice,claude,handwritten,
+invoice_claude_045,core,test,invoice,claude,handwritten,
+invoice_claude_046,core,test,invoice,claude,handwritten,
+invoice_claude_047,core,test,invoice,claude,handwritten,
+invoice_claude_048,core,test,invoice,claude,handwritten,
+invoice_claude_049,core,test,invoice,claude,handwritten,
+invoice_claude_050,core,test,invoice,claude,handwritten,
+prior_auth_claude_001,core,dev,prior_auth,claude,clean,
+prior_auth_claude_002,core,dev,prior_auth,claude,clean,
+prior_auth_claude_003,core,dev,prior_auth,claude,clean,
+prior_auth_claude_004,core,dev,prior_auth,claude,clean,
+prior_auth_claude_005,core,test,prior_auth,claude,clean,
+prior_auth_claude_006,core,test,prior_auth,claude,clean,
+prior_auth_claude_007,core,test,prior_auth,claude,clean,
+prior_auth_claude_008,core,test,prior_auth,claude,clean,
+prior_auth_claude_009,core,test,prior_auth,claude,clean,
+prior_auth_claude_010,core,test,prior_auth,claude,clean,
+prior_auth_claude_011,core,dev,prior_auth,claude,blurry,
+prior_auth_claude_012,core,dev,prior_auth,claude,blurry,
+prior_auth_claude_013,core,dev,prior_auth,claude,blurry,
+prior_auth_claude_014,core,dev,prior_auth,claude,blurry,
+prior_auth_claude_015,core,test,prior_auth,claude,blurry,
+prior_auth_claude_016,core,test,prior_auth,claude,blurry,
+prior_auth_claude_017,core,test,prior_auth,claude,blurry,
+prior_auth_claude_018,core,test,prior_auth,claude,blurry,
+prior_auth_claude_019,core,test,prior_auth,claude,blurry,
+prior_auth_claude_020,core,test,prior_auth,claude,blurry,
+prior_auth_claude_021,core,dev,prior_auth,claude,rotated,
+prior_auth_claude_022,core,dev,prior_auth,claude,rotated,
+prior_auth_claude_023,core,dev,prior_auth,claude,rotated,
+prior_auth_claude_024,core,dev,prior_auth,claude,rotated,
+prior_auth_claude_025,core,test,prior_auth,claude,rotated,
+prior_auth_claude_026,core,test,prior_auth,claude,rotated,
+prior_auth_claude_027,core,test,prior_auth,claude,rotated,
+prior_auth_claude_028,core,test,prior_auth,claude,rotated,
+prior_auth_claude_029,core,test,prior_auth,claude,rotated,
+prior_auth_claude_030,core,test,prior_auth,claude,rotated,
+prior_auth_claude_031,core,dev,prior_auth,claude,missing,member_id
+prior_auth_claude_032,core,dev,prior_auth,claude,missing,auth_number
+prior_auth_claude_033,core,dev,prior_auth,claude,missing,end_date
+prior_auth_claude_034,core,dev,prior_auth,claude,missing,auth_number
+prior_auth_claude_035,core,test,prior_auth,claude,missing,end_date
+prior_auth_claude_036,core,test,prior_auth,claude,missing,approved_visits
+prior_auth_claude_037,core,test,prior_auth,claude,missing,auth_number
+prior_auth_claude_038,core,test,prior_auth,claude,missing,member_id
+prior_auth_claude_039,core,test,prior_auth,claude,missing,end_date
+prior_auth_claude_040,core,test,prior_auth,claude,missing,end_date
+prior_auth_claude_041,core,dev,prior_auth,claude,handwritten,
+prior_auth_claude_042,core,dev,prior_auth,claude,handwritten,
+prior_auth_claude_043,core,dev,prior_auth,claude,handwritten,
+prior_auth_claude_044,core,dev,prior_auth,claude,handwritten,
+prior_auth_claude_045,core,test,prior_auth,claude,handwritten,
+prior_auth_claude_046,core,test,prior_auth,claude,handwritten,
+prior_auth_claude_047,core,test,prior_auth,claude,handwritten,
+prior_auth_claude_048,core,test,prior_auth,claude,handwritten,
+prior_auth_claude_049,core,test,prior_auth,claude,handwritten,
+prior_auth_claude_050,core,test,prior_auth,claude,handwritten,
+invoice_chatgpt_001,core,dev,invoice,chatgpt,clean,
+invoice_chatgpt_002,core,dev,invoice,chatgpt,clean,
+invoice_chatgpt_003,core,dev,invoice,chatgpt,clean,
+invoice_chatgpt_004,core,dev,invoice,chatgpt,clean,
+invoice_chatgpt_005,core,test,invoice,chatgpt,clean,
+invoice_chatgpt_006,core,test,invoice,chatgpt,clean,
+invoice_chatgpt_007,core,test,invoice,chatgpt,clean,
+invoice_chatgpt_008,core,test,invoice,chatgpt,clean,
+invoice_chatgpt_009,core,test,invoice,chatgpt,clean,
+invoice_chatgpt_010,core,test,invoice,chatgpt,clean,
+invoice_chatgpt_011,core,dev,invoice,chatgpt,blurry,
+invoice_chatgpt_012,core,dev,invoice,chatgpt,blurry,
+invoice_chatgpt_013,core,dev,invoice,chatgpt,blurry,
+invoice_chatgpt_014,core,dev,invoice,chatgpt,blurry,
+invoice_chatgpt_015,core,test,invoice,chatgpt,blurry,
+invoice_chatgpt_016,core,test,invoice,chatgpt,blurry,
+invoice_chatgpt_017,core,test,invoice,chatgpt,blurry,
+invoice_chatgpt_018,core,test,invoice,chatgpt,blurry,
+invoice_chatgpt_019,core,test,invoice,chatgpt,blurry,
+invoice_chatgpt_020,core,test,invoice,chatgpt,blurry,
+invoice_chatgpt_021,core,dev,invoice,chatgpt,rotated,
+invoice_chatgpt_022,core,dev,invoice,chatgpt,rotated,
+invoice_chatgpt_023,core,dev,invoice,chatgpt,rotated,
+invoice_chatgpt_024,core,dev,invoice,chatgpt,rotated,
+invoice_chatgpt_025,core,test,invoice,chatgpt,rotated,
+invoice_chatgpt_026,core,test,invoice,chatgpt,rotated,
+invoice_chatgpt_027,core,test,invoice,chatgpt,rotated,
+invoice_chatgpt_028,core,test,invoice,chatgpt,rotated,
+invoice_chatgpt_029,core,test,invoice,chatgpt,rotated,
+invoice_chatgpt_030,core,test,invoice,chatgpt,rotated,
+invoice_chatgpt_031,core,dev,invoice,chatgpt,missing,invoice_number
+invoice_chatgpt_032,core,dev,invoice,chatgpt,missing,tax
+invoice_chatgpt_033,core,dev,invoice,chatgpt,missing,tax
+invoice_chatgpt_034,core,dev,invoice,chatgpt,missing,total
+invoice_chatgpt_035,core,test,invoice,chatgpt,missing,total
+invoice_chatgpt_036,core,test,invoice,chatgpt,missing,invoice_number
+invoice_chatgpt_037,core,test,invoice,chatgpt,missing,tax
+invoice_chatgpt_038,core,test,invoice,chatgpt,missing,tax
+invoice_chatgpt_039,core,test,invoice,chatgpt,missing,total
+invoice_chatgpt_040,core,test,invoice,chatgpt,missing,tax
+invoice_chatgpt_041,core,dev,invoice,chatgpt,handwritten,
+invoice_chatgpt_042,core,dev,invoice,chatgpt,handwritten,
+invoice_chatgpt_043,core,dev,invoice,chatgpt,handwritten,
+invoice_chatgpt_044,core,dev,invoice,chatgpt,handwritten,
+invoice_chatgpt_045,core,test,invoice,chatgpt,handwritten,
+invoice_chatgpt_046,core,test,invoice,chatgpt,handwritten,
+invoice_chatgpt_047,core,test,invoice,chatgpt,handwritten,
+invoice_chatgpt_048,core,test,invoice,chatgpt,handwritten,
+invoice_chatgpt_049,core,test,invoice,chatgpt,handwritten,
+invoice_chatgpt_050,core,test,invoice,chatgpt,handwritten,
+prior_auth_chatgpt_001,core,dev,prior_auth,chatgpt,clean,
+prior_auth_chatgpt_002,core,dev,prior_auth,chatgpt,clean,
+prior_auth_chatgpt_003,core,dev,prior_auth,chatgpt,clean,
+prior_auth_chatgpt_004,core,dev,prior_auth,chatgpt,clean,
+prior_auth_chatgpt_005,core,test,prior_auth,chatgpt,clean,
+prior_auth_chatgpt_006,core,test,prior_auth,chatgpt,clean,
+prior_auth_chatgpt_007,core,test,prior_auth,chatgpt,clean,
+prior_auth_chatgpt_008,core,test,prior_auth,chatgpt,clean,
+prior_auth_chatgpt_009,core,test,prior_auth,chatgpt,clean,
+prior_auth_chatgpt_010,core,test,prior_auth,chatgpt,clean,
+prior_auth_chatgpt_011,core,dev,prior_auth,chatgpt,blurry,
+prior_auth_chatgpt_012,core,dev,prior_auth,chatgpt,blurry,
+prior_auth_chatgpt_013,core,dev,prior_auth,chatgpt,blurry,
+prior_auth_chatgpt_014,core,dev,prior_auth,chatgpt,blurry,
+prior_auth_chatgpt_015,core,test,prior_auth,chatgpt,blurry,
+prior_auth_chatgpt_016,core,test,prior_auth,chatgpt,blurry,
+prior_auth_chatgpt_017,core,test,prior_auth,chatgpt,blurry,
+prior_auth_chatgpt_018,core,test,prior_auth,chatgpt,blurry,
+prior_auth_chatgpt_019,core,test,prior_auth,chatgpt,blurry,
+prior_auth_chatgpt_020,core,test,prior_auth,chatgpt,blurry,
+prior_auth_chatgpt_021,core,dev,prior_auth,chatgpt,rotated,
+prior_auth_chatgpt_022,core,dev,prior_auth,chatgpt,rotated,
+prior_auth_chatgpt_023,core,dev,prior_auth,chatgpt,rotated,
+prior_auth_chatgpt_024,core,dev,prior_auth,chatgpt,rotated,
+prior_auth_chatgpt_025,core,test,prior_auth,chatgpt,rotated,
+prior_auth_chatgpt_026,core,test,prior_auth,chatgpt,rotated,
+prior_auth_chatgpt_027,core,test,prior_auth,chatgpt,rotated,
+prior_auth_chatgpt_028,core,test,prior_auth,chatgpt,rotated,
+prior_auth_chatgpt_029,core,test,prior_auth,chatgpt,rotated,
+prior_auth_chatgpt_030,core,test,prior_auth,chatgpt,rotated,
+prior_auth_chatgpt_031,core,dev,prior_auth,chatgpt,missing,member_id
+prior_auth_chatgpt_032,core,dev,prior_auth,chatgpt,missing,end_date
+prior_auth_chatgpt_033,core,dev,prior_auth,chatgpt,missing,approved_visits
+prior_auth_chatgpt_034,core,dev,prior_auth,chatgpt,missing,end_date
+prior_auth_chatgpt_035,core,test,prior_auth,chatgpt,missing,start_date
+prior_auth_chatgpt_036,core,test,prior_auth,chatgpt,missing,start_date
+prior_auth_chatgpt_037,core,test,prior_auth,chatgpt,missing,approved_visits
+prior_auth_chatgpt_038,core,test,prior_auth,chatgpt,missing,approved_visits
+prior_auth_chatgpt_039,core,test,prior_auth,chatgpt,missing,auth_number
+prior_auth_chatgpt_040,core,test,prior_auth,chatgpt,missing,end_date
+prior_auth_chatgpt_041,core,dev,prior_auth,chatgpt,handwritten,
+prior_auth_chatgpt_042,core,dev,prior_auth,chatgpt,handwritten,
+prior_auth_chatgpt_043,core,dev,prior_auth,chatgpt,handwritten,
+prior_auth_chatgpt_044,core,dev,prior_auth,chatgpt,handwritten,
+prior_auth_chatgpt_045,core,test,prior_auth,chatgpt,handwritten,
+prior_auth_chatgpt_046,core,test,prior_auth,chatgpt,handwritten,
+prior_auth_chatgpt_047,core,test,prior_auth,chatgpt,handwritten,
+prior_auth_chatgpt_048,core,test,prior_auth,chatgpt,handwritten,
+prior_auth_chatgpt_049,core,test,prior_auth,chatgpt,handwritten,
+prior_auth_chatgpt_050,core,test,prior_auth,chatgpt,handwritten,
+invoice_claude_001_gap,gap,dev,invoice,claude,gap clean,invoice_number
+invoice_claude_002_gap,gap,dev,invoice,claude,gap blurry,invoice_date
+invoice_claude_003_gap,gap,dev,invoice,claude,gap rotated,tax
+invoice_claude_004_gap,gap,dev,invoice,claude,gap clean,total
+invoice_claude_005_gap,gap,test,invoice,claude,gap clean,invoice_number
+invoice_claude_006_gap,gap,test,invoice,claude,gap blurry,invoice_date
+invoice_claude_007_gap,gap,test,invoice,claude,gap rotated,tax
+invoice_claude_008_gap,gap,test,invoice,claude,gap clean,total
+invoice_claude_009_gap,gap,test,invoice,claude,gap blurry,invoice_number
+invoice_claude_010_gap,gap,test,invoice,claude,gap rotated,invoice_date
+invoice_claude_011_gap,gap,dev,invoice,claude,gap blurry,invoice_number
+invoice_claude_012_gap,gap,dev,invoice,claude,gap rotated,invoice_date
+invoice_claude_013_gap,gap,dev,invoice,claude,gap clean,tax
+invoice_claude_014_gap,gap,dev,invoice,claude,gap blurry,total
+invoice_claude_015_gap,gap,test,invoice,claude,gap clean,tax
+invoice_claude_016_gap,gap,test,invoice,claude,gap blurry,total
+invoice_claude_017_gap,gap,test,invoice,claude,gap rotated,invoice_number
+invoice_claude_018_gap,gap,test,invoice,claude,gap clean,tax
+invoice_claude_019_gap,gap,test,invoice,claude,gap blurry,invoice_date
+invoice_claude_020_gap,gap,test,invoice,claude,gap rotated,total
+invoice_claude_021_gap,gap,dev,invoice,claude,gap rotated,invoice_number
+invoice_claude_022_gap,gap,dev,invoice,claude,gap clean,invoice_date
+invoice_claude_023_gap,gap,dev,invoice,claude,gap blurry,tax
+invoice_claude_024_gap,gap,dev,invoice,claude,gap rotated,total
+invoice_claude_025_gap,gap,test,invoice,claude,gap clean,invoice_number
+invoice_claude_026_gap,gap,test,invoice,claude,gap blurry,invoice_date
+invoice_claude_027_gap,gap,test,invoice,claude,gap rotated,tax
+invoice_claude_028_gap,gap,test,invoice,claude,gap clean,total
+invoice_claude_029_gap,gap,test,invoice,claude,gap blurry,invoice_number
+invoice_claude_030_gap,gap,test,invoice,claude,gap rotated,invoice_date
+invoice_claude_031_gap,gap,dev,invoice,claude,gap clean,invoice_date
+invoice_claude_032_gap,gap,dev,invoice,claude,gap blurry,invoice_number
+invoice_claude_033_gap,gap,dev,invoice,claude,gap rotated,tax
+invoice_claude_034_gap,gap,dev,invoice,claude,gap clean,invoice_number
+invoice_claude_035_gap,gap,test,invoice,claude,gap clean,tax
+invoice_claude_036_gap,gap,test,invoice,claude,gap blurry,total
+invoice_claude_037_gap,gap,test,invoice,claude,gap rotated,invoice_number
+invoice_claude_038_gap,gap,test,invoice,claude,gap clean,invoice_date
+invoice_claude_039_gap,gap,test,invoice,claude,gap blurry,tax
+invoice_claude_040_gap,gap,test,invoice,claude,gap rotated,total
+invoice_claude_041_gap,gap,dev,invoice,claude,gap blurry,total
+invoice_claude_042_gap,gap,dev,invoice,claude,gap rotated,invoice_date
+invoice_claude_043_gap,gap,dev,invoice,claude,gap clean,tax
+invoice_claude_044_gap,gap,dev,invoice,claude,gap blurry,total
+invoice_claude_045_gap,gap,test,invoice,claude,gap clean,invoice_number
+invoice_claude_046_gap,gap,test,invoice,claude,gap blurry,invoice_date
+invoice_claude_047_gap,gap,test,invoice,claude,gap rotated,tax
+invoice_claude_048_gap,gap,test,invoice,claude,gap clean,total
+invoice_claude_049_gap,gap,test,invoice,claude,gap blurry,invoice_number
+invoice_claude_050_gap,gap,test,invoice,claude,gap rotated,invoice_date
+prior_auth_claude_001_gap,gap,dev,prior_auth,claude,gap clean,member_id
+prior_auth_claude_002_gap,gap,dev,prior_auth,claude,gap blurry,auth_number
+prior_auth_claude_003_gap,gap,dev,prior_auth,claude,gap rotated,approved_visits
+prior_auth_claude_004_gap,gap,dev,prior_auth,claude,gap clean,start_date
+prior_auth_claude_005_gap,gap,test,prior_auth,claude,gap clean,member_id
+prior_auth_claude_006_gap,gap,test,prior_auth,claude,gap blurry,auth_number
+prior_auth_claude_007_gap,gap,test,prior_auth,claude,gap rotated,approved_visits
+prior_auth_claude_008_gap,gap,test,prior_auth,claude,gap clean,start_date
+prior_auth_claude_009_gap,gap,test,prior_auth,claude,gap blurry,end_date
+prior_auth_claude_010_gap,gap,test,prior_auth,claude,gap rotated,member_id
+prior_auth_claude_011_gap,gap,dev,prior_auth,claude,gap blurry,end_date
+prior_auth_claude_012_gap,gap,dev,prior_auth,claude,gap rotated,member_id
+prior_auth_claude_013_gap,gap,dev,prior_auth,claude,gap clean,auth_number
+prior_auth_claude_014_gap,gap,dev,prior_auth,claude,gap blurry,approved_visits
+prior_auth_claude_015_gap,gap,test,prior_auth,claude,gap clean,auth_number
+prior_auth_claude_016_gap,gap,test,prior_auth,claude,gap blurry,approved_visits
+prior_auth_claude_017_gap,gap,test,prior_auth,claude,gap rotated,start_date
+prior_auth_claude_018_gap,gap,test,prior_auth,claude,gap clean,end_date
+prior_auth_claude_019_gap,gap,test,prior_auth,claude,gap blurry,member_id
+prior_auth_claude_020_gap,gap,test,prior_auth,claude,gap rotated,auth_number
+prior_auth_claude_021_gap,gap,dev,prior_auth,claude,gap rotated,start_date
+prior_auth_claude_022_gap,gap,dev,prior_auth,claude,gap clean,end_date
+prior_auth_claude_023_gap,gap,dev,prior_auth,claude,gap blurry,member_id
+prior_auth_claude_024_gap,gap,dev,prior_auth,claude,gap rotated,auth_number
+prior_auth_claude_025_gap,gap,test,prior_auth,claude,gap clean,approved_visits
+prior_auth_claude_026_gap,gap,test,prior_auth,claude,gap blurry,start_date
+prior_auth_claude_027_gap,gap,test,prior_auth,claude,gap rotated,end_date
+prior_auth_claude_028_gap,gap,test,prior_auth,claude,gap clean,member_id
+prior_auth_claude_029_gap,gap,test,prior_auth,claude,gap blurry,auth_number
+prior_auth_claude_030_gap,gap,test,prior_auth,claude,gap rotated,approved_visits
+prior_auth_claude_031_gap,gap,dev,prior_auth,claude,gap clean,approved_visits
+prior_auth_claude_032_gap,gap,dev,prior_auth,claude,gap blurry,start_date
+prior_auth_claude_033_gap,gap,dev,prior_auth,claude,gap rotated,member_id
+prior_auth_claude_034_gap,gap,dev,prior_auth,claude,gap clean,end_date
+prior_auth_claude_035_gap,gap,test,prior_auth,claude,gap clean,start_date
+prior_auth_claude_036_gap,gap,test,prior_auth,claude,gap blurry,end_date
+prior_auth_claude_037_gap,gap,test,prior_auth,claude,gap rotated,member_id
+prior_auth_claude_038_gap,gap,test,prior_auth,claude,gap clean,auth_number
+prior_auth_claude_039_gap,gap,test,prior_auth,claude,gap blurry,approved_visits
+prior_auth_claude_040_gap,gap,test,prior_auth,claude,gap rotated,start_date
+prior_auth_claude_041_gap,gap,dev,prior_auth,claude,gap blurry,auth_number
+prior_auth_claude_042_gap,gap,dev,prior_auth,claude,gap rotated,approved_visits
+prior_auth_claude_043_gap,gap,dev,prior_auth,claude,gap clean,start_date
+prior_auth_claude_044_gap,gap,dev,prior_auth,claude,gap blurry,end_date
+prior_auth_claude_045_gap,gap,test,prior_auth,claude,gap clean,end_date
+prior_auth_claude_046_gap,gap,test,prior_auth,claude,gap blurry,member_id
+prior_auth_claude_047_gap,gap,test,prior_auth,claude,gap rotated,auth_number
+prior_auth_claude_048_gap,gap,test,prior_auth,claude,gap clean,approved_visits
+prior_auth_claude_049_gap,gap,test,prior_auth,claude,gap blurry,start_date
+prior_auth_claude_050_gap,gap,test,prior_auth,claude,gap rotated,end_date
+invoice_chatgpt_001_gap,gap,dev,invoice,chatgpt,gap clean,invoice_number
+invoice_chatgpt_002_gap,gap,dev,invoice,chatgpt,gap blurry,invoice_date
+invoice_chatgpt_003_gap,gap,dev,invoice,chatgpt,gap rotated,tax
+invoice_chatgpt_004_gap,gap,dev,invoice,chatgpt,gap clean,total
+invoice_chatgpt_005_gap,gap,test,invoice,chatgpt,gap clean,tax
+invoice_chatgpt_006_gap,gap,test,invoice,chatgpt,gap blurry,total
+invoice_chatgpt_007_gap,gap,test,invoice,chatgpt,gap rotated,invoice_number
+invoice_chatgpt_008_gap,gap,test,invoice,chatgpt,gap clean,invoice_date
+invoice_chatgpt_009_gap,gap,test,invoice,chatgpt,gap blurry,tax
+invoice_chatgpt_010_gap,gap,test,invoice,chatgpt,gap rotated,total
+invoice_chatgpt_011_gap,gap,dev,invoice,chatgpt,gap blurry,invoice_number
+invoice_chatgpt_012_gap,gap,dev,invoice,chatgpt,gap rotated,invoice_date
+invoice_chatgpt_013_gap,gap,dev,invoice,chatgpt,gap clean,tax
+invoice_chatgpt_014_gap,gap,dev,invoice,chatgpt,gap blurry,total
+invoice_chatgpt_015_gap,gap,test,invoice,chatgpt,gap clean,invoice_number
+invoice_chatgpt_016_gap,gap,test,invoice,chatgpt,gap blurry,invoice_date
+invoice_chatgpt_017_gap,gap,test,invoice,chatgpt,gap rotated,tax
+invoice_chatgpt_018_gap,gap,test,invoice,chatgpt,gap clean,total
+invoice_chatgpt_019_gap,gap,test,invoice,chatgpt,gap blurry,invoice_number
+invoice_chatgpt_020_gap,gap,test,invoice,chatgpt,gap rotated,invoice_date
+invoice_chatgpt_021_gap,gap,dev,invoice,chatgpt,gap rotated,invoice_number
+invoice_chatgpt_022_gap,gap,dev,invoice,chatgpt,gap clean,invoice_date
+invoice_chatgpt_023_gap,gap,dev,invoice,chatgpt,gap blurry,tax
+invoice_chatgpt_024_gap,gap,dev,invoice,chatgpt,gap rotated,total
+invoice_chatgpt_025_gap,gap,test,invoice,chatgpt,gap clean,tax
+invoice_chatgpt_026_gap,gap,test,invoice,chatgpt,gap blurry,total
+invoice_chatgpt_027_gap,gap,test,invoice,chatgpt,gap rotated,invoice_number
+invoice_chatgpt_028_gap,gap,test,invoice,chatgpt,gap clean,invoice_date
+invoice_chatgpt_029_gap,gap,test,invoice,chatgpt,gap blurry,tax
+invoice_chatgpt_030_gap,gap,test,invoice,chatgpt,gap rotated,total
+invoice_chatgpt_031_gap,gap,dev,invoice,chatgpt,gap clean,invoice_date
+invoice_chatgpt_032_gap,gap,dev,invoice,chatgpt,gap blurry,invoice_number
+invoice_chatgpt_033_gap,gap,dev,invoice,chatgpt,gap rotated,total
+invoice_chatgpt_034_gap,gap,dev,invoice,chatgpt,gap clean,tax
+invoice_chatgpt_035_gap,gap,test,invoice,chatgpt,gap clean,invoice_number
+invoice_chatgpt_036_gap,gap,test,invoice,chatgpt,gap blurry,invoice_date
+invoice_chatgpt_037_gap,gap,test,invoice,chatgpt,gap rotated,total
+invoice_chatgpt_038_gap,gap,test,invoice,chatgpt,gap clean,invoice_number
+invoice_chatgpt_039_gap,gap,test,invoice,chatgpt,gap blurry,tax
+invoice_chatgpt_040_gap,gap,test,invoice,chatgpt,gap rotated,invoice_date
+invoice_chatgpt_041_gap,gap,dev,invoice,chatgpt,gap blurry,invoice_number
+invoice_chatgpt_042_gap,gap,dev,invoice,chatgpt,gap rotated,tax
+invoice_chatgpt_043_gap,gap,dev,invoice,chatgpt,gap clean,invoice_date
+invoice_chatgpt_044_gap,gap,dev,invoice,chatgpt,gap blurry,total
+invoice_chatgpt_045_gap,gap,test,invoice,chatgpt,gap clean,tax
+invoice_chatgpt_046_gap,gap,test,invoice,chatgpt,gap blurry,total
+invoice_chatgpt_047_gap,gap,test,invoice,chatgpt,gap rotated,invoice_number
+invoice_chatgpt_048_gap,gap,test,invoice,chatgpt,gap clean,invoice_date
+invoice_chatgpt_049_gap,gap,test,invoice,chatgpt,gap blurry,tax
+invoice_chatgpt_050_gap,gap,test,invoice,chatgpt,gap rotated,total
+prior_auth_chatgpt_001_gap,gap,dev,prior_auth,chatgpt,gap clean,member_id
+prior_auth_chatgpt_002_gap,gap,dev,prior_auth,chatgpt,gap blurry,auth_number
+prior_auth_chatgpt_003_gap,gap,dev,prior_auth,chatgpt,gap rotated,approved_visits
+prior_auth_chatgpt_004_gap,gap,dev,prior_auth,chatgpt,gap clean,start_date
+prior_auth_chatgpt_005_gap,gap,test,prior_auth,chatgpt,gap clean,member_id
+prior_auth_chatgpt_006_gap,gap,test,prior_auth,chatgpt,gap blurry,auth_number
+prior_auth_chatgpt_007_gap,gap,test,prior_auth,chatgpt,gap rotated,approved_visits
+prior_auth_chatgpt_008_gap,gap,test,prior_auth,chatgpt,gap clean,start_date
+prior_auth_chatgpt_009_gap,gap,test,prior_auth,chatgpt,gap blurry,end_date
+prior_auth_chatgpt_010_gap,gap,test,prior_auth,chatgpt,gap rotated,member_id
+prior_auth_chatgpt_011_gap,gap,dev,prior_auth,chatgpt,gap blurry,end_date
+prior_auth_chatgpt_012_gap,gap,dev,prior_auth,chatgpt,gap rotated,member_id
+prior_auth_chatgpt_013_gap,gap,dev,prior_auth,chatgpt,gap clean,auth_number
+prior_auth_chatgpt_014_gap,gap,dev,prior_auth,chatgpt,gap blurry,approved_visits
+prior_auth_chatgpt_015_gap,gap,test,prior_auth,chatgpt,gap clean,auth_number
+prior_auth_chatgpt_016_gap,gap,test,prior_auth,chatgpt,gap blurry,approved_visits
+prior_auth_chatgpt_017_gap,gap,test,prior_auth,chatgpt,gap rotated,start_date
+prior_auth_chatgpt_018_gap,gap,test,prior_auth,chatgpt,gap clean,end_date
+prior_auth_chatgpt_019_gap,gap,test,prior_auth,chatgpt,gap blurry,member_id
+prior_auth_chatgpt_020_gap,gap,test,prior_auth,chatgpt,gap rotated,auth_number
+prior_auth_chatgpt_021_gap,gap,dev,prior_auth,chatgpt,gap rotated,start_date
+prior_auth_chatgpt_022_gap,gap,dev,prior_auth,chatgpt,gap clean,end_date
+prior_auth_chatgpt_023_gap,gap,dev,prior_auth,chatgpt,gap blurry,member_id
+prior_auth_chatgpt_024_gap,gap,dev,prior_auth,chatgpt,gap rotated,auth_number
+prior_auth_chatgpt_025_gap,gap,test,prior_auth,chatgpt,gap clean,approved_visits
+prior_auth_chatgpt_026_gap,gap,test,prior_auth,chatgpt,gap blurry,start_date
+prior_auth_chatgpt_027_gap,gap,test,prior_auth,chatgpt,gap rotated,end_date
+prior_auth_chatgpt_028_gap,gap,test,prior_auth,chatgpt,gap clean,member_id
+prior_auth_chatgpt_029_gap,gap,test,prior_auth,chatgpt,gap blurry,auth_number
+prior_auth_chatgpt_030_gap,gap,test,prior_auth,chatgpt,gap rotated,approved_visits
+prior_auth_chatgpt_031_gap,gap,dev,prior_auth,chatgpt,gap clean,approved_visits
+prior_auth_chatgpt_032_gap,gap,dev,prior_auth,chatgpt,gap blurry,start_date
+prior_auth_chatgpt_033_gap,gap,dev,prior_auth,chatgpt,gap rotated,end_date
+prior_auth_chatgpt_034_gap,gap,dev,prior_auth,chatgpt,gap clean,member_id
+prior_auth_chatgpt_035_gap,gap,test,prior_auth,chatgpt,gap clean,end_date
+prior_auth_chatgpt_036_gap,gap,test,prior_auth,chatgpt,gap blurry,member_id
+prior_auth_chatgpt_037_gap,gap,test,prior_auth,chatgpt,gap rotated,start_date
+prior_auth_chatgpt_038_gap,gap,test,prior_auth,chatgpt,gap clean,auth_number
+prior_auth_chatgpt_039_gap,gap,test,prior_auth,chatgpt,gap blurry,approved_visits
+prior_auth_chatgpt_040_gap,gap,test,prior_auth,chatgpt,gap rotated,start_date
+prior_auth_chatgpt_041_gap,gap,dev,prior_auth,chatgpt,gap blurry,auth_number
+prior_auth_chatgpt_042_gap,gap,dev,prior_auth,chatgpt,gap rotated,approved_visits
+prior_auth_chatgpt_043_gap,gap,dev,prior_auth,chatgpt,gap clean,start_date
+prior_auth_chatgpt_044_gap,gap,dev,prior_auth,chatgpt,gap blurry,end_date
+prior_auth_chatgpt_045_gap,gap,test,prior_auth,chatgpt,gap clean,end_date
+prior_auth_chatgpt_046_gap,gap,test,prior_auth,chatgpt,gap blurry,member_id
+prior_auth_chatgpt_047_gap,gap,test,prior_auth,chatgpt,gap rotated,auth_number
+prior_auth_chatgpt_048_gap,gap,test,prior_auth,chatgpt,gap clean,approved_visits
+prior_auth_chatgpt_049_gap,gap,test,prior_auth,chatgpt,gap blurry,start_date
+prior_auth_chatgpt_050_gap,gap,test,prior_auth,chatgpt,gap rotated,end_date

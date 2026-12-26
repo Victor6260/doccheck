@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Caspian Thurlowe-Finch\",\n  \"member_id\": \"BW-3-117-6602\",\n  \"auth_number\": \"BWPA0055124\",\n  \"service\": \"Epidural steroid injection\",\n  \"approved_visits\": 2,\n  \"start_date\": \"2025-12-08\",\n  \"end_date\": null\n}",
+  "api_seconds": 3.08,
+  "input_tokens": 1215,
+  "output_tokens": 108
+}

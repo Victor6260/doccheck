@@ -1,0 +1,40 @@
+{
+  "vendor_name": "Tillbrook Lumber Yard",
+  "invoice_number": "308816",
+  "invoice_date": "2025-08-13",
+  "subtotal": "3605.34",
+  "tax": "207.31",
+  "total": null,
+  "line_items": [
+    {
+      "description": "2 x 4 x 8 stud, kiln dried",
+      "quantity": 220,
+      "unit_price": "3.89",
+      "amount": "855.80"
+    },
+    {
+      "description": "2 x 10 x 16 joist, No. 2 pine",
+      "quantity": 34,
+      "unit_price": "24.60",
+      "amount": "836.40"
+    },
+    {
+      "description": "Plywood, 23/32 in. tongue and groove",
+      "quantity": 42,
+      "unit_price": "39.75",
+      "amount": "1669.50"
+    },
+    {
+      "description": "Joist hanger, 2 x 10",
+      "quantity": 68,
+      "unit_price": "2.18",
+      "amount": "148.24"
+    },
+    {
+      "description": "Construction adhesive, 28 oz tube",
+      "quantity": 12,
+      "unit_price": "7.95",
+      "amount": "95.40"
+    }
+  ]
+}

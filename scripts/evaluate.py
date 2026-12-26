@@ -81,7 +81,7 @@ def main():
         predicted = to_types(model, raw)
         for field in expected:
             results.append({
-                "id": doc["id"], "doc_type": doc["doc_type"], "source": doc["source"],
+                "id": doc["id"], "set": doc["set"], "doc_type": doc["doc_type"], "source": doc["source"],
                 "condition": doc["condition"], "field": field,
                 "result": judge(expected[field], predicted[field]),
                 "review": "yes" if field in raw.get("_review", []) else "",
@@ -91,13 +91,15 @@ def main():
     speed = method.report() if hasattr(method, "report") else f"{seconds:.1f} s per document"
     print(f"\r{name} on {args.split}: {len(documents)} documents\n{speed}")
     print_table("overall", results, None)
+    print_table("by set", results, "set")
     print_table("by condition", results, "condition")
     print_table("by type", results, "doc_type")
     print_table("by field", results, "field")
 
     empty = [r for r in results if r["expected"] is None]
     made_up = sum(r["result"] == "fabricated" for r in empty)
-    print(f"\nFields that were not in the document: {len(empty)}. Made up: {made_up}.")
+    share = f" ({made_up / len(empty):.0%})" if empty else ""
+    print(f"\nFields that were not in the document: {len(empty)}. Made up: {made_up}{share}.")
 
     # An error is only dangerous if nobody is told to look at it.
     errors = [r for r in results if r["result"] != "correct"]

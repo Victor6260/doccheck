@@ -1,0 +1,28 @@
+{
+  "vendor_name": "Velloway Stationers and Engraving",
+  "invoice_number": "V-26-H-442",
+  "invoice_date": null,
+  "subtotal": "1147.50",
+  "tax": "103.28",
+  "total": "1250.78",
+  "line_items": [
+    {
+      "description": "Engraved invitation suite, per set",
+      "quantity": 125,
+      "unit_price": "6.80",
+      "amount": "850.00"
+    },
+    {
+      "description": "Envelope addressing, per envelope",
+      "quantity": 125,
+      "unit_price": "1.10",
+      "amount": "137.50"
+    },
+    {
+      "description": "Copper plate, custom monogram",
+      "quantity": 1,
+      "unit_price": "160.00",
+      "amount": "160.00"
+    }
+  ]
+}

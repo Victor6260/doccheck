@@ -1,0 +1,52 @@
+{
+  "vendor_name": "Halvorsgate Marine Parts",
+  "invoice_number": "HMP00617-A",
+  "invoice_date": null,
+  "subtotal": "921.78",
+  "tax": "50.70",
+  "total": "972.48",
+  "line_items": [
+    {
+      "description": "Raw water impeller kit, 6 blade",
+      "quantity": 3,
+      "unit_price": "42.90",
+      "amount": "128.70"
+    },
+    {
+      "description": "Dock line, 5/8 in. x 25 ft, navy",
+      "quantity": 8,
+      "unit_price": "36.00",
+      "amount": "288.00"
+    },
+    {
+      "description": "Bilge pump, 1100 GPH, 12 V",
+      "quantity": 2,
+      "unit_price": "61.49",
+      "amount": "122.98"
+    },
+    {
+      "description": "Zinc shaft anode, 1 in.",
+      "quantity": 10,
+      "unit_price": "9.85",
+      "amount": "98.50"
+    },
+    {
+      "description": "Marine grease cartridge, 14 oz",
+      "quantity": 12,
+      "unit_price": "8.30",
+      "amount": "99.60"
+    },
+    {
+      "description": "Stainless hose clamp, size 20, pack of 10",
+      "quantity": 5,
+      "unit_price": "14.60",
+      "amount": "73.00"
+    },
+    {
+      "description": "Navigation light bulb, LED, white",
+      "quantity": 4,
+      "unit_price": "27.75",
+      "amount": "111.00"
+    }
+  ]
+}

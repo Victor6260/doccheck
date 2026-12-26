@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Peppercorn Vale\\nCatering\",\n    \"value\": \"Peppercorn Vale Catering\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Catering Invoice:\",\n    \"quote\": \"Catering Invoice: PVC 0719-2\",\n    \"value\": \"PVC 0719-2\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Event/Invoice Date:\",\n    \"quote\": \"Event/Invoice Date: 07/19/2025\",\n    \"value\": \"2025-07-19\"\n  },\n  \"subtotal\": {\n    \"label\": \"Food and Service\",\n    \"quote\": \"Food and Service\\t$2,556.50\",\n    \"value\": 2556.5\n  },\n  \"tax\": {\n    \"label\": \"Meals Tax\",\n    \"quote\": \"Meals Tax\\t$226.89\",\n    \"value\": 226.89\n  },\n  \"total\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Buffet lunch, per guest\",\n      \"quantity\": 65,\n      \"unit_price\": 23.5,\n      \"amount\": 1527.5\n    },\n    {\n      \"description\": \"Vegetarian plate, per guest\",\n      \"quantity\": 9,\n      \"unit_price\": 21.0,\n      \"amount\": 189.0\n    },\n    {\n      \"description\": \"Iced tea and lemonade station\",\n      \"quantity\": 1,\n      \"unit_price\": 140.0,\n      \"amount\": 140.0\n    },\n    {\n      \"description\": \"Serving staff, per person, 5 hour shift\",\n      \"quantity\": 4,\n      \"unit_price\": 175.0,\n      \"amount\": 700.0\n    }\n  ]\n}",
+  "api_seconds": 5.51,
+  "input_tokens": 1424,
+  "output_tokens": 520
+}

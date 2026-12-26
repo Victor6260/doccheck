@@ -1,0 +1,52 @@
+{
+  "vendor_name": "Brindlecrest Trail Outfitters",
+  "invoice_number": "T0051287",
+  "invoice_date": "2025-04-08",
+  "subtotal": "1567.15",
+  "tax": "105.78",
+  "total": null,
+  "line_items": [
+    {
+      "description": "Two person backpacking tent",
+      "quantity": 6,
+      "unit_price": "147.50",
+      "amount": "885.00"
+    },
+    {
+      "description": "Tent footprint",
+      "quantity": 6,
+      "unit_price": "22.95",
+      "amount": "137.70"
+    },
+    {
+      "description": "Foam sleeping pad",
+      "quantity": 12,
+      "unit_price": "19.85",
+      "amount": "238.20"
+    },
+    {
+      "description": "Dry bag, 20 liter",
+      "quantity": 12,
+      "unit_price": "16.40",
+      "amount": "196.80"
+    },
+    {
+      "description": "Reflective guy line, 50 foot spool",
+      "quantity": 3,
+      "unit_price": "9.75",
+      "amount": "29.25"
+    },
+    {
+      "description": "Aluminum tent stakes, pack of 8",
+      "quantity": 4,
+      "unit_price": "11.20",
+      "amount": "44.80"
+    },
+    {
+      "description": "Mesh equipment sack",
+      "quantity": 6,
+      "unit_price": "5.90",
+      "amount": "35.40"
+    }
+  ]
+}

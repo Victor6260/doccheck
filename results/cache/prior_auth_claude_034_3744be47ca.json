@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"submitted for\",\n    \"quote\": \"submitted for Gideon Marchbanksly\",\n    \"value\": \"Gideon Marchbanksly\"\n  },\n  \"member_id\": {\n    \"label\": \"participant number\",\n    \"quote\": \"participant number SEHF-448-21-7\",\n    \"value\": \"SEHF-448-21-7\"\n  },\n  \"auth_number\": {\n    \"label\": \"Reference number\",\n    \"quote\": \"Reference number: _______\",\n    \"value\": null\n  },\n  \"service\": {\n    \"label\": \"is approved as described below. The participant may receive\",\n    \"quote\": \"Chiropractic care is approved as described below. The participant may receive\",\n    \"value\": \"Chiropractic care\"\n  },\n  \"approved_visits\": {\n    \"label\": \"visits starting\",\n    \"quote\": \"10 visits starting\",\n    \"value\": 10\n  },\n  \"start_date\": {\n    \"label\": \"starting\",\n    \"quote\": \"starting 05/27/2025\",\n    \"value\": \"2025-05-27\"\n  },\n  \"end_date\": {\n    \"label\": \"ending\",\n    \"quote\": \"ending 08/26/2025\",\n    \"value\": \"2025-08-26\"\n  }\n}",
+  "api_seconds": 3.78,
+  "input_tokens": 1375,
+  "output_tokens": 350
+}

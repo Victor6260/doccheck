@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"approved for\",\n    \"quote\": \"approved for Caspian Thurlowe-Finch.\",\n    \"value\": \"Caspian Thurlowe-Finch\"\n  },\n  \"member_id\": {\n    \"label\": \"Your member ID\",\n    \"quote\": \"Your member ID, BW-3-117-6602,\",\n    \"value\": \"BW-3-117-6602\"\n  },\n  \"auth_number\": {\n    \"label\": \"authorization number is\",\n    \"quote\": \"authorization number is BWPA0055124.\",\n    \"value\": \"BWPA0055124\"\n  },\n  \"service\": {\n    \"label\": \"decision, and\",\n    \"quote\": \"decision, and Epidural steroid injection is now approved\",\n    \"value\": \"Epidural steroid injection\"\n  },\n  \"approved_visits\": {\n    \"label\": \"It allows\",\n    \"quote\": \"It allows 2 visits\",\n    \"value\": 2\n  },\n  \"start_date\": {\n    \"label\": \"from\",\n    \"quote\": \"from 12/08/2025\",\n    \"value\": \"12/08/2025\"\n  },\n  \"end_date\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  }\n}",
+  "api_seconds": 1.49,
+  "input_tokens": 1375,
+  "output_tokens": 346
+}

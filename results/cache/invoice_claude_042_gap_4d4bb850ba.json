@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Hexley Street Coffee Roasters\",\n    \"value\": \"Hexley Street Coffee Roasters\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Order Invoice:\",\n    \"quote\": \"Order Invoice: HSC25-1186\",\n    \"value\": \"HSC25-1186\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Best by:\",\n    \"quote\": \"Best by: 15 Mar 2026\",\n    \"value\": \"2026-03-15\"\n  },\n  \"subtotal\": {\n    \"label\": \"Item Total\",\n    \"quote\": \"Item Total $1,409.00\",\n    \"value\": 1409.00\n  },\n  \"tax\": {\n    \"label\": \"Grocery Tax\",\n    \"quote\": \"Grocery Tax $14.09\",\n    \"value\": 14.09\n  },\n  \"total\": {\n    \"label\": \"Order Total\",\n    \"quote\": \"Order Total $1,423.09\",\n    \"value\": 1423.09\n  },\n  \"line_items\": [\n    {\n      \"description\": \"House blend, whole bean, 5 lb bag\",\n      \"quantity\": 12,\n      \"unit_price\": 58.00,\n      \"amount\": 696.00\n    },\n    {\n      \"description\": \"Decaf, whole bean, 5 lb bag\",\n      \"quantity\": 3,\n      \"unit_price\": 63.50,\n      \"amount\": 190.50\n    },\n    {\n      \"description\": \"Espresso blend, whole bean, 5 lb bag\",\n      \"quantity\": 8,\n      \"unit_price\": 61.00,\n      \"amount\": 488.00\n    },\n    {\n      \"description\": \"Paper filters, 12 cup, pack of 1000\",\n      \"quantity\": 2,\n      \"unit_price\": 17.25,\n      \"amount\": 34.50\n    }\n  ]\n}",
+  "api_seconds": 4.14,
+  "input_tokens": 1424,
+  "output_tokens": 545
+}

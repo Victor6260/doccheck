@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Hi\",\n    \"quote\": \"Hi Zebulon Carrowmoor\",\n    \"value\": \"Zebulon Carrowmoor\"\n  },\n  \"member_id\": {\n    \"label\": \"ID is\",\n    \"quote\": \"ID is ETH-5-20-8867\",\n    \"value\": \"ETH-5-20-8867\"\n  },\n  \"auth_number\": {\n    \"label\": \"bill with\",\n    \"quote\": \"bill with\\nE26PA-33970\",\n    \"value\": \"E26PA-33970\"\n  },\n  \"service\": {\n    \"label\": \"approved under your plan. Your visit limit is\",\n    \"quote\": \"Colonoscopy with possible\\nbiopsy is approved under your plan.\",\n    \"value\": \"Colonoscopy with possible biopsy\"\n  },\n  \"approved_visits\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"start_date\": {\n    \"label\": \"starting\",\n    \"quote\": \"starting August 10, 2026\",\n    \"value\": \"2026-08-10\"\n  },\n  \"end_date\": {\n    \"label\": \"ending\",\n    \"quote\": \"ending November 09, 2026\",\n    \"value\": \"2026-11-09\"\n  }\n}",
+  "api_seconds": 3.25,
+  "input_tokens": 1375,
+  "output_tokens": 362
+}

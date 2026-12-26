@@ -1,0 +1,16 @@
+{
+  "vendor_name": "North Gable Clocktower Access",
+  "invoice_number": null,
+  "invoice_date": "2025-10-27",
+  "subtotal": "1875.00",
+  "tax": "103.13",
+  "total": "1978.13",
+  "line_items": [
+    {
+      "description": "Rope access inspection and photo report for four clock faces",
+      "quantity": 1,
+      "unit_price": "1875.00",
+      "amount": "1875.00"
+    }
+  ]
+}

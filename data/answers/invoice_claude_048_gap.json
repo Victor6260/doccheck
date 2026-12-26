@@ -1,0 +1,28 @@
+{
+  "vendor_name": "Varrick and Stowe Translation Services",
+  "invoice_number": "VS/2025/318",
+  "invoice_date": "2025-10-22",
+  "subtotal": "3836.00",
+  "tax": "0.00",
+  "total": null,
+  "line_items": [
+    {
+      "description": "Technical manual, German to English, per 100 words",
+      "quantity": 184,
+      "unit_price": "17.00",
+      "amount": "3128.00"
+    },
+    {
+      "description": "Second reviewer pass, per hour",
+      "quantity": 11,
+      "unit_price": "58.00",
+      "amount": "638.00"
+    },
+    {
+      "description": "Certified translation stamp, per document",
+      "quantity": 2,
+      "unit_price": "35.00",
+      "amount": "70.00"
+    }
+  ]
+}

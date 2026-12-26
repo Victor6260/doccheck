@@ -1,0 +1,28 @@
+{
+  "vendor_name": "Quillhaven Bindery",
+  "invoice_number": "QH-25-0017",
+  "invoice_date": "2025-01-03",
+  "subtotal": "571.60",
+  "tax": "34.30",
+  "total": null,
+  "line_items": [
+    {
+      "description": "Sew and bind annual reports in navy cloth",
+      "quantity": 24,
+      "unit_price": "18.40",
+      "amount": "441.60"
+    },
+    {
+      "description": "Brass die for spine lettering",
+      "quantity": 1,
+      "unit_price": "64.00",
+      "amount": "64.00"
+    },
+    {
+      "description": "Gold foil stamping per cover",
+      "quantity": 24,
+      "unit_price": "2.75",
+      "amount": "66.00"
+    }
+  ]
+}

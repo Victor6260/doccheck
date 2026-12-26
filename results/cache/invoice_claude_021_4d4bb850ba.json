@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Brackwater Towing\",\n    \"value\": \"Brackwater Towing\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Tow Ticket #:\",\n    \"quote\": \"Tow Ticket #: T-77093\",\n    \"value\": \"T-77093\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Tow Date:\",\n    \"quote\": \"Tow Date: 09/21/2025\",\n    \"value\": \"2025-09-21\"\n  },\n  \"subtotal\": {\n    \"label\": \"Fees\",\n    \"quote\": \"Fees\\n$266.50\",\n    \"value\": 266.5\n  },\n  \"tax\": {\n    \"label\": \"Tax\",\n    \"quote\": \"Tax\\n$0.00\",\n    \"value\": 0.0\n  },\n  \"total\": {\n    \"label\": \"Total Fees Due\",\n    \"quote\": \"Total Fees Due\\n$266.50\",\n    \"value\": 266.5\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Hook-up fee, light duty\",\n      \"quantity\": 1,\n      \"unit_price\": 95.0,\n      \"amount\": 95.0\n    },\n    {\n      \"description\": \"Mileage, per loaded mile\",\n      \"quantity\": 27,\n      \"unit_price\": 4.5,\n      \"amount\": 121.5\n    },\n    {\n      \"description\": \"After hours surcharge\",\n      \"quantity\": 1,\n      \"unit_price\": 50.0,\n      \"amount\": 50.0\n    }\n  ]\n}",
+  "api_seconds": 1.94,
+  "input_tokens": 1424,
+  "output_tokens": 450
+}

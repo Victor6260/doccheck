@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Augustin Pellerby\",\n  \"member_id\": \"CDW-41-6638-9\",\n  \"auth_number\": \"CWA118250\",\n  \"service\": \"Low vision rehabilitation\",\n  \"approved_visits\": 3,\n  \"start_date\": \"2026-05-18\",\n  \"end_date\": \"2026-10-17\"\n}",
+  "api_seconds": 2.22,
+  "input_tokens": 1215,
+  "output_tokens": 113
+}

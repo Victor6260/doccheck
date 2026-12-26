@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"member_id\": \"same\",\n  \"approved_visits\": \"other\",\n  \"start_date\": \"same\",\n  \"end_date\": \"same\"\n}",
+  "api_seconds": 0.7,
+  "input_tokens": 195,
+  "output_tokens": 43
+}

@@ -1,0 +1,58 @@
+{
+  "vendor_name": "Mossbank Event Rentals",
+  "invoice_number": null,
+  "invoice_date": "2025-07-01",
+  "subtotal": "4660.00",
+  "tax": "337.85",
+  "total": "4997.85",
+  "line_items": [
+    {
+      "description": "Frame tent, 40 x 60 ft, white",
+      "quantity": 1,
+      "unit_price": "2150.00",
+      "amount": "2150.00"
+    },
+    {
+      "description": "Round table, 60 in.",
+      "quantity": 18,
+      "unit_price": "12.00",
+      "amount": "216.00"
+    },
+    {
+      "description": "Folding chair, white resin",
+      "quantity": 144,
+      "unit_price": "4.25",
+      "amount": "612.00"
+    },
+    {
+      "description": "Linen, ivory, 120 in. round",
+      "quantity": 18,
+      "unit_price": "16.50",
+      "amount": "297.00"
+    },
+    {
+      "description": "String lights, 50 ft strand",
+      "quantity": 10,
+      "unit_price": "28.00",
+      "amount": "280.00"
+    },
+    {
+      "description": "Dance floor panel, 4 x 4 ft",
+      "quantity": 25,
+      "unit_price": "19.00",
+      "amount": "475.00"
+    },
+    {
+      "description": "Patio heater, propane",
+      "quantity": 2,
+      "unit_price": "75.00",
+      "amount": "150.00"
+    },
+    {
+      "description": "Delivery, setup and teardown",
+      "quantity": 1,
+      "unit_price": "480.00",
+      "amount": "480.00"
+    }
+  ]
+}

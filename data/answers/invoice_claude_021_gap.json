@@ -1,0 +1,28 @@
+{
+  "vendor_name": "Brackwater Towing",
+  "invoice_number": null,
+  "invoice_date": "2025-09-21",
+  "subtotal": "266.50",
+  "tax": "0.00",
+  "total": "266.50",
+  "line_items": [
+    {
+      "description": "Hook-up fee, light duty",
+      "quantity": 1,
+      "unit_price": "95.00",
+      "amount": "95.00"
+    },
+    {
+      "description": "Mileage, per loaded mile",
+      "quantity": 27,
+      "unit_price": "4.50",
+      "amount": "121.50"
+    },
+    {
+      "description": "After hours surcharge",
+      "quantity": 1,
+      "unit_price": "50.00",
+      "amount": "50.00"
+    }
+  ]
+}

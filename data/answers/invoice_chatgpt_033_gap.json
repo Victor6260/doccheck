@@ -1,0 +1,34 @@
+{
+  "vendor_name": "Copper Finch and Thimble Costume Rentals",
+  "invoice_number": "R-5816/2",
+  "invoice_date": "2025-05-19",
+  "subtotal": "365.25",
+  "tax": "22.83",
+  "total": null,
+  "line_items": [
+    {
+      "description": "Velvet tailcoat, one week hire",
+      "quantity": 3,
+      "unit_price": "48.00",
+      "amount": "144.00"
+    },
+    {
+      "description": "Striped waistcoat, one week hire",
+      "quantity": 6,
+      "unit_price": "17.50",
+      "amount": "105.00"
+    },
+    {
+      "description": "Felt top hat, one week hire",
+      "quantity": 5,
+      "unit_price": "12.00",
+      "amount": "60.00"
+    },
+    {
+      "description": "Post-show garment cleaning",
+      "quantity": 9,
+      "unit_price": "6.25",
+      "amount": "56.25"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Ironvale Tool and Die\",\n    \"value\": \"Ironvale Tool and Die\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Inv #:\",\n    \"quote\": \"Inv #: ITD 60519\",\n    \"value\": \"ITD 60519\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Inv Date:\",\n    \"quote\": \"Inv Date: 17 Feb 2026\",\n    \"value\": \"2026-02-17\"\n  },\n  \"subtotal\": {\n    \"label\": \"Sub-total\",\n    \"quote\": \"Sub-total $3,373.60\",\n    \"value\": 3373.6\n  },\n  \"tax\": {\n    \"label\": \"Tax\",\n    \"quote\": \"Tax $202.42\",\n    \"value\": 202.42\n  },\n  \"total\": {\n    \"label\": \"Total Amount\",\n    \"quote\": \"Total Amount $3,576.02\",\n    \"value\": 3576.02\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Progressive die repair, station 4\",\n      \"quantity\": 1,\n      \"unit_price\": 1940.0,\n      \"amount\": 1940.0\n    },\n    {\n      \"description\": \"Punch, D2 steel, 0.375 in.\",\n      \"quantity\": 12,\n      \"unit_price\": 47.3,\n      \"amount\": 567.6\n    },\n    {\n      \"description\": \"Surface grinding, per hour\",\n      \"quantity\": 7,\n      \"unit_price\": 88.0,\n      \"amount\": 616.0\n    },\n    {\n      \"description\": \"Tryout run, per hour\",\n      \"quantity\": 2,\n      \"unit_price\": 125.0,\n      \"amount\": 250.0\n    }\n  ]\n}",
+  "api_seconds": 4.12,
+  "input_tokens": 1424,
+  "output_tokens": 525
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Lemonkeel Mobile Lunch Kitchen\",\n  \"invoice_number\": \"LK 906-118\",\n  \"invoice_date\": \"2026-09-16\",\n  \"subtotal\": 1399.05,\n  \"tax\": 139.91,\n  \"total\": 1538.96,\n  \"line_items\": [\n    {\n      \"description\": \"Roast vegetable wrap lunch box\",\n      \"quantity\": 27,\n      \"unit_price\": 12.50,\n      \"amount\": 337.50\n    },\n    {\n      \"description\": \"Herb chicken sandwich lunch box\",\n      \"quantity\": 53,\n      \"unit_price\": 13.75,\n      \"amount\": 728.75\n    },\n    {\n      \"description\": \"Fresh fruit cup\",\n      \"quantity\": 80,\n      \"unit_price\": 2.40,\n      \"amount\": 192.00\n    },\n    {\n      \"description\": \"Iced tea dispenser, 3 gallons\",\n      \"quantity\": 3,\n      \"unit_price\": 22.00,\n      \"amount\": 66.00\n    },\n    {\n      \"description\": \"Compostable cup, sleeve of 50\",\n      \"quantity\": 2,\n      \"unit_price\": 4.90,\n      \"amount\": 9.80\n    },\n    {\n      \"description\": \"Lunch station setup and removal\",\n      \"quantity\": 1,\n      \"unit_price\": 65.00,\n      \"amount\": 65.00\n    }\n  ]\n}",
+  "api_seconds": 2.91,
+  "input_tokens": 1264,
+  "output_tokens": 424
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Osric Pennington-Vale\",\n  \"member_id\": \"7710-5526-03\",\n  \"auth_number\": \"QHC25A00917\",\n  \"service\": \"MRI of the lumbar spine without contrast\",\n  \"approved_visits\": null,\n  \"start_date\": \"2025-02-18\",\n  \"end_date\": \"2025-04-18\"\n}",
+  "api_seconds": 1.68,
+  "input_tokens": 1223,
+  "output_tokens": 118
+}

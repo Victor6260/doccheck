@@ -1,0 +1,22 @@
+{
+  "vendor_name": "Embercoil Exhaust Cleaning",
+  "invoice_number": "EC-771/26-JUL",
+  "invoice_date": null,
+  "subtotal": "795.00",
+  "tax": "47.70",
+  "total": "842.70",
+  "line_items": [
+    {
+      "description": "Overnight cleaning of kitchen hood and duct",
+      "quantity": 2,
+      "unit_price": "310.00",
+      "amount": "620.00"
+    },
+    {
+      "description": "Degrease rooftop exhaust fan",
+      "quantity": 2,
+      "unit_price": "87.50",
+      "amount": "175.00"
+    }
+  ]
+}

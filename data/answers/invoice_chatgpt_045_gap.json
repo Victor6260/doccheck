@@ -1,0 +1,40 @@
+{
+  "vendor_name": "Loftwake Marine Canvas and Rigging",
+  "invoice_number": "6930.04",
+  "invoice_date": "2026-04-16",
+  "subtotal": "998.15",
+  "tax": null,
+  "total": "1075.51",
+  "line_items": [
+    {
+      "description": "Marine canvas, sand color, per yard",
+      "quantity": 13,
+      "unit_price": "31.85",
+      "amount": "414.05"
+    },
+    {
+      "description": "Clear vinyl window insert",
+      "quantity": 3,
+      "unit_price": "62.50",
+      "amount": "187.50"
+    },
+    {
+      "description": "Corrosion resistant snap set",
+      "quantity": 28,
+      "unit_price": "1.95",
+      "amount": "54.60"
+    },
+    {
+      "description": "Zipper replacement, aft enclosure",
+      "quantity": 2,
+      "unit_price": "48.00",
+      "amount": "96.00"
+    },
+    {
+      "description": "Dockside fitting, per hour",
+      "quantity": 3,
+      "unit_price": "82.00",
+      "amount": "246.00"
+    }
+  ]
+}

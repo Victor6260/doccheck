@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Henrike Dovecote\",\n  \"member_id\": \"EMC-771-Q\",\n  \"auth_number\": \"20251215-083\",\n  \"service\": \"Nutrition counseling\",\n  \"approved_visits\": 7,\n  \"start_date\": \"2025-12-15\",\n  \"end_date\": null\n}",
+  "api_seconds": 2.64,
+  "input_tokens": 1215,
+  "output_tokens": 100
+}

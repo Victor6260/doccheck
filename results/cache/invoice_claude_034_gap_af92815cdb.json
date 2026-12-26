@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Highmoor Elevator Inspection Bureau\",\n  \"invoice_number\": null,\n  \"invoice_date\": \"2026-06-11\",\n  \"subtotal\": 1235.00,\n  \"tax\": 0.00,\n  \"total\": 1235.00,\n  \"line_items\": [\n    {\n      \"description\": \"Annual inspection, hydraulic elevator\",\n      \"quantity\": 3,\n      \"unit_price\": 240.00,\n      \"amount\": 720.00\n    },\n    {\n      \"description\": \"Five-year load test, witnessed\",\n      \"quantity\": 1,\n      \"unit_price\": 410.00,\n      \"amount\": 410.00\n    },\n    {\n      \"description\": \"Certificate filing fee\",\n      \"quantity\": 3,\n      \"unit_price\": 35.00,\n      \"amount\": 105.00\n    }\n  ]\n}",
+  "api_seconds": 1.36,
+  "input_tokens": 1264,
+  "output_tokens": 254
+}

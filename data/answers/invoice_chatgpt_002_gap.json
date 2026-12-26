@@ -1,0 +1,46 @@
+{
+  "vendor_name": "Lemonkeel Mobile Lunch Kitchen",
+  "invoice_number": "LK 906-118",
+  "invoice_date": null,
+  "subtotal": "1399.05",
+  "tax": "139.91",
+  "total": "1538.96",
+  "line_items": [
+    {
+      "description": "Roast vegetable wrap lunch box",
+      "quantity": 27,
+      "unit_price": "12.50",
+      "amount": "337.50"
+    },
+    {
+      "description": "Herb chicken sandwich lunch box",
+      "quantity": 53,
+      "unit_price": "13.75",
+      "amount": "728.75"
+    },
+    {
+      "description": "Fresh fruit cup",
+      "quantity": 80,
+      "unit_price": "2.40",
+      "amount": "192.00"
+    },
+    {
+      "description": "Iced tea dispenser, 3 gallons",
+      "quantity": 3,
+      "unit_price": "22.00",
+      "amount": "66.00"
+    },
+    {
+      "description": "Compostable cup, sleeve of 50",
+      "quantity": 2,
+      "unit_price": "4.90",
+      "amount": "9.80"
+    },
+    {
+      "description": "Lunch station setup and removal",
+      "quantity": 1,
+      "unit_price": "65.00",
+      "amount": "65.00"
+    }
+  ]
+}

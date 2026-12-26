@@ -1,0 +1,40 @@
+{
+  "vendor_name": "Foxglove Narrows Ferry Freight",
+  "invoice_number": null,
+  "invoice_date": "2026-10-14",
+  "subtotal": "778.85",
+  "tax": "38.94",
+  "total": "817.79",
+  "line_items": [
+    {
+      "description": "Island crossing, standard pallet",
+      "quantity": 7,
+      "unit_price": "84.00",
+      "amount": "588.00"
+    },
+    {
+      "description": "Chilled cargo handling, per pallet",
+      "quantity": 3,
+      "unit_price": "16.75",
+      "amount": "50.25"
+    },
+    {
+      "description": "Forklift unloading, per half hour",
+      "quantity": 2,
+      "unit_price": "32.50",
+      "amount": "65.00"
+    },
+    {
+      "description": "Return passage for empty pallet stack",
+      "quantity": 1,
+      "unit_price": "40.00",
+      "amount": "40.00"
+    },
+    {
+      "description": "Overnight dock storage, per crate",
+      "quantity": 4,
+      "unit_price": "8.90",
+      "amount": "35.60"
+    }
+  ]
+}

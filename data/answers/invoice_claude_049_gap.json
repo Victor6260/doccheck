@@ -1,0 +1,46 @@
+{
+  "vendor_name": "Bexley Moor Dental Supply",
+  "invoice_number": null,
+  "invoice_date": "2025-04-08",
+  "subtotal": "740.65",
+  "tax": "35.18",
+  "total": "775.83",
+  "line_items": [
+    {
+      "description": "Nitrile exam gloves, medium, box of 200",
+      "quantity": 20,
+      "unit_price": "14.90",
+      "amount": "298.00"
+    },
+    {
+      "description": "Prophy paste, mint, medium grit, 200 cups",
+      "quantity": 3,
+      "unit_price": "52.35",
+      "amount": "157.05"
+    },
+    {
+      "description": "Saliva ejectors, clear, bag of 100",
+      "quantity": 15,
+      "unit_price": "5.10",
+      "amount": "76.50"
+    },
+    {
+      "description": "Patient bibs, blue, case of 500",
+      "quantity": 2,
+      "unit_price": "33.60",
+      "amount": "67.20"
+    },
+    {
+      "description": "Impression tray, perforated, upper large",
+      "quantity": 12,
+      "unit_price": "3.45",
+      "amount": "41.40"
+    },
+    {
+      "description": "Sterilization pouch, 3.5 x 9 in., box of 200",
+      "quantity": 6,
+      "unit_price": "16.75",
+      "amount": "100.50"
+    }
+  ]
+}

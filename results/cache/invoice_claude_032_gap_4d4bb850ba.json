@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Yarrow and Finch Tutoring\",\n    \"value\": \"Yarrow and Finch Tutoring\"\n  },\n  \"invoice_number\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"invoice_date\": {\n    \"label\": \"Date\",\n    \"quote\": \"Date: August 27, 2025\",\n    \"value\": \"2025-08-27\"\n  },\n  \"subtotal\": {\n    \"label\": \"Tuition\",\n    \"quote\": \"Tuition $520.00\",\n    \"value\": 520.0\n  },\n  \"tax\": {\n    \"label\": \"Tax\",\n    \"quote\": \"Tax $0.00\",\n    \"value\": 0.0\n  },\n  \"total\": {\n    \"label\": \"Total Owing\",\n    \"quote\": \"Total Owing $520.00\",\n    \"value\": 520.0\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Algebra tutoring, 60 minute session\",\n      \"quantity\": 8,\n      \"unit_price\": 62.0,\n      \"amount\": 496.0\n    },\n    {\n      \"description\": \"Workbook, algebra level 2\",\n      \"quantity\": 1,\n      \"unit_price\": 24.0,\n      \"amount\": 24.0\n    }\n  ]\n}",
+  "api_seconds": 5.6,
+  "input_tokens": 1424,
+  "output_tokens": 377
+}

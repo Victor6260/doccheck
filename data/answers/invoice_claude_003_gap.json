@@ -1,0 +1,34 @@
+{
+  "vendor_name": "Ironvale Tool and Die",
+  "invoice_number": "ITD 60519",
+  "invoice_date": "2026-02-17",
+  "subtotal": "3373.60",
+  "tax": null,
+  "total": "3576.02",
+  "line_items": [
+    {
+      "description": "Progressive die repair, station 4",
+      "quantity": 1,
+      "unit_price": "1940.00",
+      "amount": "1940.00"
+    },
+    {
+      "description": "Punch, D2 steel, 0.375 in.",
+      "quantity": 12,
+      "unit_price": "47.30",
+      "amount": "567.60"
+    },
+    {
+      "description": "Surface grinding, per hour",
+      "quantity": 7,
+      "unit_price": "88.00",
+      "amount": "616.00"
+    },
+    {
+      "description": "Tryout run, per hour",
+      "quantity": 2,
+      "unit_price": "125.00",
+      "amount": "250.00"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "vendor_name": "Wickersham Falls Community Theater",
+  "invoice_number": "GRP-26-08",
+  "invoice_date": "2026-02-02",
+  "subtotal": "606.00",
+  "tax": "18.18",
+  "total": null,
+  "line_items": [
+    {
+      "description": "Matinee ticket, student",
+      "quantity": 58,
+      "unit_price": "9.00",
+      "amount": "522.00"
+    },
+    {
+      "description": "Matinee ticket, chaperone",
+      "quantity": 6,
+      "unit_price": "14.00",
+      "amount": "84.00"
+    }
+  ]
+}

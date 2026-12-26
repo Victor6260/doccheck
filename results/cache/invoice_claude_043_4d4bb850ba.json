@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Little Quarry Daycare\",\n    \"value\": \"Little Quarry Daycare\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Bill No.:\",\n    \"quote\": \"Bill No.: OCT-41\",\n    \"value\": \"OCT-41\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Bill Date:\",\n    \"quote\": \"Bill Date: 10/10/2025\",\n    \"value\": \"2025-10-10\"\n  },\n  \"subtotal\": {\n    \"label\": \"Care Charges\",\n    \"quote\": \"Care Charges $1,214.00\",\n    \"value\": 1214.00\n  },\n  \"tax\": {\n    \"label\": \"Tax\",\n    \"quote\": \"Tax $0.00\",\n    \"value\": 0.00\n  },\n  \"total\": {\n    \"label\": \"Family Total\",\n    \"quote\": \"Family Total $1,214.00\",\n    \"value\": 1214.00\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Toddler room, full week\",\n      \"quantity\": 4,\n      \"unit_price\": 295.00,\n      \"amount\": 1180.00\n    },\n    {\n      \"description\": \"Late pickup, per 15 minutes\",\n      \"quantity\": 2,\n      \"unit_price\": 10.00,\n      \"amount\": 20.00\n    },\n    {\n      \"description\": \"Field trip fee, pumpkin farm\",\n      \"quantity\": 1,\n      \"unit_price\": 14.00,\n      \"amount\": 14.00\n    }\n  ]\n}",
+  "api_seconds": 1.99,
+  "input_tokens": 1424,
+  "output_tokens": 458
+}

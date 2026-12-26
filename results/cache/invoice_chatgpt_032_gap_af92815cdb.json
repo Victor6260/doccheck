@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Ternwick Conference Captioning\",\n  \"invoice_number\": \"CC/2024/229\",\n  \"invoice_date\": \"2025-02-28\",\n  \"subtotal\": 1425.60,\n  \"tax\": 0.00,\n  \"total\": 1425.60,\n  \"line_items\": [\n    {\n      \"description\": \"Live captions for keynote sessions, per hour\",\n      \"quantity\": 6,\n      \"unit_price\": 135.00,\n      \"amount\": 810.00\n    },\n    {\n      \"description\": \"Edited transcript, per recorded minute\",\n      \"quantity\": 342,\n      \"unit_price\": 1.80,\n      \"amount\": 615.60\n    }\n  ]\n}",
+  "api_seconds": 3.12,
+  "input_tokens": 1264,
+  "output_tokens": 217
+}

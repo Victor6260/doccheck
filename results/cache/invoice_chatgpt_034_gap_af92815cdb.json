@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Snowtiller Rail Yard Clearing\",\n  \"invoice_number\": \"Y26-3660-Z\",\n  \"invoice_date\": \"2026-12-31\",\n  \"subtotal\": 2734.50,\n  \"tax\": null,\n  \"total\": 2980.61,\n  \"line_items\": [\n    {\n      \"description\": \"Loader and operator for platform snow removal, per hour\",\n      \"quantity\": 9,\n      \"unit_price\": 178.50,\n      \"amount\": 1606.50\n    },\n    {\n      \"description\": \"Haul snow to disposal site, per truckload\",\n      \"quantity\": 12,\n      \"unit_price\": 94.00,\n      \"amount\": 1128.00\n    }\n  ]\n}",
+  "api_seconds": 3.28,
+  "input_tokens": 1264,
+  "output_tokens": 221
+}

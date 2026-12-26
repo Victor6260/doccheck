@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Hushweft\",\n    \"value\": \"Hushweft\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Bill Number:\",\n    \"quote\": \"Bill Number: 26/00104\",\n    \"value\": \"26/00104\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Billed:\",\n    \"quote\": \"Billed: January 29, 2026\",\n    \"value\": \"2026-01-29\"\n  },\n  \"subtotal\": {\n    \"label\": \"Monthly Rental\",\n    \"quote\": \"Monthly Rental $297.00\",\n    \"value\": 297.00\n  },\n  \"tax\": {\n    \"label\": \"Rental Sales Tax\",\n    \"quote\": \"Rental Sales Tax $11.88\",\n    \"value\": 11.88\n  },\n  \"total\": {\n    \"label\": \"Due This Month\",\n    \"quote\": \"Due This Month $308.88\",\n    \"value\": 308.88\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Acoustic curtain rental for rehearsal room, per panel\",\n      \"quantity\": 12,\n      \"unit_price\": 24.75,\n      \"amount\": 297.00\n    }\n  ]\n}",
+  "api_seconds": 1.63,
+  "input_tokens": 1424,
+  "output_tokens": 365
+}

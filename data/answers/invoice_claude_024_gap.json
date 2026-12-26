@@ -1,0 +1,28 @@
+{
+  "vendor_name": "Hobart Glen Landscaping and Snow Removal",
+  "invoice_number": "HG 2217",
+  "invoice_date": "2025-03-05",
+  "subtotal": "2092.00",
+  "tax": "132.84",
+  "total": null,
+  "line_items": [
+    {
+      "description": "Parking lot plowing, per visit",
+      "quantity": 5,
+      "unit_price": "240.00",
+      "amount": "1200.00"
+    },
+    {
+      "description": "Walkway shoveling, per visit",
+      "quantity": 5,
+      "unit_price": "65.00",
+      "amount": "325.00"
+    },
+    {
+      "description": "Ice melt, 50 lb bag, applied",
+      "quantity": 18,
+      "unit_price": "31.50",
+      "amount": "567.00"
+    }
+  ]
+}

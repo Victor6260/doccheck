@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Asha Nettleby\",\n  \"member_id\": \"OWM 488264 A\",\n  \"auth_number\": \"TR-00978-25\",\n  \"service\": \"home dialysis training\",\n  \"approved_visits\": null,\n  \"start_date\": \"2025-04-07\",\n  \"end_date\": \"2025-06-06\"\n}",
+  "api_seconds": 4.98,
+  "input_tokens": 1215,
+  "output_tokens": 112
+}

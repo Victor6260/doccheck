@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"applies to\",\n    \"quote\": \"applies to Silas Pikehaven\",\n    \"value\": \"Silas Pikehaven\"\n  },\n  \"member_id\": {\n    \"label\": \"member ID\",\n    \"quote\": \"member ID GOH/009764/C\",\n    \"value\": \"GOH/009764/C\"\n  },\n  \"auth_number\": {\n    \"label\": \"Authorization\",\n    \"quote\": \"Authorization RT-519802-25\",\n    \"value\": \"RT-519802-25\"\n  },\n  \"service\": {\n    \"label\": \"plan for\",\n    \"quote\": \"plan for\\nradiation therapy\",\n    \"value\": \"radiation therapy\"\n  },\n  \"approved_visits\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"start_date\": {\n    \"label\": \"takes effect\",\n    \"quote\": \"takes effect November 03,\\n2025\",\n    \"value\": \"2025-11-03\"\n  },\n  \"end_date\": {\n    \"label\": \"expires\",\n    \"quote\": \"expires January 09, 2026\",\n    \"value\": \"2026-01-09\"\n  }\n}",
+  "api_seconds": 1.63,
+  "input_tokens": 1375,
+  "output_tokens": 343
+}

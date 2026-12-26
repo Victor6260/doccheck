@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Mateo Quillfeather\",\n  \"member_id\": \"TRH-A-3384\",\n  \"auth_number\": \"2025-04-77310\",\n  \"service\": \"Applied behavior analysis\",\n  \"approved_visits\": 60,\n  \"start_date\": \"2025-03-31\",\n  \"end_date\": \"2025-10-31\"\n}",
+  "api_seconds": 1.63,
+  "input_tokens": 1215,
+  "output_tokens": 115
+}

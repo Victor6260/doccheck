@@ -1,0 +1,34 @@
+{
+  "vendor_name": "Cloveranvil Arena Footing",
+  "invoice_number": null,
+  "invoice_date": "2026-04-22",
+  "subtotal": "3658.00",
+  "tax": "164.61",
+  "total": "3822.61",
+  "line_items": [
+    {
+      "description": "Washed riding arena sand, per ton",
+      "quantity": 48,
+      "unit_price": "34.75",
+      "amount": "1668.00"
+    },
+    {
+      "description": "Dust control fiber, compressed bale",
+      "quantity": 14,
+      "unit_price": "52.50",
+      "amount": "735.00"
+    },
+    {
+      "description": "Truck delivery, per load",
+      "quantity": 3,
+      "unit_price": "185.00",
+      "amount": "555.00"
+    },
+    {
+      "description": "Laser grading with tractor, per hour",
+      "quantity": 5,
+      "unit_price": "140.00",
+      "amount": "700.00"
+    }
+  ]
+}

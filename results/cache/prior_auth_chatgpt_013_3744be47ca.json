@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Dear\",\n    \"quote\": \"Dear Miles Torrensby\",\n    \"value\": \"Miles Torrensby\"\n  },\n  \"member_id\": {\n    \"label\": \"member ID\",\n    \"quote\": \"member ID\\nACC-90-11853\",\n    \"value\": \"ACC-90-11853\"\n  },\n  \"auth_number\": {\n    \"label\": \"authorization code\",\n    \"quote\": \"authorization code MOB 0764-5\",\n    \"value\": \"MOB 0764-5\"\n  },\n  \"service\": {\n    \"label\": \"We have authorized\",\n    \"quote\": \"We have authorized orientation\\nand mobility training for low vision.\",\n    \"value\": \"orientation and mobility training for low vision\"\n  },\n  \"approved_visits\": {\n    \"label\": \"allows\",\n    \"quote\": \"allows 11 visits\",\n    \"value\": 11\n  },\n  \"start_date\": {\n    \"label\": \"take place as early as\",\n    \"quote\": \"take place as early as 2025-06-23\",\n    \"value\": \"2025-06-23\"\n  },\n  \"end_date\": {\n    \"label\": \"runs through\",\n    \"quote\": \"runs through 2025-09-26\",\n    \"value\": \"2025-09-26\"\n  }\n}",
+  "api_seconds": 2.41,
+  "input_tokens": 1375,
+  "output_tokens": 366
+}

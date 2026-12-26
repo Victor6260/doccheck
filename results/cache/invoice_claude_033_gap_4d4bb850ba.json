@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Underhill and Crane Moving\\nCompany\",\n    \"value\": \"Underhill and Crane Moving Company\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Estimate No.\",\n    \"quote\": \"Estimate No. 5498\",\n    \"value\": \"5498\"\n  },\n  \"invoice_date\": {\n    \"label\": \"dated\",\n    \"quote\": \"dated March 10, 2026\",\n    \"value\": \"2026-03-10\"\n  },\n  \"subtotal\": {\n    \"label\": \"Moving Charges\",\n    \"quote\": \"Moving Charges\\n$1,594.00\",\n    \"value\": 1594.00\n  },\n  \"tax\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"total\": {\n    \"label\": \"Final Amount Due\",\n    \"quote\": \"Final Amount Due\\n$1,594.00\",\n    \"value\": 1594.00\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Three movers and truck, per hour\",\n      \"quantity\": 7,\n      \"unit_price\": 189.00,\n      \"amount\": 1323.00\n    },\n    {\n      \"description\": \"Wardrobe box\",\n      \"quantity\": 6,\n      \"unit_price\": 17.00,\n      \"amount\": 102.00\n    },\n    {\n      \"description\": \"Mattress cover, queen\",\n      \"quantity\": 2,\n      \"unit_price\": 9.50,\n      \"amount\": 19.00\n    },\n    {\n      \"description\": \"Piano handling, upright\",\n      \"quantity\": 1,\n      \"unit_price\": 150.00,\n      \"amount\": 150.00\n    }\n  ]\n}",
+  "api_seconds": 4.63,
+  "input_tokens": 1402,
+  "output_tokens": 502
+}

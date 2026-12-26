@@ -1,11 +1,11 @@
 name: prior_auth
 fields:
-  patient_name:    {type: text, required: true, description: Full name of the patient}
-  member_id:       {type: text, required: true, description: Insurance member ID}
-  auth_number:     {type: text, required: true, description: Authorization number for this approval}
-  service:         {type: text, required: true, description: Treatment that was approved}
-  approved_visits: {type: integer, required: true, description: Number of visits approved}
-  start_date:      {type: date, required: true, description: First day the approval is valid}
-  end_date:        {type: date, required: true, description: Last day the approval is valid}
+  patient_name:    {type: text, required: true, verify: [spelling], description: Full name of the patient}
+  member_id:       {type: text, required: true, verify: [label, spelling], description: Insurance member ID}
+  auth_number:     {type: text, required: true, verify: [label, spelling], description: Authorization number for this approval}
+  service:         {type: text, required: true, verify: [spelling], description: Treatment that was approved}
+  approved_visits: {type: integer, required: true, verify: [label], description: Number of visits approved}
+  start_date:      {type: date, required: true, verify: [label], description: First day the approval is valid}
+  end_date:        {type: date, required: true, verify: [label], description: Last day the approval is valid}
 checks:
   - {rule: order, first: start_date, last: end_date}

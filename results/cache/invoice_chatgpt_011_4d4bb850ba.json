@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Kitebriar Locker Maintenance\",\n    \"value\": \"Kitebriar Locker Maintenance\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Service Bill ID\",\n    \"quote\": \"Service Bill ID: KBM 260811-05\",\n    \"value\": \"KBM 260811-05\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Date Billed\",\n    \"quote\": \"Date Billed: 08/11/2026\",\n    \"value\": \"2026-08-11\"\n  },\n  \"subtotal\": {\n    \"label\": \"Repair Subtotal\",\n    \"quote\": \"Repair Subtotal $413.25\",\n    \"value\": 413.25\n  },\n  \"tax\": {\n    \"label\": \"Sales Tax\",\n    \"quote\": \"Sales Tax $28.93\",\n    \"value\": 28.93\n  },\n  \"total\": {\n    \"label\": \"Amount Owed\",\n    \"quote\": \"Amount Owed $442.18\",\n    \"value\": 442.18\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Replace recessed locker latch\",\n      \"quantity\": 11,\n      \"unit_price\": 23.75,\n      \"amount\": 261.25\n    },\n    {\n      \"description\": \"Realign locker doors in east corridor\",\n      \"quantity\": 16,\n      \"unit_price\": 9.5,\n      \"amount\": 152.00\n    }\n  ]\n}",
+  "api_seconds": 2.8,
+  "input_tokens": 1424,
+  "output_tokens": 427
+}

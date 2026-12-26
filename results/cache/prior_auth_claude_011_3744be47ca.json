@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Living with a long-term condition is easier with good information, \",\n    \"quote\": \"Marguerite Solvander\",\n    \"value\": \"Marguerite Solvander\"\n  },\n  \"member_id\": {\n    \"label\": \"member ID\",\n    \"quote\": \"member ID KF66201884\",\n    \"value\": \"KF66201884\"\n  },\n  \"auth_number\": {\n    \"label\": \"prior approval\",\n    \"quote\": \"KDL.0077.42\",\n    \"value\": \"KDL.0077.42\"\n  },\n  \"service\": {\n    \"label\": \"approved\",\n    \"quote\": \"Diabetes self-management training\",\n    \"value\": \"Diabetes self-management training\"\n  },\n  \"approved_visits\": {\n    \"label\": \"attend\",\n    \"quote\": \"5\",\n    \"value\": 5\n  },\n  \"start_date\": {\n    \"label\": \"window opens\",\n    \"quote\": \"October 01, 2025\",\n    \"value\": \"2025-10-01\"\n  },\n  \"end_date\": {\n    \"label\": \"closes\",\n    \"quote\": \"March 31, 2026\",\n    \"value\": \"2026-03-31\"\n  }\n}",
+  "api_seconds": 3.76,
+  "input_tokens": 1375,
+  "output_tokens": 348
+}

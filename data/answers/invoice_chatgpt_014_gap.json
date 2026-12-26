@@ -1,0 +1,28 @@
+{
+  "vendor_name": "Greypaddle Ice Rink Services",
+  "invoice_number": "2026W02-013",
+  "invoice_date": "2026-01-09",
+  "subtotal": "893.00",
+  "tax": "71.44",
+  "total": null,
+  "line_items": [
+    {
+      "description": "Ice resurfacing between practice sessions, per pass",
+      "quantity": 21,
+      "unit_price": "34.00",
+      "amount": "714.00"
+    },
+    {
+      "description": "Sharpen resurfacer blade",
+      "quantity": 1,
+      "unit_price": "76.50",
+      "amount": "76.50"
+    },
+    {
+      "description": "Replace rubber gate threshold",
+      "quantity": 2,
+      "unit_price": "51.25",
+      "amount": "102.50"
+    }
+  ]
+}

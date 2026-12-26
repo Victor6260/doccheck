@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Hobart Glen Landscaping and Snow Removal\",\n    \"value\": \"Hobart Glen Landscaping and Snow Removal\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Invoice\",\n    \"quote\": \"Invoice: HG 2217\",\n    \"value\": \"HG 2217\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Billed\",\n    \"quote\": \"Billed: 03/05/2025\",\n    \"value\": \"2025-03-05\"\n  },\n  \"subtotal\": {\n    \"label\": \"Sub-Total\",\n    \"quote\": \"Sub-Total\\n$2,092.00\",\n    \"value\": 2092.0\n  },\n  \"tax\": {\n    \"label\": \"State Sales Tax\",\n    \"quote\": \"State Sales Tax\\n$132.84\",\n    \"value\": 132.84\n  },\n  \"total\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Parking lot plowing, per visit\",\n      \"quantity\": 5,\n      \"unit_price\": 240.0,\n      \"amount\": 1200.0\n    },\n    {\n      \"description\": \"Walkway shoveling, per visit\",\n      \"quantity\": 5,\n      \"unit_price\": 65.0,\n      \"amount\": 325.0\n    },\n    {\n      \"description\": \"Ice melt, 50 lb bag, applied\",\n      \"quantity\": 18,\n      \"unit_price\": 31.5,\n      \"amount\": 567.0\n    }\n  ]\n}",
+  "api_seconds": 4.98,
+  "input_tokens": 1432,
+  "output_tokens": 461
+}

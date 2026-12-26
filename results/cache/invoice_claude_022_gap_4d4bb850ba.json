@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Dunmarrow IT Consulting\",\n    \"value\": \"Dunmarrow IT Consulting\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Invoice Number:\",\n    \"quote\": \"Invoice Number: DIT-2025-0042\",\n    \"value\": \"DIT-2025-0042\"\n  },\n  \"invoice_date\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"subtotal\": {\n    \"label\": \"Subtotal\",\n    \"quote\": \"Subtotal $3,795.00\",\n    \"value\": 3795.0\n  },\n  \"tax\": {\n    \"label\": \"Tax\",\n    \"quote\": \"Tax $0.00\",\n    \"value\": 0.0\n  },\n  \"total\": {\n    \"label\": \"Total (USD)\",\n    \"quote\": \"Total (USD) $3,795.00\",\n    \"value\": 3795.0\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Network assessment, onsite, per day\",\n      \"quantity\": 2,\n      \"unit_price\": 1200.0,\n      \"amount\": 2400.0\n    },\n    {\n      \"description\": \"Firewall configuration, per hour\",\n      \"quantity\": 9,\n      \"unit_price\": 155.0,\n      \"amount\": 1395.0\n    }\n  ]\n}",
+  "api_seconds": 4.32,
+  "input_tokens": 1424,
+  "output_tokens": 395
+}

@@ -1,0 +1,22 @@
+{
+  "vendor_name": "Dunmarrow IT Consulting",
+  "invoice_number": "DIT-2025-0042",
+  "invoice_date": null,
+  "subtotal": "3795.00",
+  "tax": "0.00",
+  "total": "3795.00",
+  "line_items": [
+    {
+      "description": "Network assessment, onsite, per day",
+      "quantity": 2,
+      "unit_price": "1200.00",
+      "amount": "2400.00"
+    },
+    {
+      "description": "Firewall configuration, per hour",
+      "quantity": 9,
+      "unit_price": "155.00",
+      "amount": "1395.00"
+    }
+  ]
+}

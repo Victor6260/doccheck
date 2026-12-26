@@ -1,0 +1,34 @@
+{
+  "vendor_name": "Wrenfield Janitorial Partners",
+  "invoice_number": "WJP-0525-88",
+  "invoice_date": "2025-05-31",
+  "subtotal": "2538.00",
+  "tax": "152.28",
+  "total": null,
+  "line_items": [
+    {
+      "description": "Nightly office cleaning, 2nd floor, per night",
+      "quantity": 21,
+      "unit_price": "88.00",
+      "amount": "1848.00"
+    },
+    {
+      "description": "Restroom supply restock",
+      "quantity": 4,
+      "unit_price": "56.25",
+      "amount": "225.00"
+    },
+    {
+      "description": "Interior window cleaning",
+      "quantity": 1,
+      "unit_price": "275.00",
+      "amount": "275.00"
+    },
+    {
+      "description": "Carpet extraction, conference room",
+      "quantity": 2,
+      "unit_price": "95.00",
+      "amount": "190.00"
+    }
+  ]
+}

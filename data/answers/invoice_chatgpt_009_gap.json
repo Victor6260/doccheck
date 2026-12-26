@@ -1,0 +1,22 @@
+{
+  "vendor_name": "Plumvault",
+  "invoice_number": "v25-009271",
+  "invoice_date": "2025-09-01",
+  "subtotal": "553.50",
+  "tax": null,
+  "total": "586.71",
+  "line_items": [
+    {
+      "description": "Climate controlled art storage, per crate per month",
+      "quantity": 5,
+      "unit_price": "89.00",
+      "amount": "445.00"
+    },
+    {
+      "description": "Condition photographs at intake, per artwork",
+      "quantity": 7,
+      "unit_price": "15.50",
+      "amount": "108.50"
+    }
+  ]
+}

@@ -10,10 +10,19 @@ DATE_FORMATS = ["%m/%d/%Y", "%Y-%m-%d", "%B %d, %Y", "%d %b %Y"]
 MONEY = r"\$?([\d,]+\.\d{2})"
 
 
-def read_text(pdf_path):
+COMMON = r"\b(the|to|your|you|is|for|per|date|invoice|tax|total)\b"
+
+
+def read_text(pdf_path, any_rotation=False):
     """PDF -> picture -> text. Scans have no selectable text, so all files use OCR."""
     page = pdfium.PdfDocument(pdf_path)[0]
-    return pytesseract.image_to_string(page.render(scale=200 / 72).to_pil())
+    image = page.render(scale=200 / 72).to_pil()
+    if not any_rotation:
+        return pytesseract.image_to_string(image)
+    # Read it four ways up and keep the one with the most ordinary words.
+    texts = [pytesseract.image_to_string(image.rotate(angle, expand=True))
+             for angle in (0, 90, 180, 270)]
+    return max(texts, key=lambda text: len(re.findall(COMMON, text.lower())))
 
 
 def find(pattern, text):

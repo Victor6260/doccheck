@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Ignatius Loomcroft\",\n  \"member_id\": \"PW-A7-5590318\",\n  \"auth_number\": \"PWH-24680-B\",\n  \"service\": \"Hyperbaric oxygen treatment\",\n  \"approved_visits\": 40,\n  \"start_date\": null,\n  \"end_date\": \"2026-01-30\"\n}",
+  "api_seconds": 2.01,
+  "input_tokens": 1215,
+  "output_tokens": 107
+}

@@ -1,0 +1,28 @@
+{
+  "vendor_name": "Thornapple Accounting Group",
+  "invoice_number": "10277-26",
+  "invoice_date": "2026-01-23",
+  "subtotal": "632.50",
+  "tax": null,
+  "total": "632.50",
+  "line_items": [
+    {
+      "description": "Monthly bookkeeping, December",
+      "quantity": 1,
+      "unit_price": "425.00",
+      "amount": "425.00"
+    },
+    {
+      "description": "Payroll processing, per employee",
+      "quantity": 19,
+      "unit_price": "6.50",
+      "amount": "123.50"
+    },
+    {
+      "description": "Year-end contractor forms, each",
+      "quantity": 7,
+      "unit_price": "12.00",
+      "amount": "84.00"
+    }
+  ]
+}

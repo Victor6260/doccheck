@@ -1,0 +1,22 @@
+{
+  "vendor_name": "Kitebriar Locker Maintenance",
+  "invoice_number": null,
+  "invoice_date": "2026-08-11",
+  "subtotal": "413.25",
+  "tax": "28.93",
+  "total": "442.18",
+  "line_items": [
+    {
+      "description": "Replace recessed locker latch",
+      "quantity": 11,
+      "unit_price": "23.75",
+      "amount": "261.25"
+    },
+    {
+      "description": "Realign locker doors in east corridor",
+      "quantity": 16,
+      "unit_price": "9.50",
+      "amount": "152.00"
+    }
+  ]
+}

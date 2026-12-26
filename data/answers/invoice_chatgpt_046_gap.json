@@ -1,0 +1,46 @@
+{
+  "vendor_name": "Pearlnotch Veterinary Dental Supply",
+  "invoice_number": "PVDS-388201",
+  "invoice_date": "2025-07-21",
+  "subtotal": "641.05",
+  "tax": "33.66",
+  "total": null,
+  "line_items": [
+    {
+      "description": "Canine dental model with removable teeth",
+      "quantity": 2,
+      "unit_price": "128.75",
+      "amount": "257.50"
+    },
+    {
+      "description": "Double ended dental mirror",
+      "quantity": 6,
+      "unit_price": "14.20",
+      "amount": "85.20"
+    },
+    {
+      "description": "Stainless instrument tray",
+      "quantity": 4,
+      "unit_price": "25.80",
+      "amount": "103.20"
+    },
+    {
+      "description": "Color coding rings, pack of 50",
+      "quantity": 3,
+      "unit_price": "5.60",
+      "amount": "16.80"
+    },
+    {
+      "description": "Polishing cups, box of 100",
+      "quantity": 5,
+      "unit_price": "18.95",
+      "amount": "94.75"
+    },
+    {
+      "description": "Disposable bibs, pack of 125",
+      "quantity": 8,
+      "unit_price": "10.45",
+      "amount": "83.60"
+    }
+  ]
+}

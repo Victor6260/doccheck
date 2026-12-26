@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"for\",\n    \"quote\": \"for Ellis Norvale\",\n    \"value\": \"Ellis Norvale\"\n  },\n  \"member_id\": {\n    \"label\": \"member number\",\n    \"quote\": \"member number 008693251\",\n    \"value\": \"008693251\"\n  },\n  \"auth_number\": {\n    \"label\": \"Authorization\",\n    \"quote\": \"Authorization VB-MR-7785-A\",\n    \"value\": \"VB-MR-7785-A\"\n  },\n  \"service\": {\n    \"label\": \"approved\",\n    \"quote\": \"approved\\nMRI of the left knee without contrast\",\n    \"value\": \"MRI of the left knee without contrast\"\n  },\n  \"approved_visits\": {\n    \"label\": \"approved visit count\\nis\",\n    \"quote\": \"approved visit count\\nis 1\",\n    \"value\": 1\n  },\n  \"start_date\": {\n    \"label\": \"as early as\",\n    \"quote\": \"as early as 11/14/2025\",\n    \"value\": \"2025-11-14\"\n  },\n  \"end_date\": {\n    \"label\": \"by\",\n    \"quote\": \"by 12/14/2025\",\n    \"value\": \"2025-12-14\"\n  }\n}",
+  "api_seconds": 1.69,
+  "input_tokens": 1375,
+  "output_tokens": 358
+}

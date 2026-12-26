@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"for\",\n    \"quote\": \"for Montgomery Selwick\",\n    \"value\": \"Montgomery Selwick\"\n  },\n  \"member_id\": {\n    \"label\": \"member ID\",\n    \"quote\": \"member ID HX-990-1274\",\n    \"value\": \"HX-990-1274\"\n  },\n  \"auth_number\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"service\": {\n    \"label\": \"authorizes\",\n    \"quote\": \"authorizes Insulin pump training\",\n    \"value\": \"Insulin pump training\"\n  },\n  \"approved_visits\": {\n    \"label\": \"exceed\",\n    \"quote\": \"exceed 3\",\n    \"value\": 3\n  },\n  \"start_date\": {\n    \"label\": \"begins\",\n    \"quote\": \"begins 2026-03-09\",\n    \"value\": \"2026-03-09\"\n  },\n  \"end_date\": {\n    \"label\": \"ends\",\n    \"quote\": \"ends 2026-05-08\",\n    \"value\": \"2026-05-08\"\n  }\n}",
+  "api_seconds": 1.89,
+  "input_tokens": 1375,
+  "output_tokens": 321
+}

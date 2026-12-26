@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Living with a long-term condition is easier with good information,\",\n    \"quote\": \"Living with a long-term condition is easier with good information,\\nMarguerite Solvander\",\n    \"value\": \"Marguerite Solvander\"\n  },\n  \"member_id\": {\n    \"label\": \"enter member ID\",\n    \"quote\": \"enter member ID\\nKF66201884\",\n    \"value\": \"KF66201884\"\n  },\n  \"auth_number\": {\n    \"label\": \"prior\\napproval\",\n    \"quote\": \"prior\\napproval.\\nKDL.0077.42\",\n    \"value\": \"KDL.0077.42\"\n  },\n  \"service\": {\n    \"label\": \"approved\",\n    \"quote\": \"approved Diabetes self-management training.\",\n    \"value\": \"Diabetes self-management training\"\n  },\n  \"approved_visits\": {\n    \"label\": \"attend\",\n    \"quote\": \"attend 5\\nvisits\",\n    \"value\": 5\n  },\n  \"start_date\": {\n    \"label\": \"The window opens\",\n    \"quote\": \"The window opens October 01,\\n2025\",\n    \"value\": \"2025-10-01\"\n  },\n  \"end_date\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  }\n}",
+  "api_seconds": 3.24,
+  "input_tokens": 1375,
+  "output_tokens": 361
+}

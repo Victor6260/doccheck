@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Twillbarrow Linen Service\",\n    \"value\": \"Twillbarrow Linen Service\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Bill No.:\",\n    \"quote\": \"Bill No.: 502-001867\",\n    \"value\": \"502-001867\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Statement Date:\",\n    \"quote\": \"Statement Date: 11/14/2025\",\n    \"value\": \"2025-11-14\"\n  },\n  \"subtotal\": {\n    \"label\": \"Route Charges\",\n    \"quote\": \"Route Charges $275.00\",\n    \"value\": 275.00\n  },\n  \"tax\": {\n    \"label\": \"City and State Tax\",\n    \"quote\": \"City and State Tax $19.94\",\n    \"value\": 19.94\n  },\n  \"total\": {\n    \"label\": \"New Charges Due\",\n    \"quote\": \"New Charges Due $294.94\",\n    \"value\": 294.94\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Wash and press banquet tablecloth\",\n      \"quantity\": 28,\n      \"unit_price\": 4.65,\n      \"amount\": 130.20\n    },\n    {\n      \"description\": \"Launder white dinner napkin\",\n      \"quantity\": 240,\n      \"unit_price\": 0.38,\n      \"amount\": 91.20\n    },\n    {\n      \"description\": \"Replace torn chair sash\",\n      \"quantity\": 6,\n      \"unit_price\": 3.10,\n      \"amount\": 18.60\n    },\n    {\n      \"description\": \"Extra collection on event night\",\n      \"quantity\": 1,\n      \"unit_price\": 35.00,\n      \"amount\": 35.00\n    }\n  ]\n}",
+  "api_seconds": 2.36,
+  "input_tokens": 1424,
+  "output_tokens": 521
+}

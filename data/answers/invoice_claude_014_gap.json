@@ -1,0 +1,34 @@
+{
+  "vendor_name": "Oskerby Freight Lines, Inc.",
+  "invoice_number": "OFL/25/000731",
+  "invoice_date": "2025-02-03",
+  "subtotal": "2388.40",
+  "tax": "0.00",
+  "total": null,
+  "line_items": [
+    {
+      "description": "Linehaul, 14 pallets, dry van",
+      "quantity": 1,
+      "unit_price": "1865.00",
+      "amount": "1865.00"
+    },
+    {
+      "description": "Fuel surcharge",
+      "quantity": 1,
+      "unit_price": "298.40",
+      "amount": "298.40"
+    },
+    {
+      "description": "Liftgate delivery",
+      "quantity": 1,
+      "unit_price": "85.00",
+      "amount": "85.00"
+    },
+    {
+      "description": "Detention, per hour after first two hours",
+      "quantity": 2,
+      "unit_price": "70.00",
+      "amount": "140.00"
+    }
+  ]
+}

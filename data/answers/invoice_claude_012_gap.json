@@ -1,0 +1,28 @@
+{
+  "vendor_name": "Tarnwick Paper and Desk Co.",
+  "invoice_number": "TPD-118402",
+  "invoice_date": null,
+  "subtotal": "454.30",
+  "tax": "27.26",
+  "total": "481.56",
+  "line_items": [
+    {
+      "description": "Copy paper, 20 lb, case of 10 reams",
+      "quantity": 6,
+      "unit_price": "41.75",
+      "amount": "250.50"
+    },
+    {
+      "description": "Gel pens, black, box of 12",
+      "quantity": 10,
+      "unit_price": "13.20",
+      "amount": "132.00"
+    },
+    {
+      "description": "Hanging file folders, letter size, box of 25",
+      "quantity": 4,
+      "unit_price": "17.95",
+      "amount": "71.80"
+    }
+  ]
+}

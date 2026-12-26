@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Dear\",\n    \"quote\": \"Dear Anneliese Crowhurstly\",\n    \"value\": \"Anneliese Crowhurstly\"\n  },\n  \"member_id\": {\n    \"label\": \"Your member ID is\",\n    \"quote\": \"Your member ID is BM17702935\",\n    \"value\": \"BM17702935\"\n  },\n  \"auth_number\": {\n    \"label\": \"approval number is\",\n    \"quote\": \"approval number is BMC-26-00561\",\n    \"value\": \"BMC-26-00561\"\n  },\n  \"service\": {\n    \"label\": \"visits of\",\n    \"quote\": \"33 visits of Radiation therapy\",\n    \"value\": \"Radiation therapy\"\n  },\n  \"approved_visits\": {\n    \"label\": \"calls for\",\n    \"quote\": \"33 visits\",\n    \"value\": 33\n  },\n  \"start_date\": {\n    \"label\": \"start on\",\n    \"quote\": \"start on March 16, 2026\",\n    \"value\": \"2026-03-16\"\n  },\n  \"end_date\": {\n    \"label\": \"through\",\n    \"quote\": \"through May 29, 2026\",\n    \"value\": \"2026-05-29\"\n  }\n}",
+  "api_seconds": 1.62,
+  "input_tokens": 1375,
+  "output_tokens": 353
+}

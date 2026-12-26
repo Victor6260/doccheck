@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Juno Brackensail\",\n  \"member_id\": \"A2W93670\",\n  \"auth_number\": \"AAC-25-1096\",\n  \"service\": \"speech-generating device training\",\n  \"approved_visits\": null,\n  \"start_date\": \"2025-10-22\",\n  \"end_date\": \"2026-01-21\"\n}",
+  "api_seconds": 3.27,
+  "input_tokens": 1223,
+  "output_tokens": 111
+}

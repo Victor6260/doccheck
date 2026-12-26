@@ -1,0 +1,22 @@
+{
+  "vendor_name": "Ternwick Conference Captioning",
+  "invoice_number": null,
+  "invoice_date": "2025-02-28",
+  "subtotal": "1425.60",
+  "tax": "0.00",
+  "total": "1425.60",
+  "line_items": [
+    {
+      "description": "Live captions for keynote sessions, per hour",
+      "quantity": 6,
+      "unit_price": "135.00",
+      "amount": "810.00"
+    },
+    {
+      "description": "Edited transcript, per recorded minute",
+      "quantity": 342,
+      "unit_price": "1.80",
+      "amount": "615.60"
+    }
+  ]
+}

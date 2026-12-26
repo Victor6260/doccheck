@@ -1,0 +1,40 @@
+{
+  "vendor_name": "Pim and Thistle Bakery",
+  "invoice_number": "W-0586",
+  "invoice_date": "2025-02-11",
+  "subtotal": "456.40",
+  "tax": null,
+  "total": "465.53",
+  "line_items": [
+    {
+      "description": "Sourdough loaf, 2 lb",
+      "quantity": 24,
+      "unit_price": "4.60",
+      "amount": "110.40"
+    },
+    {
+      "description": "Butter croissant, unbaked, frozen",
+      "quantity": 96,
+      "unit_price": "1.35",
+      "amount": "129.60"
+    },
+    {
+      "description": "Seeded rye loaf",
+      "quantity": 12,
+      "unit_price": "4.95",
+      "amount": "59.40"
+    },
+    {
+      "description": "Cinnamon morning bun, tray of 15",
+      "quantity": 3,
+      "unit_price": "27.00",
+      "amount": "81.00"
+    },
+    {
+      "description": "Burger bun, brioche, dozen",
+      "quantity": 8,
+      "unit_price": "9.50",
+      "amount": "76.00"
+    }
+  ]
+}

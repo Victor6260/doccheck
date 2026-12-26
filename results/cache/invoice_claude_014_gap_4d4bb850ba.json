@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Oskerby Freight Lines, Inc.\",\n    \"value\": \"Oskerby Freight Lines, Inc.\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Freight Bill Number:\",\n    \"quote\": \"Freight Bill Number: OFL/25/000731\",\n    \"value\": \"OFL/25/000731\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Bill Date:\",\n    \"quote\": \"Bill Date: 03 Feb 2025\",\n    \"value\": \"2025-02-03\"\n  },\n  \"subtotal\": {\n    \"label\": \"Charges Before Tax\",\n    \"quote\": \"Charges Before Tax\\n$2,388.40\",\n    \"value\": 2388.40\n  },\n  \"tax\": {\n    \"label\": \"Tax Amount\",\n    \"quote\": \"Tax Amount\\n$0.00\",\n    \"value\": 0.00\n  },\n  \"total\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Linehaul, 14 pallets, dry van\",\n      \"quantity\": 1,\n      \"unit_price\": 1865.00,\n      \"amount\": 1865.00\n    },\n    {\n      \"description\": \"Fuel surcharge\",\n      \"quantity\": 1,\n      \"unit_price\": 298.40,\n      \"amount\": 298.40\n    },\n    {\n      \"description\": \"Liftgate delivery\",\n      \"quantity\": 1,\n      \"unit_price\": 85.00,\n      \"amount\": 85.00\n    },\n    {\n      \"description\": \"Detention, per hour after first two hours\",\n      \"quantity\": 2,\n      \"unit_price\": 70.00,\n      \"amount\": 140.00\n    }\n  ]\n}",
+  "api_seconds": 3.47,
+  "input_tokens": 1424,
+  "output_tokens": 521
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Verity Longacreby\",\n  \"member_id\": null,\n  \"auth_number\": \"MG-PA-62-05\",\n  \"service\": \"Botulinum toxin injections for migraine\",\n  \"approved_visits\": 4,\n  \"start_date\": \"2026-06-01\",\n  \"end_date\": \"2027-05-31\"\n}",
+  "api_seconds": 2.17,
+  "input_tokens": 1215,
+  "output_tokens": 106
+}
