@@ -1,48 +1,158 @@
+import csv
+import io
 import json
 from decimal import Decimal
 from pathlib import Path
 
+import pytest
 from streamlit.testing.v1 import AppTest
 
 from doccheck.explain import locate
+from web import metrics
+from web.review import current, decide, to_csv
 
 INDEX = json.loads(Path("demo/index.json").read_text())
+FIRST = json.loads(Path("demo/invoice_chatgpt_043_gap.json").read_text())["fields"]
+DATE = "invoice_chatgpt_043_gap-invoice_date"
 
 
 def open_page(monkeypatch, name):
     monkeypatch.setenv("GEMINI_API_KEY", "")
-    return AppTest.from_string(f"from web import pages\npages.{name}()", default_timeout=30).run()
+    app = AppTest.from_string(f"from web import pages\npages.{name}()", default_timeout=30).run()
+    assert not app.exception
+    return app
 
 
-def test_whole_app_starts_on_the_home_page(monkeypatch):
+def page_text(app):
+    return " ".join(str(block.proto.body) for block in app.get("html"))
+
+
+def headings(app):
+    return [heading.value for heading in app.subheader]
+
+
+def field(name):
+    return next(item for item in FIRST if item["name"] == name)
+
+
+# ---------- Pages ----------
+
+def test_whole_app_starts_on_the_overview(monkeypatch):
     monkeypatch.setenv("GEMINI_API_KEY", "")
     app = AppTest.from_file("../app.py", default_timeout=30).run()
     assert not app.exception
-    assert [button.label for button in app.button] == ["Try an example"] * 2
+    assert "Try Live Demo" in [button.label for button in app.button]
 
 
-def test_results_page_opens(monkeypatch):
-    assert not open_page(monkeypatch, "results").exception
+def test_other_pages_open_and_public_page_has_no_upload(monkeypatch):
+    open_page(monkeypatch, "evaluation")
+    assert not open_page(monkeypatch, "local").get("file_uploader")
 
 
 def test_every_example_opens(monkeypatch):
-    app = open_page(monkeypatch, "examples")
+    app = open_page(monkeypatch, "demo")
     for item in INDEX:
         app.button_group[0].set_value(item["title"]).run()
         assert not app.exception
-        assert item["note"] in [box.value for box in app.info]
+        assert ("Failure analysis" in headings(app)) == bool(item["failures"])
 
 
-def test_public_page_has_no_upload(monkeypatch):
-    app = open_page(monkeypatch, "upload")
-    assert not app.get("file_uploader")
+# ---------- Review ----------
+
+def test_mark_as_missing_then_undo(monkeypatch):
+    app = open_page(monkeypatch, "demo")
+    assert "Needs review (1)" in headings(app)
+    app.button(key=f"{DATE}-missing").click().run()
+    assert "Decided by you (1)" in headings(app)
+    assert "Review complete. Ready to export." in [box.value for box in app.success]
+    assert "Extracted: 2026-08-17" in page_text(app)  # the original value stays visible
+    app.button(key=f"{DATE}-undo").click().run()
+    assert "Needs review (1)" in headings(app) and not app.success
 
 
-def test_checking_a_value_updates_the_message(monkeypatch):
-    app = open_page(monkeypatch, "examples")
-    assert any("1 value not checked" in text.value for text in app.caption)
-    app.checkbox[0].check().run()
-    assert not any("not checked yet" in text.value for text in app.caption)
+def test_typing_a_new_value_counts_as_corrected(monkeypatch):
+    app = open_page(monkeypatch, "demo")
+    app.text_input(key=f"{DATE}-value").set_value("2026-09-03")
+    app.button(key=f"{DATE}-confirm").click().run()
+    assert "Corrected by you" in page_text(app) and "2026-09-03" in page_text(app)
+
+
+def test_an_accepted_value_can_be_corrected(monkeypatch):
+    app = open_page(monkeypatch, "demo")
+    key = "invoice_chatgpt_043_gap-tax"
+    app.button(key=f"{key}-edit").click().run()
+    app.text_input(key=f"{key}-value").set_value("150.00")
+    app.button(key=f"{key}-save").click().run()
+    assert "Decided by you (1)" in headings(app) and "Needs review (1)" in headings(app)
+
+
+def test_decisions_stay_with_their_document(monkeypatch):
+    app = open_page(monkeypatch, "demo")
+    app.button(key=f"{DATE}-missing").click().run()
+    app.button_group[0].set_value("Missing member ID").run()
+    assert "Needs review (1)" in headings(app) and "Decided by you (1)" not in headings(app)
+    app.button_group[0].set_value("Missing invoice date").run()
+    assert "Decided by you (1)" in headings(app)
+
+
+@pytest.mark.parametrize("typed, status", [
+    ("2026-08-17", "confirmed"), (" 2026-08-17 ", "confirmed"), ("2026-09-03", "corrected"), ("", "missing")])
+def test_decide(typed, status):
+    assert decide(field("invoice_date"), typed)["status"] == status
+
+
+def test_csv_keeps_status_original_value_and_warning():
+    made = {"invoice_date": {"status": "missing", "value": ""}}
+    rows = {row["field"]: row for row in csv.DictReader(io.StringIO(to_csv(FIRST, made)))}
+    date = rows["invoice_date"]
+    assert (date["value"], date["status"], date["extracted_value"]) == ("", "missing", "2026-08-17")
+    assert "Customer order date" in date["warning"]
+    assert (rows["total"]["value"], rows["total"]["status"]) == ("1951.48", "accepted")
+    assert rows["line_items 1 quantity"]["value"] == "2"
+    assert current(field("invoice_date"), {}) == ("2026-08-17", "needs review")
+
+
+# ---------- Numbers ----------
+
+def row(result, review="", expected="x"):
+    return {"id": "a", "condition": "clean", "result": result, "review": review, "expected": expected}
+
+
+def test_a_flagged_error_is_still_an_error_but_not_silent():
+    t = metrics.measure([row("correct"), row("wrong"), row("wrong", "yes"),
+                         row("fabricated", "yes", ""), row("fabricated", "", ""), row("correct", "yes", "")])
+    assert (t["errors"], t["silent"], t["caught"]) == (4, 2, 2)
+    assert (t["made_up"], t["made_up_silent"], t["absent"]) == (2, 1, 3)
+    assert (t["accepted"], t["accepted_correct"], t["rightly_empty"]) == (3, 1, 1)
+
+
+def test_numbers_on_the_home_page_come_from_the_results(monkeypatch):
+    t = metrics.measure(metrics.load(metrics.GEMINI, "test"))
+    assert (t["documents"], t["fields"], t["made_up"], t["absent"]) == (240, 1680, 39, 144)
+
+
+def test_drop_compares_rates():
+    assert metrics.drop((40, 100), (10, 100)) == "75%"
+    assert metrics.drop((40, 100), (20, 200)) == "75%"
+
+
+def test_pages_switch_to_the_final_test_when_it_exists(monkeypatch, tmp_path):
+    for method, split in [(metrics.OCR, "test"), (metrics.GEMINI, "test"), (metrics.GEMINI, "dev"),
+                          (metrics.DOCCHECK, "dev")]:
+        name = f"{method}_{split}.csv"
+        (tmp_path / name).write_text((metrics.RESULTS / name).read_text())
+    # A stand-in for the unfinished run. Only the layout is tested here, not the numbers.
+    (tmp_path / f"{metrics.DOCCHECK}_test.csv").write_text(
+        (metrics.RESULTS / f"{metrics.DOCCHECK}_dev.csv").read_text())
+    load = metrics.load
+    monkeypatch.setattr(metrics, "load", lambda method, split: load(method, split, tmp_path))
+    from web import pages
+    pages.saved_run.clear()
+    try:
+        assert "in progress" not in page_text(open_page(monkeypatch, "evaluation"))
+        assert "fewer silent errors" in page_text(open_page(monkeypatch, "overview"))
+    finally:
+        pages.saved_run.clear()
 
 
 def test_locate_prefers_the_right_context():

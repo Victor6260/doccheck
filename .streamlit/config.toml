@@ -1,11 +1,30 @@
-[theme]
-base = "light"
-primaryColor = "#1f5f8b"
-backgroundColor = "#f6f8fa"
-secondaryBackgroundColor = "#ffffff"
-borderColor = "#dde4ea"
-showWidgetBorder = true
-textColor = "#1c2733"
+[server]
+enableStaticServing = true
+
+[client]
+toolbarMode = "minimal"
 
 [browser]
 gatherUsageStats = false
+
+# Colors live here and in web/theme.py. Everything Streamlit draws itself uses this file.
+[theme]
+base = "light"
+primaryColor = "#2563EB"
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F172A"
+linkColor = "#2563EB"
+borderColor = "#E2E8F0"
+showWidgetBorder = true
+font = "Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+baseFontSize = 16
+baseRadius = "8px"
+headingFontSizes = ["2rem", "1.75rem", "1.25rem", "1.0625rem"]
+headingFontWeights = [650, 650, 600, 600]
+codeBackgroundColor = "#F1F5F9"
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/inter.woff2"
+weight = "100 900"

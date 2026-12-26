@@ -1,27 +1,43 @@
 [
   {
     "id": "invoice_chatgpt_043_gap",
-    "title": "Invoice with no date",
-    "note": "This invoice has no invoice date. The model used the customer order date instead, and the label check caught it."
+    "title": "Missing invoice date",
+    "note": "No invoice date is printed on this invoice. Gemini returned the customer order date, and the label check flagged it. Leaving the field empty is the right answer.",
+    "failures": []
   },
   {
     "id": "invoice_claude_002",
-    "title": "Ordinary invoice",
-    "note": "Every value passed the checks, so there is nothing to review."
+    "title": "Standard invoice",
+    "note": "Every field passed the checks, so nothing was flagged.",
+    "failures": []
   },
   {
     "id": "invoice_claude_033",
-    "title": "A mistake it misses",
-    "note": "This invoice has no invoice number. The model used the estimate number, and also took the estimate's date instead of the move date. No check caught either one. Errors like these are why the results page counts silent errors."
+    "title": "Missed detection",
+    "note": "Two values on this invoice are wrong, and no check caught them. It is kept here as a failure analysis.",
+    "failures": [
+      {
+        "name": "invoice_number",
+        "truth": null,
+        "why": "The number is printed as \"Estimate No.\" The label check judged that this label names the invoice number. On another copy of this invoice it judged the same label the other way, so this check is not consistent."
+      },
+      {
+        "name": "invoice_date",
+        "truth": "2026-03-28",
+        "why": "The date belongs to the estimate: \"Estimate No. 5498 dated March 10, 2026.\" Gemini reported only \"dated\" as the label, so the label check never saw the word estimate. The invoice date is printed as \"Move Date\"."
+      }
+    ]
   },
   {
     "id": "prior_auth_chatgpt_043",
-    "title": "Letter with pen marks",
-    "note": "The patient is Leila Bramblemont. The model left out a letter, and the second reader noticed."
+    "title": "Simulated handwriting",
+    "note": "Pen notes were added with a handwriting font. Gemini dropped a letter from the patient's name, and the OCR cross-check flagged it. Two other flags are false alarms.",
+    "failures": []
   },
   {
     "id": "prior_auth_claude_031",
-    "title": "Letter with no member ID",
-    "note": "The member ID was left blank in this letter. The tool says so instead of guessing."
+    "title": "Missing member ID",
+    "note": "The member ID was left blank in this letter. The field stayed empty and was sent to review.",
+    "failures": []
   }
 ]
