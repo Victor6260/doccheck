@@ -45,6 +45,8 @@ def footer():
 @st.cache_data
 def saved_run(method, split):
     rows = m.load(method, split)
+    if rows and split == "test" and not m.same_fields(rows, m.load(m.OCR, "test")):
+        return None  # an incomplete run is not a result
     return rows and {"totals": m.measure(rows), "conditions": m.by_condition(rows)}
 
 
@@ -77,28 +79,29 @@ def benchmark():
     if not alone:
         return
     alone = alone["totals"]
+    st.space("small")
     if checked:
         checked = checked["totals"]
-        items = [
-            (m.drop((alone["silent"], alone["fields"]), (checked["silent"], checked["fields"])),
-             f"fewer silent errors than Gemini alone ({alone['silent']} to {checked['silent']})"),
-            (m.drop((alone["made_up_silent"], alone["absent"]),
-                    (checked["made_up_silent"], checked["absent"])),
-             f"fewer made-up values without a warning ({alone['made_up_silent']} to "
-             f"{checked['made_up_silent']})"),
-            (m.share(checked["flagged"], checked["fields"]), "of fields sent to a person"),
-            (checked["documents"], "synthetic test documents"),
-        ]
+        silent, made_up = m.silent_rates(alone, checked), m.made_up_rates(alone, checked)
+        st.html(metrics([
+            (m.drop(*silent), "relative reduction in silent errors compared with Gemini alone "
+             f"({alone['silent']} to {checked['silent']})"),
+            (m.drop(*made_up), "relative reduction in made-up values without a warning "
+             f"({alone['made_up_silent']} to {checked['made_up_silent']})"),
+            (m.share(checked["accepted_correct"], checked["accepted"]),
+             "of automatically accepted fields are correct"),
+            (m.share(checked["flagged"], checked["fields"]), "of fields go to human review"),
+        ]))
+        text(f"Final test on {checked['documents']} synthetic documents and {checked['fields']:,} fields "
+             "that were not used to design the checks.", "dc-small")
     else:
-        items = [
+        st.html(metrics([
             (m.share(alone["made_up"], alone["absent"]),
              f"of missing fields filled in by Gemini alone ({alone['made_up']} of {alone['absent']})"),
             (alone["silent"], "errors by Gemini alone, none with a warning"),
             (f"{alone['fields']:,}", "fields evaluated"),
             (alone["documents"], "synthetic test documents"),
-        ]
-    st.space("small")
-    st.html(metrics(items))
+        ]))
     go("Full evaluation and methodology", "evaluation", "benchmark-evaluation", type="tertiary",
        icon=":material/arrow_forward:", icon_position="right")
 
@@ -108,8 +111,8 @@ def how_it_works():
     cards = [
         ("extract", "01", "Extract", "Gemini reads the page of an invoice or insurance approval letter "
          "and returns structured fields, each with the text it was taken from."),
-        ("validate", "02", "Validate", "Plain code compares every value with its quoted text and tests "
-         "sums and dates. Labels and spelling get a second check."),
+        ("validate", "02", "Validate", "Rule-based validation checks source evidence, arithmetic "
+         "consistency and date order, with additional label and OCR verification."),
         ("review", "03", "Review and export", "You see the flagged fields first, with the reason and the "
          "place on the page. The CSV keeps the status of every value."),
     ]
@@ -245,6 +248,26 @@ def charts(runs, colors):
                       for name, run in runs]))
 
 
+def comparison(before, after, colors, runs, where):
+    """Gemini alone against Gemini + DocCheck: how big the change is and which step caused it."""
+    silent = m.silent_rates(before, after)
+    text(f"Silent errors went from {before['silent']} to {after['silent']}. That is a relative reduction of "
+         f"{m.drop(*silent)}, or {m.points(*silent)} percentage points ({m.share(*silent[0])} to "
+         f"{m.share(*silent[1])} of all fields). In return, a person looks at "
+         f"{m.share(after['flagged'], after['fields'])} of the fields.")
+    charts(runs, colors)
+    st.header("Where does the improvement come from?", anchor=False)
+    text("DocCheck changes two things. It asks Gemini in a different way, which changes the values. Then it "
+         "flags doubtful values, which changes only what a person is told.")
+    st.html(table(["Step", "Errors", "Made-up values"], [
+        [("Gemini alone", "Short prompt, no warnings"), before["errors"], before["made_up"]],
+        [("Extraction in DocCheck", "Stricter prompt that asks for a label and a quote, then evidence matching"),
+         after["errors"], after["made_up"]],
+        [("Validation in DocCheck", "Errors left without a warning after flagging"),
+         after["silent"], after["made_up_silent"]]]))
+    validation_quality(after, where)
+
+
 def validation_quality(t, where):
     """How well the flags work, which is a different question from how well the model reads."""
     st.header("How good are the flags?", anchor=False)
@@ -279,6 +302,21 @@ def methodology():
              "hand. If the script removed a field, the right answer is empty. Text is compared without "
              "regard to capital letters and spacing. The line item table counts as one field, and every "
              "row has to match.")
+    with st.expander("Is every invoice date clearly labelled?"):
+        text("No. The invoices use many different labels on purpose, and in roughly a quarter of them the "
+             "date has a service or event label, such as Move Date, Delivery Date or Order Date. The answer "
+             "key counts that date as the invoice date, because the content was written that way and no "
+             "other date for the invoice is printed. A person could reasonably leave such a field empty, so "
+             "part of the date errors and flags come from this choice. It is the same for every method.")
+    with st.expander("Why do the two Gemini methods have different accuracy?"):
+        text("They use the same model and the same page image, but not the same prompt. Gemini alone gets the "
+             "list of fields with short descriptions. DocCheck also tells it not to guess, and asks for the label "
+             "and an exact quote with every value. These are separate model calls, so the raw values differ.")
+        text("Flagging never changes a value, so it cannot raise the share of correct values. The evidence "
+             "match can, because it removes a value that its own quote does not contain. On the development "
+             "set it removed one correct value and fixed no error, so the gain in accuracy there comes from "
+             "the prompt. Gemini's answers also vary a little between runs, so small differences in accuracy "
+             "should not be read as an effect of the checks.")
     with st.expander("What is a silent error?"):
         text("A value that is wrong, missed or made up, and that the tool did not flag. A user would not "
              "notice it. OCR and Gemini alone have no warnings, so all their errors are silent.")
@@ -328,24 +366,18 @@ def evaluation():
     st.html(results_table(test))
     if complete:
         before, after = test[1][1]["totals"], test[2][1]["totals"]
-        text(f"With the checks, silent errors went from {before['silent']} to {after['silent']}. In return, "
-             f"a person looks at {m.share(after['flagged'], after['fields'])} of the fields.")
-        charts(test, colors)
-        validation_quality(after, "test set")
+        comparison(before, after, colors, test, "test set")
     else:
         text("DocCheck's own test run is in progress and appears here when all 240 documents are done. "
              "Until then, the comparison below uses the development set.", "dc-small")
 
     if len(dev) == 2 and not complete:
         before, after = dev[0][1]["totals"], dev[1][1]["totals"]
-        st.header("Effect of the checks: development set", anchor=False)
+        st.header("Effect of DocCheck: development set", anchor=False)
         text(f"{before['documents']} documents and {before['fields']:,} fields. The checks were designed on "
              "these documents, so expect this result to be better than the final test.")
         st.html(results_table(dev))
-        text(f"With the checks, silent errors went from {before['silent']} to {after['silent']}. In return, "
-             f"a person looks at {m.share(after['flagged'], after['fields'])} of the fields.")
-        charts(dev, colors)
-        validation_quality(after, "development set")
+        comparison(before, after, colors, dev, "development set")
 
     with st.expander("Gemini alone on each kind of document"):
         conditions = dict(test).get("Gemini alone", {}).get("conditions", {})

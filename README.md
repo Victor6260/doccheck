@@ -24,7 +24,13 @@ right answer is empty, because the document does not contain the value.
 
 On the 160 development documents, where the checks were designed, errors with no warning went from 37 to 10. In
 return, a person looks at 13.8% of the fields. Development results are usually better than test results, so the
-final test is what counts. Definitions, limits and all numbers are on the
+final test is what counts.
+
+The improvement has two sources. DocCheck uses a stricter prompt than "Gemini alone", in a separate model call, and
+that lowered the errors from 37 to 31. The checks then flagged 21 of those 31. Flagging does not change a value, so
+the checks reduce silent errors and not the number of wrong values.
+
+Definitions, limits and all numbers are on the
 [evaluation page](https://doccheck-victor.streamlit.app/evaluation).
 
 ## How it works
@@ -97,5 +103,7 @@ calls.
 ## Limits
 
 - All documents are synthetic. Claude and ChatGPT wrote the content, and the pen marks use a handwriting font.
+- In about a quarter of the invoices, the date has a label such as Move Date or Order Date. The answer key counts it
+  as the invoice date, which is open to debate.
 - Two document types, one page each, in English, and one model.
 - Some errors still pass. The "Missed detection" example in the demo shows one and explains why.

@@ -39,7 +39,8 @@ FAILURES = {
                           "the same label the other way, so this check is not consistent.",
         "invoice_date": "The date belongs to the estimate: \"Estimate No. 5498 dated March 10, 2026.\" "
                         "Gemini reported only \"dated\" as the label, so the label check never saw the "
-                        "word estimate. The invoice date is printed as \"Move Date\".",
+                        "word estimate. The answer key counts \"Move Date\" as the invoice date. That "
+                        "label is open to debate, but the estimate date is wrong either way.",
     },
 }
 
@@ -47,7 +48,7 @@ FAILURES = {
 def save_hero(image, result):
     """The home page shows the top of a real invoice with the flagged date marked."""
     boxes = next(field["boxes"] for field in result["fields"] if field["review"])
-    page = mark(image, [(boxes, AMBER, True)])
+    page = mark(image, [(boxes, AMBER, True, None)])
     page.crop((0, 0, round(page.width * 0.80), round(page.height * 0.36))).save(
         "assets/home/source.png", optimize=True)
 

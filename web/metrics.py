@@ -57,6 +57,24 @@ def drop(before, after):
     return f"{1 - (after[0] / after[1]) / (before[0] / before[1]):.0%}"
 
 
+def points(before, after):
+    """Absolute reduction of a rate in percentage points, such as 2.4."""
+    return f"{100 * (before[0] / before[1] - after[0] / after[1]):.1f}"
+
+
+def silent_rates(before, after):
+    return [(run["silent"], run["fields"]) for run in (before, after)]
+
+
+def made_up_rates(before, after):
+    return [(run["made_up_silent"], run["absent"]) for run in (before, after)]
+
+
+def same_fields(rows, others):
+    """Two runs can only be compared if they judged the same fields of the same documents."""
+    return {(row["id"], row["field"]) for row in rows} == {(row["id"], row["field"]) for row in others}
+
+
 def by_condition(rows):
     """Correct fields for each kind of document, in the order they appear."""
     groups = {}

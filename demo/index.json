@@ -24,7 +24,7 @@
       {
         "name": "invoice_date",
         "truth": "2026-03-28",
-        "why": "The date belongs to the estimate: \"Estimate No. 5498 dated March 10, 2026.\" Gemini reported only \"dated\" as the label, so the label check never saw the word estimate. The invoice date is printed as \"Move Date\"."
+        "why": "The date belongs to the estimate: \"Estimate No. 5498 dated March 10, 2026.\" Gemini reported only \"dated\" as the label, so the label check never saw the word estimate. The answer key counts \"Move Date\" as the invoice date. That label is open to debate, but the estimate date is wrong either way."
       }
     ]
   },

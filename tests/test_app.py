@@ -68,6 +68,17 @@ def test_every_example_opens(monkeypatch):
 
 # ---------- Review ----------
 
+@pytest.mark.parametrize("item", INDEX, ids=lambda item: item["title"])
+def test_section_counts_add_up_to_the_totals(monkeypatch, item):
+    app = open_page(monkeypatch, "demo")
+    app.button_group[0].set_value(item["title"]).run()
+    fields = json.loads(Path(f"demo/{item['id']}.json").read_text())["fields"]
+    flagged = sum(field["review"] for field in fields)
+    titles = headings(app) + [box.label for box in app.expander]
+    assert f"Accepted automatically ({len(fields) - flagged})" in titles
+    assert (f"Needs review ({flagged})" in titles) == (flagged > 0)
+
+
 def test_mark_as_missing_then_undo(monkeypatch):
     app = open_page(monkeypatch, "demo")
     assert "Needs review (1)" in headings(app)
@@ -150,23 +161,43 @@ def test_drop_compares_rates():
     assert metrics.drop((40, 100), (20, 200)) == "75%"
 
 
-def test_pages_switch_to_the_final_test_when_it_exists(monkeypatch, tmp_path):
-    for method, split in [(metrics.OCR, "test"), (metrics.GEMINI, "test"), (metrics.GEMINI, "dev"),
-                          (metrics.DOCCHECK, "dev")]:
-        name = f"{method}_{split}.csv"
-        (tmp_path / name).write_text((metrics.RESULTS / name).read_text())
-    # A stand-in for the unfinished run. Only the layout is tested here, not the numbers.
-    (tmp_path / f"{metrics.DOCCHECK}_test.csv").write_text(
-        (metrics.RESULTS / f"{metrics.DOCCHECK}_dev.csv").read_text())
-    load = metrics.load
-    monkeypatch.setattr(metrics, "load", lambda method, split: load(method, split, tmp_path))
+def test_relative_and_absolute_reductions_are_different_numbers():
+    rates = [(40, 1000), (10, 1000)]
+    assert metrics.drop(*rates) == "75%"
+    assert metrics.points(*rates) == "3.0"
+
+
+@pytest.fixture
+def stand_in_run(monkeypatch, tmp_path):
+    """Replace the unfinished test run with changed baseline rows. Only the page is tested, not the numbers."""
     from web import pages
-    pages.saved_run.clear()
-    try:
-        assert "in progress" not in page_text(open_page(monkeypatch, "evaluation"))
-        assert "fewer silent errors" in page_text(open_page(monkeypatch, "overview"))
-    finally:
+    load = metrics.load
+
+    def use(rows):
+        monkeypatch.setattr(metrics, "load", lambda method, split: rows if (method, split) == (
+            metrics.DOCCHECK, "test") else load(method, split))
         pages.saved_run.clear()
+    rows = [dict(row, review="yes" if row["result"] == "fabricated" else "")
+            for row in load(metrics.GEMINI, "test")]
+    yield use, rows
+    pages.saved_run.clear()
+
+
+def test_pages_switch_to_the_final_test_when_it_is_complete(monkeypatch, stand_in_run):
+    use, rows = stand_in_run
+    use(rows)
+    home, results = page_text(open_page(monkeypatch, "overview")), page_text(open_page(monkeypatch, "evaluation"))
+    assert "in progress" not in results and "Effect of DocCheck" not in results
+    assert "relative reduction in silent errors compared with Gemini alone (64 to 25)" in home
+    assert "of automatically accepted fields are correct" in home and "human review" in home
+    assert "Final test on 240 synthetic documents and 1,680 fields" in home
+
+
+def test_an_incomplete_test_run_is_not_shown(monkeypatch, stand_in_run):
+    use, rows = stand_in_run
+    use(rows[:560])
+    assert "in progress" in page_text(open_page(monkeypatch, "evaluation"))
+    assert "relative reduction" not in page_text(open_page(monkeypatch, "overview"))
 
 
 def test_locate_prefers_the_right_context():

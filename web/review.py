@@ -180,6 +180,14 @@ def source_panel(doc_id, image, fields, made, tags):
          + (f" Highlighted: {nice(focus).lower()}." if focus else ""), "dc-small")
 
 
+def table_line(field):
+    """The table is one of the counted fields, so it is listed with the others. It is shown below them."""
+    rows = len(field["rows"])
+    st.html(f'<div class="dc-row"><span class="dc-label">{escape(nice(field["name"]))}</span></div>'
+            f'<p class="dc-text">{rows} row{"" if rows == 1 else "s"}, shown in the table below. '
+            "The whole table counts as one field.</p>")
+
+
 def table_panel(doc_id, field, made):
     value, status = current(field, made)
     heading(field, status, ())
@@ -202,11 +210,11 @@ def workspace(doc_id, image, document, wrong=()):
     status = {field["name"]: current(field, made)[1] for field in fields}
     tags = numbers(fields, made)
     tag = {name: html for name, (_, html) in tags.items()}
-    single = sorted((field for field in fields if field["type"] != "list"),
-                    key=lambda field: tags.get(field["name"], (len(fields),))[0])
-    waiting = [field for field in single if status[field["name"]] == "needs review"]
-    done = [field for field in single if status[field["name"]] in PERSON]
-    accepted = [field for field in single if status[field["name"]] == "accepted"]
+    listed = sorted(fields, key=lambda field: (field["type"] == "list",
+                                               tags.get(field["name"], (len(fields),))[0]))
+    waiting = [field for field in listed if status[field["name"]] == "needs review"]
+    done = [field for field in listed if status[field["name"]] in PERSON]
+    accepted = [field for field in listed if status[field["name"]] == "accepted"]
     counts = list(status.values())
     open_count = counts.count("needs review")
 
@@ -236,21 +244,32 @@ def workspace(doc_id, image, document, wrong=()):
             for field in waiting:
                 key = f"{doc_id}-{field['name']}"
                 with st.container(key=f"card-{key}"):
-                    open_card(doc_id, field, key, wrong, tag.get(field["name"], ""))
+                    if field["type"] == "list":
+                        table_line(field)
+                    else:
+                        open_card(doc_id, field, key, wrong, tag.get(field["name"], ""))
         if done:
             st.subheader(f"Decided by you ({len(done)})", anchor=False)
             for field in done:
                 key = f"{doc_id}-{field['name']}"
                 with st.container(key=f"card-{key}"):
-                    done_card(doc_id, field, key, *current(field, made), wrong, tag.get(field["name"], ""))
+                    if field["type"] == "list":
+                        table_line(field)
+                    else:
+                        done_card(doc_id, field, key, *current(field, made), wrong,
+                                  tag.get(field["name"], ""))
         if accepted:
             with st.expander(f"Accepted automatically ({len(accepted)})", expanded=True,
                              key=f"{doc_id}-accepted"):
-                text("These passed the checks. That does not prove they are correct. Type to change a value.", "dc-small")
+                text("These passed the checks. That does not prove they are correct. Type to change a value.",
+                     "dc-small")
                 for field in accepted:
                     key = f"{doc_id}-{field['name']}"
                     with st.container(key=f"line-{key}", gap="xsmall"):
-                        accepted_row(doc_id, field, key, wrong, tag.get(field["name"], ""))
+                        if field["type"] == "list":
+                            table_line(field)
+                        else:
+                            accepted_row(doc_id, field, key, wrong, tag.get(field["name"], ""))
 
     tables = [field for field in fields if field["type"] == "list"]
     if tables:

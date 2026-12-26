@@ -40,7 +40,7 @@ def tag_place(gray, box, size, taken):
 
 
 def mark(image, boxes):
-    """Outline and number the evidence. boxes: (list of boxes, hex color, is it selected, number)."""
+    """Outline and number the evidence. boxes: (list of boxes, hex color, is it selected, number or None)."""
     page = image.convert("RGB")
     draw = ImageDraw.Draw(page, "RGBA")
     gray = image.convert("L")
@@ -51,7 +51,7 @@ def mark(image, boxes):
         for left, top, right, bottom in field_boxes:
             draw.rectangle([left - pad, top - pad, right + pad, bottom + pad], outline=rgb,
                            width=line * 2 if selected else line, fill=(*rgb, 50) if selected else None)
-        if field_boxes:
+        if field_boxes and number:
             box = field_boxes[0]
             x, y = tag_place(gray, (box[0] - pad, box[1] - pad, box[2] + pad, box[3] + pad), size, taken)
             taken.append((x, y, x + size, y + size))
