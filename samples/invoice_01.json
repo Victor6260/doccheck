@@ -1,0 +1,28 @@
+{
+  "vendor_name": "Maple Street Office Supply",
+  "invoice_number": "INV-20418",
+  "invoice_date": "2026-09-14",
+  "subtotal": "305.50",
+  "tax": "18.33",
+  "total": "323.83",
+  "line_items": [
+    {
+      "description": "Copy paper, case",
+      "quantity": 4,
+      "unit_price": "38.50",
+      "amount": "154.00"
+    },
+    {
+      "description": "Gel pens, box of 12",
+      "quantity": 6,
+      "unit_price": "11.25",
+      "amount": "67.50"
+    },
+    {
+      "description": "Desk lamp",
+      "quantity": 2,
+      "unit_price": "42.00",
+      "amount": "84.00"
+    }
+  ]
+}

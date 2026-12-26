@@ -1,0 +1,22 @@
+{
+  "vendor_name": "Bluefin Web Studio",
+  "invoice_number": "2026-0077",
+  "invoice_date": "2026-10-03",
+  "subtotal": "1416.00",
+  "tax": "0.00",
+  "total": "1416.00",
+  "line_items": [
+    {
+      "description": "Landing page design",
+      "quantity": 1,
+      "unit_price": "1200.00",
+      "amount": "1200.00"
+    },
+    {
+      "description": "Hosting, monthly",
+      "quantity": 12,
+      "unit_price": "18.00",
+      "amount": "216.00"
+    }
+  ]
+}

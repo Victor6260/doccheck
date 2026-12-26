@@ -1,0 +1,28 @@
+{
+  "vendor_name": "Harbor Lane Catering",
+  "invoice_number": "HL/5531",
+  "invoice_date": "2026-11-21",
+  "subtotal": "686.25",
+  "tax": "54.90",
+  "total": "741.15",
+  "line_items": [
+    {
+      "description": "Lunch boxes",
+      "quantity": 35,
+      "unit_price": "14.75",
+      "amount": "516.25"
+    },
+    {
+      "description": "Coffee service",
+      "quantity": 2,
+      "unit_price": "65.00",
+      "amount": "130.00"
+    },
+    {
+      "description": "Delivery",
+      "quantity": 1,
+      "unit_price": "40.00",
+      "amount": "40.00"
+    }
+  ]
+}
