@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Marguerite Solvander\",\n  \"member_id\": \"KF66201884\",\n  \"auth_number\": \"KDL.0077.42\",\n  \"service\": \"Diabetes self-management training\",\n  \"approved_visits\": 5,\n  \"start_date\": \"2025-10-01\",\n  \"end_date\": \"2026-03-31\"\n}",
+  "api_seconds": 2.43,
+  "input_tokens": 1215,
+  "output_tokens": 114
+}

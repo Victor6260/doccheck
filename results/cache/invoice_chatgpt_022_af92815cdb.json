@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Oatcrest Roastery Equipment\",\n  \"invoice_number\": \"RO-26-11-044B\",\n  \"invoice_date\": \"2026-11-30\",\n  \"subtotal\": 4651.30,\n  \"tax\": 290.71,\n  \"total\": 4942.01,\n  \"line_items\": [\n    {\n      \"description\": \"Countertop sample coffee roaster\",\n      \"quantity\": 1,\n      \"unit_price\": 3680.00,\n      \"amount\": 3680.00\n    },\n    {\n      \"description\": \"Stainless cooling tray\",\n      \"quantity\": 2,\n      \"unit_price\": 146.00,\n      \"amount\": 292.00\n    },\n    {\n      \"description\": \"Replacement chaff screen\",\n      \"quantity\": 4,\n      \"unit_price\": 19.95,\n      \"amount\": 79.80\n    },\n    {\n      \"description\": \"Temperature probe kit\",\n      \"quantity\": 1,\n      \"unit_price\": 189.50,\n      \"amount\": 189.50\n    },\n    {\n      \"description\": \"Bench setup and test roast\",\n      \"quantity\": 1,\n      \"unit_price\": 240.00,\n      \"amount\": 240.00\n    },\n    {\n      \"description\": \"Operator orientation, per hour\",\n      \"quantity\": 2,\n      \"unit_price\": 85.00,\n      \"amount\": 170.00\n    }\n  ]\n}",
+  "api_seconds": 1.83,
+  "input_tokens": 1264,
+  "output_tokens": 424
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Ottoline Greavesby\",\n  \"member_id\": \"SEP-770034-01\",\n  \"auth_number\": \"POOL-A-5128\",\n  \"service\": \"Custom orthotic fitting\",\n  \"approved_visits\": 2,\n  \"start_date\": \"2026-07-06\",\n  \"end_date\": null\n}",
+  "api_seconds": 1.59,
+  "input_tokens": 1215,
+  "output_tokens": 102
+}

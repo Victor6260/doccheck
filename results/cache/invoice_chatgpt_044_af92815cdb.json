@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Brindlecrest Trail Outfitters\",\n  \"invoice_number\": \"T0051287\",\n  \"invoice_date\": \"2025-04-08\",\n  \"subtotal\": 1567.15,\n  \"tax\": 105.78,\n  \"total\": 1672.93,\n  \"line_items\": [\n    {\n      \"description\": \"Two person backpacking tent\",\n      \"quantity\": 6,\n      \"unit_price\": 147.50,\n      \"amount\": 885.00\n    },\n    {\n      \"description\": \"Tent footprint\",\n      \"quantity\": 6,\n      \"unit_price\": 22.95,\n      \"amount\": 137.70\n    },\n    {\n      \"description\": \"Foam sleeping pad\",\n      \"quantity\": 12,\n      \"unit_price\": 19.85,\n      \"amount\": 238.20\n    },\n    {\n      \"description\": \"Dry bag, 20 liter\",\n      \"quantity\": 12,\n      \"unit_price\": 16.40,\n      \"amount\": 196.80\n    },\n    {\n      \"description\": \"Reflective guy line, 50 foot spool\",\n      \"quantity\": 3,\n      \"unit_price\": 9.75,\n      \"amount\": 29.25\n    },\n    {\n      \"description\": \"Aluminum tent stakes, pack of 8\",\n      \"quantity\": 4,\n      \"unit_price\": 11.20,\n      \"amount\": 44.80\n    },\n    {\n      \"description\": \"Mesh equipment sack\",\n      \"quantity\": 6,\n      \"unit_price\": 5.90,\n      \"amount\": 35.40\n    }\n  ]\n}",
+  "api_seconds": 1.71,
+  "input_tokens": 1264,
+  "output_tokens": 471
+}

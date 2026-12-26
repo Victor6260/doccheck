@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.8-flash",
+  "text": "{\n  \"patient_name\": \"Otis Fenlow\",\n  \"member_id\": null,\n  \"auth_number\": \"FD-85106\",\n  \"service\": \"pediatric feeding therapy\",\n  \"approved_visits\": 14,\n  \"start_date\": \"2025-06-02\",\n  \"end_date\": \"2025-09-12\"\n}",
+  "seconds": 128.01,
+  "input_tokens": 1215,
+  "output_tokens": 362
+}

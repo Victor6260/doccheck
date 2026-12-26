@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Pim and Thistle Bakery\",\n  \"invoice_number\": \"W-0586\",\n  \"invoice_date\": \"2025-02-11\",\n  \"subtotal\": 456.40,\n  \"tax\": 9.13,\n  \"total\": 465.53,\n  \"line_items\": [\n    {\n      \"description\": \"Sourdough loaf, 2 lb\",\n      \"quantity\": 24,\n      \"unit_price\": 4.60,\n      \"amount\": 110.40\n    },\n    {\n      \"description\": \"Butter croissant, unbaked, frozen\",\n      \"quantity\": 96,\n      \"unit_price\": 1.35,\n      \"amount\": 129.60\n    },\n    {\n      \"description\": \"Seeded rye loaf\",\n      \"quantity\": 12,\n      \"unit_price\": 4.95,\n      \"amount\": 59.40\n    },\n    {\n      \"description\": \"Cinnamon morning bun, tray of 15\",\n      \"quantity\": 3,\n      \"unit_price\": 27.00,\n      \"amount\": 81.00\n    },\n    {\n      \"description\": \"Burger bun, brioche, dozen\",\n      \"quantity\": 8,\n      \"unit_price\": 9.50,\n      \"amount\": 76.00\n    }\n  ]\n}",
+  "api_seconds": 1.72,
+  "input_tokens": 1264,
+  "output_tokens": 368
+}

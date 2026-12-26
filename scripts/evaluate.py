@@ -2,12 +2,14 @@
 
 Run from the project root:  python -m scripts.evaluate baseline
 
+Add --limit 5 for a quick trial on 5 documents, which is not saved as a result.
 Saves every single judgement to results/<method>_<split>.csv for error analysis.
 """
 import argparse
 import csv
 import importlib
 import json
+import os
 import time
 from collections import Counter
 from pathlib import Path
@@ -47,15 +49,26 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("method", help="a module in doccheck/ with an extract function")
     parser.add_argument("--split", choices=["dev", "test"], default="dev")
+    parser.add_argument("--limit", type=int, help="only try this many dev documents")
+    parser.add_argument("--model", help="Gemini model to use, for example gemini-3.5-flash-lite")
     args = parser.parse_args()
-    output = RESULTS / f"{args.method}_{args.split}.csv"
+    if args.limit and args.split == "test":
+        raise SystemExit("--limit only works on the dev set.")
+    if args.model:
+        os.environ["DOCCHECK_MODEL"] = args.model
+    method = importlib.import_module(f"doccheck.{args.method}")
+    # Results of different models go into different files.
+    name = f"{args.method}_{method.MODEL}" if hasattr(method, "MODEL") else args.method
+    output = RESULTS / f"{name}_{args.split}.csv"
     if args.split == "test" and output.exists():
         raise SystemExit(f"{output} exists. The test set is only run once per method.")
 
-    extract = importlib.import_module(f"doccheck.{args.method}").extract
     models = {t: load_schema(f"schemas/{t}.yaml") for t in ("invoice", "prior_auth")}
     with open(DATA / "manifest.csv") as file:
         documents = [row for row in csv.DictReader(file) if row["split"] == args.split]
+    if args.limit:  # spread the trial over different kinds of documents
+        step = len(documents) / args.limit
+        documents = [documents[int(i * step + step / 2)] for i in range(args.limit)]
 
     results = []
     start = time.time()
@@ -64,7 +77,7 @@ def main():
         model = models[doc["doc_type"]]
         answer = json.loads((DATA / "answers" / f"{doc['id']}.json").read_text())
         expected = to_types(model, answer)
-        predicted = to_types(model, extract(DATA / "docs" / f"{doc['id']}.pdf", doc["doc_type"]))
+        predicted = to_types(model, method.extract(DATA / "docs" / f"{doc['id']}.pdf", doc["doc_type"]))
         for field in expected:
             results.append({
                 "id": doc["id"], "doc_type": doc["doc_type"], "source": doc["source"],
@@ -73,12 +86,8 @@ def main():
                 "expected": expected[field], "predicted": predicted[field]})
     seconds = (time.time() - start) / len(documents)
 
-    RESULTS.mkdir(exist_ok=True)
-    with open(output, "w", newline="") as file:
-        writer = csv.DictWriter(file, fieldnames=results[0])
-        writer.writeheader()
-        writer.writerows(results)
-    print(f"\r{args.method} on {args.split}: {len(documents)} documents, {seconds:.1f} s each")
+    speed = method.report() if hasattr(method, "report") else f"{seconds:.1f} s per document"
+    print(f"\r{name} on {args.split}: {len(documents)} documents\n{speed}")
     print_table("overall", results, None)
     print_table("by condition", results, "condition")
     print_table("by type", results, "doc_type")
@@ -87,6 +96,14 @@ def main():
     empty = [r for r in results if r["expected"] is None]
     made_up = sum(r["result"] == "fabricated" for r in empty)
     print(f"\nFields that were not in the document: {len(empty)}. Made up: {made_up}.")
+    if args.limit:
+        print("Trial run, so no results file was saved.")
+        return
+    RESULTS.mkdir(exist_ok=True)
+    with open(output, "w", newline="") as file:
+        writer = csv.DictWriter(file, fieldnames=results[0])
+        writer.writeheader()
+        writer.writerows(results)
     print(f"Details saved to {output}")
 
 

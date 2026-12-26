@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.8-flash",
+  "text": "{\n  \"vendor_name\": \"Brackwater Towing\",\n  \"invoice_number\": \"T-77093\",\n  \"invoice_date\": \"2025-09-21\",\n  \"subtotal\": 266.5,\n  \"tax\": 0.0,\n  \"total\": 266.5,\n  \"line_items\": [\n    {\n      \"description\": \"Hook-up fee, light duty\",\n      \"quantity\": 1,\n      \"unit_price\": 95.0,\n      \"amount\": 95.0\n    },\n    {\n      \"description\": \"Mileage, per loaded mile\",\n      \"quantity\": 27,\n      \"unit_price\": 4.5,\n      \"amount\": 121.5\n    },\n    {\n      \"description\": \"After hours surcharge\",\n      \"quantity\": 1,\n      \"unit_price\": 50.0,\n      \"amount\": 50.0\n    }\n  ]\n}",
+  "seconds": 191.24,
+  "input_tokens": 1264,
+  "output_tokens": 560
+}

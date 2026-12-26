@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Fitzgerald Umberleigh\",\n  \"member_id\": null,\n  \"auth_number\": \"YB/26/70094\",\n  \"service\": \"Neuropsychological evaluation\",\n  \"approved_visits\": 3,\n  \"start_date\": \"2026-10-19\",\n  \"end_date\": \"2027-01-18\"\n}",
+  "api_seconds": 2.72,
+  "input_tokens": 1215,
+  "output_tokens": 104
+}

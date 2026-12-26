@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Thornapple Accounting Group\",\n  \"invoice_number\": \"10277-26\",\n  \"invoice_date\": \"2026-01-23\",\n  \"subtotal\": 632.50,\n  \"tax\": 0.00,\n  \"total\": 632.50,\n  \"line_items\": [\n    {\n      \"description\": \"Monthly bookkeeping, December\",\n      \"quantity\": 1,\n      \"unit_price\": 425.00,\n      \"amount\": 425.00\n    },\n    {\n      \"description\": \"Payroll processing, per employee\",\n      \"quantity\": 19,\n      \"unit_price\": 6.50,\n      \"amount\": 123.50\n    },\n    {\n      \"description\": \"Year-end contractor forms, each\",\n      \"quantity\": 7,\n      \"unit_price\": 12.00,\n      \"amount\": 84.00\n    }\n  ]\n}",
+  "api_seconds": 3.02,
+  "input_tokens": 1264,
+  "output_tokens": 259
+}

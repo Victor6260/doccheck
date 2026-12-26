@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Mothwick Film Lab\",\n  \"invoice_number\": \"MFL25100577\",\n  \"invoice_date\": \"2025-10-10\",\n  \"subtotal\": 508.60,\n  \"tax\": 40.69,\n  \"total\": 549.29,\n  \"line_items\": [\n    {\n      \"description\": \"Black and white film processing, per roll\",\n      \"quantity\": 14,\n      \"unit_price\": 11.50,\n      \"amount\": 161.00\n    },\n    {\n      \"description\": \"High resolution scan, per negative\",\n      \"quantity\": 37,\n      \"unit_price\": 2.95,\n      \"amount\": 109.15\n    },\n    {\n      \"description\": \"Archival negative sleeve\",\n      \"quantity\": 14,\n      \"unit_price\": 0.80,\n      \"amount\": 11.20\n    },\n    {\n      \"description\": \"Contact sheet, 8 by 10 inch\",\n      \"quantity\": 14,\n      \"unit_price\": 6.75,\n      \"amount\": 94.50\n    },\n    {\n      \"description\": \"Luster print, 16 by 20 inch\",\n      \"quantity\": 5,\n      \"unit_price\": 24.90,\n      \"amount\": 124.50\n    },\n    {\n      \"description\": \"Rigid print mailer\",\n      \"quantity\": 1,\n      \"unit_price\": 8.25,\n      \"amount\": 8.25\n    }\n  ]\n}",
+  "api_seconds": 3.37,
+  "input_tokens": 1264,
+  "output_tokens": 428
+}

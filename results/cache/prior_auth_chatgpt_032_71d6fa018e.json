@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Ansel Prynwood\",\n  \"member_id\": \"BWM00260751\",\n  \"auth_number\": \"VEST/00187\",\n  \"service\": \"vestibular rehabilitation\",\n  \"approved_visits\": 10,\n  \"start_date\": \"2026-04-15\",\n  \"end_date\": null\n}",
+  "api_seconds": 1.75,
+  "input_tokens": 1215,
+  "output_tokens": 100
+}

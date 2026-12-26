@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Twillbarrow Linen Service\",\n  \"invoice_number\": \"502-001867\",\n  \"invoice_date\": \"2025-11-14\",\n  \"subtotal\": 275.00,\n  \"tax\": 19.94,\n  \"total\": 294.94,\n  \"line_items\": [\n    {\n      \"description\": \"Wash and press banquet tablecloth\",\n      \"quantity\": 28,\n      \"unit_price\": 4.65,\n      \"amount\": 130.20\n    },\n    {\n      \"description\": \"Launder white dinner napkin\",\n      \"quantity\": 240,\n      \"unit_price\": 0.38,\n      \"amount\": 91.20\n    },\n    {\n      \"description\": \"Replace torn chair sash\",\n      \"quantity\": 6,\n      \"unit_price\": 3.10,\n      \"amount\": 18.60\n    },\n    {\n      \"description\": \"Extra collection on event night\",\n      \"quantity\": 1,\n      \"unit_price\": 35.00,\n      \"amount\": 35.00\n    }\n  ]\n}",
+  "api_seconds": 3.85,
+  "input_tokens": 1264,
+  "output_tokens": 310
+}

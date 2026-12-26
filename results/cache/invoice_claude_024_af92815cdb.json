@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Hobart Glen Landscaping and Snow Removal\",\n  \"invoice_number\": \"HG 2217\",\n  \"invoice_date\": \"2025-03-05\",\n  \"subtotal\": 2092.00,\n  \"tax\": 132.84,\n  \"total\": 2224.84,\n  \"line_items\": [\n    {\n      \"description\": \"Parking lot plowing, per visit\",\n      \"quantity\": 5,\n      \"unit_price\": 240.00,\n      \"amount\": 1200.00\n    },\n    {\n      \"description\": \"Walkway shoveling, per visit\",\n      \"quantity\": 5,\n      \"unit_price\": 65.00,\n      \"amount\": 325.00\n    },\n    {\n      \"description\": \"Ice melt, 50 lb bag, applied\",\n      \"quantity\": 18,\n      \"unit_price\": 31.50,\n      \"amount\": 567.00\n    }\n  ]\n}",
+  "api_seconds": 1.73,
+  "input_tokens": 1264,
+  "output_tokens": 275
+}

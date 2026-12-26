@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Yarrow and Finch Tutoring\",\n  \"invoice_number\": \"YF-AUG25-12\",\n  \"invoice_date\": \"2025-09-08\",\n  \"subtotal\": 520.00,\n  \"tax\": 0.00,\n  \"total\": 520.00,\n  \"line_items\": [\n    {\n      \"description\": \"Algebra tutoring, 60 minute session\",\n      \"quantity\": 8,\n      \"unit_price\": 62.00,\n      \"amount\": 496.00\n    },\n    {\n      \"description\": \"Workbook, algebra level 2\",\n      \"quantity\": 1,\n      \"unit_price\": 24.00,\n      \"amount\": 24.00\n    }\n  ]\n}",
+  "api_seconds": 1.64,
+  "input_tokens": 1264,
+  "output_tokens": 211
+}

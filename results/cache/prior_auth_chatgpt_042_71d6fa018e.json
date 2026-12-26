@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": \"Isla Quillstone\",\n  \"member_id\": \"CBH-81156009\",\n  \"auth_number\": \"RDX.CB.00528\",\n  \"service\": \"CT scan of the sinuses\",\n  \"approved_visits\": 1,\n  \"start_date\": \"2025-03-03\",\n  \"end_date\": \"2025-04-02\"\n}",
+  "api_seconds": 1.7,
+  "input_tokens": 1215,
+  "output_tokens": 115
+}

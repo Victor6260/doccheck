@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Greypaddle Ice Rink Services\",\n  \"invoice_number\": \"2026W02-013\",\n  \"invoice_date\": \"2026-01-09\",\n  \"subtotal\": 893.00,\n  \"tax\": 71.44,\n  \"total\": 964.44,\n  \"line_items\": [\n    {\n      \"description\": \"Ice resurfacing between practice sessions, per pass\",\n      \"quantity\": 21,\n      \"unit_price\": 34.00,\n      \"amount\": 714.00\n    },\n    {\n      \"description\": \"Sharpen resurfacer blade\",\n      \"quantity\": 1,\n      \"unit_price\": 76.50,\n      \"amount\": 76.50\n    },\n    {\n      \"description\": \"Replace rubber gate threshold\",\n      \"quantity\": 2,\n      \"unit_price\": 51.25,\n      \"amount\": 102.50\n    }\n  ]\n}",
+  "api_seconds": 2.28,
+  "input_tokens": 1264,
+  "output_tokens": 268
+}

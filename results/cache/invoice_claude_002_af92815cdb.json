@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Solvane Industrial Adhesives\",\n  \"invoice_number\": \"SIA-90-88124-01\",\n  \"invoice_date\": \"2025-10-06\",\n  \"subtotal\": 4183.20,\n  \"tax\": 186.15,\n  \"total\": 4369.35,\n  \"line_items\": [\n    {\n      \"description\": \"Two-part epoxy, 5 gallon kit\",\n      \"quantity\": 9,\n      \"unit_price\": 386.00,\n      \"amount\": 3474.00\n    },\n    {\n      \"description\": \"Static mixing nozzle, bag of 50\",\n      \"quantity\": 4,\n      \"unit_price\": 71.20,\n      \"amount\": 284.80\n    },\n    {\n      \"description\": \"Solvent cleaner, 1 gallon\",\n      \"quantity\": 12,\n      \"unit_price\": 29.95,\n      \"amount\": 359.40\n    },\n    {\n      \"description\": \"Hazardous material handling\",\n      \"quantity\": 1,\n      \"unit_price\": 65.00,\n      \"amount\": 65.00\n    }\n  ]\n}",
+  "api_seconds": 1.96,
+  "input_tokens": 1264,
+  "output_tokens": 333
+}

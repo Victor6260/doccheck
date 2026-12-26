@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Kitebriar Locker Maintenance\",\n  \"invoice_number\": \"KBM 260811-05\",\n  \"invoice_date\": \"2026-08-11\",\n  \"subtotal\": 413.25,\n  \"tax\": 28.93,\n  \"total\": 442.18,\n  \"line_items\": [\n    {\n      \"description\": \"Replace recessed locker latch\",\n      \"quantity\": 11,\n      \"unit_price\": 23.75,\n      \"amount\": 261.25\n    },\n    {\n      \"description\": \"Realign locker doors in east corridor\",\n      \"quantity\": 16,\n      \"unit_price\": 9.50,\n      \"amount\": 152.00\n    }\n  ]\n}",
+  "api_seconds": 2.51,
+  "input_tokens": 1264,
+  "output_tokens": 214
+}

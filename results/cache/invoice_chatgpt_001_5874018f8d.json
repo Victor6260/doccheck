@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.8-flash",
+  "text": "{\n  \"vendor_name\": \"North Gable Clocktower Access\",\n  \"invoice_number\": \"25-1047/INS\",\n  \"invoice_date\": \"2025-10-27\",\n  \"subtotal\": 1875.0,\n  \"tax\": 103.13,\n  \"total\": 1978.13,\n  \"line_items\": [\n    {\n      \"description\": \"Rope access inspection and photo report for four clock faces\",\n      \"quantity\": 1,\n      \"unit_price\": 1875.0,\n      \"amount\": 1875.0\n    }\n  ]\n}",
+  "seconds": 177.1,
+  "input_tokens": 1264,
+  "output_tokens": 588
+}

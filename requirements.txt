@@ -6,3 +6,5 @@ pypdfium2
 pillow
 numpy
 pytesseract
+google-genai
+python-dotenv

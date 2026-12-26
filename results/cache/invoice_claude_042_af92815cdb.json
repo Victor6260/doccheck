@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Hexley Street Coffee Roasters\",\n  \"invoice_number\": \"HSC25-1186\",\n  \"invoice_date\": \"2025-09-15\",\n  \"subtotal\": 1409.00,\n  \"tax\": 14.09,\n  \"total\": 1423.09,\n  \"line_items\": [\n    {\n      \"description\": \"House blend, whole bean, 5 lb bag\",\n      \"quantity\": 12,\n      \"unit_price\": 58.00,\n      \"amount\": 696.00\n    },\n    {\n      \"description\": \"Decaf, whole bean, 5 lb bag\",\n      \"quantity\": 3,\n      \"unit_price\": 63.50,\n      \"amount\": 190.50\n    },\n    {\n      \"description\": \"Espresso blend, whole bean, 5 lb bag\",\n      \"quantity\": 8,\n      \"unit_price\": 61.00,\n      \"amount\": 488.00\n    },\n    {\n      \"description\": \"Paper filters, 12 cup, pack of 1000\",\n      \"quantity\": 2,\n      \"unit_price\": 17.25,\n      \"amount\": 34.50\n    }\n  ]\n}",
+  "api_seconds": 4.03,
+  "input_tokens": 1264,
+  "output_tokens": 341
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": \"Kettlemere Wayfinding\",\n  \"invoice_number\": \"KM-0058-R1\",\n  \"invoice_date\": \"2025-07-07\",\n  \"subtotal\": 1454.00,\n  \"tax\": 130.86,\n  \"total\": 1584.86,\n  \"line_items\": [\n    {\n      \"description\": \"Raised letter room sign with tactile dots\",\n      \"quantity\": 18,\n      \"unit_price\": 44.50,\n      \"amount\": 801.00\n    },\n    {\n      \"description\": \"Double-sided corridor arrow sign\",\n      \"quantity\": 4,\n      \"unit_price\": 86.25,\n      \"amount\": 345.00\n    },\n    {\n      \"description\": \"Wall mount installation, per sign\",\n      \"quantity\": 22,\n      \"unit_price\": 14.00,\n      \"amount\": 308.00\n    }\n  ]\n}",
+  "api_seconds": 1.75,
+  "input_tokens": 1264,
+  "output_tokens": 270
+}
