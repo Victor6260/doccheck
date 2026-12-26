@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Velloraft Aerial Surveys\",\n    \"value\": \"Velloraft Aerial Surveys\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Billing Ref.:\",\n    \"quote\": \"Billing Ref.: AS.25.0312.B\",\n    \"value\": \"AS.25.0312.B\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Date of Invoice:\",\n    \"quote\": \"Date of Invoice: 03/12/2025\",\n    \"value\": \"2025-03-12\"\n  },\n  \"subtotal\": {\n    \"label\": \"Fees Before Tax\",\n    \"quote\": \"Fees Before Tax $2,450.00\",\n    \"value\": 2450.00\n  },\n  \"tax\": {\n    \"label\": \"Applicable Tax\",\n    \"quote\": \"Applicable Tax $0.00\",\n    \"value\": 0.00\n  },\n  \"total\": {\n    \"label\": \"Net Due\",\n    \"quote\": \"Net Due $2,450.00\",\n    \"value\": 2450.00\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Aerial contour survey of west retention basin\",\n      \"quantity\": 1,\n      \"unit_price\": 2450.00,\n      \"amount\": 2450.00\n    }\n  ]\n}",
+  "api_seconds": 1.97,
+  "input_tokens": 1424,
+  "output_tokens": 380
+}

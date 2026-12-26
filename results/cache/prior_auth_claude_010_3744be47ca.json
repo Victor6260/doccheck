@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"To\",\n    \"quote\": \"To Winifred Tarnesby\",\n    \"value\": \"Winifred Tarnesby\"\n  },\n  \"member_id\": {\n    \"label\": \"member ID\",\n    \"quote\": \"member ID GHH-9-150226\",\n    \"value\": \"GHH-9-150226\"\n  },\n  \"auth_number\": {\n    \"label\": \"authorization\",\n    \"quote\": \"authorization PAX0041188\",\n    \"value\": \"PAX0041188\"\n  },\n  \"service\": {\n    \"label\": \"services\",\n    \"quote\": \"Home health aide services\",\n    \"value\": \"Home health aide services\"\n  },\n  \"approved_visits\": {\n    \"label\": \"visit up to\",\n    \"quote\": \"visit up to 45\",\n    \"value\": 45\n  },\n  \"start_date\": {\n    \"label\": \"scheduled from\",\n    \"quote\": \"August 18, 2025\",\n    \"value\": \"2025-08-18\"\n  },\n  \"end_date\": {\n    \"label\": \"until\",\n    \"quote\": \"November 17, 2025\",\n    \"value\": \"2025-11-17\"\n  }\n}",
+  "api_seconds": 1.75,
+  "input_tokens": 1375,
+  "output_tokens": 343
+}

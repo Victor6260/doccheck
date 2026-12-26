@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Authorization is granted for\",\n    \"quote\": \"Authorization is granted for Cassius Embleworth\",\n    \"value\": \"Cassius Embleworth\"\n  },\n  \"member_id\": {\n    \"label\": \"member number\",\n    \"quote\": \"member number\\nDW-55120-C\",\n    \"value\": \"DW-55120-C\"\n  },\n  \"auth_number\": {\n    \"label\": \"authorization\",\n    \"quote\": \"authorization 0009183347\",\n    \"value\": \"0009183347\"\n  },\n  \"service\": {\n    \"label\": \"following service\",\n    \"quote\": \"following service: Work hardening program.\",\n    \"value\": \"Work hardening program\"\n  },\n  \"approved_visits\": {\n    \"label\": \"limited to\",\n    \"quote\": \"limited to\\n18 visits\",\n    \"value\": 18\n  },\n  \"start_date\": {\n    \"label\": \"between\",\n    \"quote\": \"between 07/14/2025\",\n    \"value\": \"2025-07-14\"\n  },\n  \"end_date\": {\n    \"label\": \"and\",\n    \"quote\": \"and 08/29/2025\",\n    \"value\": \"2025-08-29\"\n  }\n}",
+  "api_seconds": 1.77,
+  "input_tokens": 1375,
+  "output_tokens": 357
+}

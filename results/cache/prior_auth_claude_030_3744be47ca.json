@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"for\",\n    \"quote\": \"Ebenezer Quaintrell\",\n    \"value\": \"Ebenezer Quaintrell\"\n  },\n  \"member_id\": {\n    \"label\": \"PF\",\n    \"quote\": \"PF-7726-110\",\n    \"value\": \"PF-7726-110\"\n  },\n  \"auth_number\": {\n    \"label\": \"Authorization\",\n    \"quote\": \"Authorization: PBT-E-90417\",\n    \"value\": \"PBT-E-90417\"\n  },\n  \"service\": {\n    \"label\": \"Procedure\",\n    \"quote\": \"Procedure: Ultrasound-guided shoulder injection\",\n    \"value\": \"Ultrasound-guided shoulder injection\"\n  },\n  \"approved_visits\": {\n    \"label\": \"Visit limit\",\n    \"quote\": \"Visit limit: 1\",\n    \"value\": 1\n  },\n  \"start_date\": {\n    \"label\": \"Start\",\n    \"quote\": \"Start: 04/20/2026\",\n    \"value\": \"2026-04-20\"\n  },\n  \"end_date\": {\n    \"label\": \"End\",\n    \"quote\": \"End: 06/19/2026\",\n    \"value\": \"2026-06-19\"\n  }\n}",
+  "api_seconds": 4.12,
+  "input_tokens": 1383,
+  "output_tokens": 351
+}

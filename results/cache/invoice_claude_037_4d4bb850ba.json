@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Orrin Lake Water Testing Laboratory\",\n    \"value\": \"Orrin Lake Water Testing Laboratory\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Lab Invoice Number:\",\n    \"quote\": \"Lab Invoice Number: LAB-250623-017\",\n    \"value\": \"LAB-250623-017\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Samples received:\",\n    \"quote\": \"Samples received: 17 Jun 2025\",\n    \"value\": \"2025-06-17\"\n  },\n  \"subtotal\": {\n    \"label\": \"Testing Charges\",\n    \"quote\": \"Testing Charges $879.00\",\n    \"value\": 879.00\n  },\n  \"tax\": {\n    \"label\": \"Tax\",\n    \"quote\": \"Tax $0.00\",\n    \"value\": 0.00\n  },\n  \"total\": {\n    \"label\": \"Total Charges Due\",\n    \"quote\": \"Total Charges Due $879.00\",\n    \"value\": 879.00\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Coliform bacteria screen, per sample\",\n      \"quantity\": 12,\n      \"unit_price\": 32.00,\n      \"amount\": 384.00\n    },\n    {\n      \"description\": \"Lead and copper panel, per sample\",\n      \"quantity\": 6,\n      \"unit_price\": 58.00,\n      \"amount\": 348.00\n    },\n    {\n      \"description\": \"Nitrate analysis, per sample\",\n      \"quantity\": 6,\n      \"unit_price\": 24.50,\n      \"amount\": 147.00\n    }\n  ]\n}",
+  "api_seconds": 2.15,
+  "input_tokens": 1424,
+  "output_tokens": 474
+}

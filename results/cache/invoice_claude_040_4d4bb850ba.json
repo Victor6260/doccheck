@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Wickersham Falls Community Theater\",\n    \"value\": \"Wickersham Falls Community Theater\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Confirmation:\",\n    \"quote\": \"Confirmation: 7QK-331\",\n    \"value\": \"7QK-331\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Booked On:\",\n    \"quote\": \"Booked On: 02/02/2026\",\n    \"value\": \"2026-02-02\"\n  },\n  \"subtotal\": {\n    \"label\": \"Ticket Subtotal\",\n    \"quote\": \"Ticket Subtotal $606.00\",\n    \"value\": 606.00\n  },\n  \"tax\": {\n    \"label\": \"Admission Tax\",\n    \"quote\": \"Admission Tax $18.18\",\n    \"value\": 18.18\n  },\n  \"total\": {\n    \"label\": \"Total for Group\",\n    \"quote\": \"Total for Group $624.18\",\n    \"value\": 624.18\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Matinee ticket, student\",\n      \"quantity\": 58,\n      \"unit_price\": 9.00,\n      \"amount\": 522.00\n    },\n    {\n      \"description\": \"Matinee ticket, chaperone\",\n      \"quantity\": 6,\n      \"unit_price\": 14.00,\n      \"amount\": 84.00\n    }\n  ]\n}",
+  "api_seconds": 3.63,
+  "input_tokens": 1424,
+  "output_tokens": 411
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"request, Anselm Dockrey, and\",\n    \"quote\": \"request, Anselm Dockrey\",\n    \"value\": \"Anselm Dockrey\"\n  },\n  \"member_id\": {\n    \"label\": \"member ID\",\n    \"quote\": \"member ID FG-61-008823\",\n    \"value\": \"FG-61-008823\"\n  },\n  \"auth_number\": {\n    \"label\": \"quote\",\n    \"quote\": \"quote FGAP-39027\",\n    \"value\": \"FGAP-39027\"\n  },\n  \"service\": {\n    \"label\": \"Sleep study with\",\n    \"quote\": \"Sleep study with CPAP titration\",\n    \"value\": \"Sleep study with CPAP titration\"\n  },\n  \"approved_visits\": {\n    \"label\": \"limit of\",\n    \"quote\": \"limit of 2 visits\",\n    \"value\": 2\n  },\n  \"start_date\": {\n    \"label\": \"Between\",\n    \"quote\": \"Between 2025-06-16\",\n    \"value\": \"2025-06-16\"\n  },\n  \"end_date\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  }\n}",
+  "api_seconds": 1.47,
+  "input_tokens": 1375,
+  "output_tokens": 332
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Kestrelton Security Systems\",\n    \"value\": \"Kestrelton Security Systems\"\n  },\n  \"invoice_number\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"invoice_date\": {\n    \"label\": \"Billing Date:\",\n    \"quote\": \"Billing Date: 01 Aug 2025\",\n    \"value\": \"2025-08-01\"\n  },\n  \"subtotal\": {\n    \"label\": \"Current Charges\",\n    \"quote\": \"Current Charges $418.85\",\n    \"value\": 418.85\n  },\n  \"tax\": {\n    \"label\": \"Taxes and Fees\",\n    \"quote\": \"Taxes and Fees $27.23\",\n    \"value\": 27.23\n  },\n  \"total\": {\n    \"label\": \"Pay This Amount\",\n    \"quote\": \"Pay This Amount $446.08\",\n    \"value\": 446.08\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Alarm monitoring, quarterly\",\n      \"quantity\": 1,\n      \"unit_price\": 134.85,\n      \"amount\": 134.85\n    },\n    {\n      \"description\": \"Door contact sensor, wireless\",\n      \"quantity\": 5,\n      \"unit_price\": 33.0,\n      \"amount\": 165.0\n    },\n    {\n      \"description\": \"Keypad replacement, installed\",\n      \"quantity\": 1,\n      \"unit_price\": 119.0,\n      \"amount\": 119.0\n    }\n  ]\n}",
+  "api_seconds": 3.07,
+  "input_tokens": 1424,
+  "output_tokens": 439
+}

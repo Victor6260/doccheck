@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": null,\n    \"quote\": \"Percival Drayhurst\",\n    \"value\": \"Percival Drayhurst\"\n  },\n  \"member_id\": {\n    \"label\": \"Member ID\",\n    \"quote\": \"Member ID: SMB-18-44-902\",\n    \"value\": \"SMB-18-44-902\"\n  },\n  \"auth_number\": {\n    \"label\": \"Authorization number\",\n    \"quote\": \"Authorization number: 77-SM-0321\",\n    \"value\": \"77-SM-0321\"\n  },\n  \"service\": {\n    \"label\": \"Service\",\n    \"quote\": \"Service: Lymphedema treatment\",\n    \"value\": \"Lymphedema treatment\"\n  },\n  \"approved_visits\": {\n    \"label\": \"Approved visits\",\n    \"quote\": \"Approved visits: 15\",\n    \"value\": 15\n  },\n  \"start_date\": {\n    \"label\": \"Approved period\",\n    \"quote\": \"Approved period: 2025-09-22\",\n    \"value\": \"2025-09-22\"\n  },\n  \"end_date\": {\n    \"label\": \"Approved period\",\n    \"quote\": \"2025-12-19\",\n    \"value\": \"2025-12-19\"\n  }\n}",
+  "api_seconds": 2.1,
+  "input_tokens": 1375,
+  "output_tokens": 354
+}

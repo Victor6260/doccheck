@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Dear\",\n    \"quote\": \"Dear Eudora Hatherstone,\",\n    \"value\": \"Eudora Hatherstone\"\n  },\n  \"member_id\": {\n    \"label\": \"member ID, which is\",\n    \"quote\": \"member ID, which is WSA9034417A.\",\n    \"value\": \"WSA9034417A\"\n  },\n  \"auth_number\": {\n    \"label\": \"approval number, which is\",\n    \"quote\": \"approval number, which is 4478120-06.\",\n    \"value\": \"4478120-06\"\n  },\n  \"service\": {\n    \"label\": \"cover\",\n    \"quote\": \"cover Pulmonary rehabilitation,\",\n    \"value\": \"Pulmonary rehabilitation\"\n  },\n  \"approved_visits\": {\n    \"label\": \"visits\",\n    \"quote\": \"24 visits\",\n    \"value\": 24\n  },\n  \"start_date\": {\n    \"label\": \"first visit can be on\",\n    \"quote\": \"first visit can be on June 09, 2025\",\n    \"value\": \"2025-06-09\"\n  },\n  \"end_date\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  }\n}",
+  "api_seconds": 2.0,
+  "input_tokens": 1375,
+  "output_tokens": 340
+}

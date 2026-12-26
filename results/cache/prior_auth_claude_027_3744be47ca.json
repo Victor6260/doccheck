@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Dear\",\n    \"quote\": \"Dear Jocasta Merriwold\",\n    \"value\": \"Jocasta Merriwold\"\n  },\n  \"member_id\": {\n    \"label\": \"member ID\",\n    \"quote\": \"member ID CLH8842006\",\n    \"value\": \"CLH8842006\"\n  },\n  \"auth_number\": {\n    \"label\": \"CPR-\",\n    \"quote\": \"CPR-019-334\",\n    \"value\": \"CPR-019-334\"\n  },\n  \"service\": {\n    \"label\": \"approved. You are covered for 10 visits at the clinic named in your request. Those visits can begin\",\n    \"quote\": \"Fertility consultation and monitoring has been approved. You are covered for 10 visits at the clinic named in your request. Those visits can begin\",\n    \"value\": \"Fertility consultation and monitoring\"\n  },\n  \"approved_visits\": {\n    \"label\": \"covered for\",\n    \"quote\": \"covered for 10 visits\",\n    \"value\": 10\n  },\n  \"start_date\": {\n    \"label\": \"begin\",\n    \"quote\": \"begin 2026-01-19\",\n    \"value\": \"2026-01-19\"\n  },\n  \"end_date\": {\n    \"label\": \"stops on\",\n    \"quote\": \"stops on 2026-07-18\",\n    \"value\": \"2026-07-18\"\n  }\n}",
+  "api_seconds": 2.48,
+  "input_tokens": 1375,
+  "output_tokens": 393
+}

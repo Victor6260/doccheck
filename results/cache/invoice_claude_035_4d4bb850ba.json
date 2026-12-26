@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Zephyrine HVAC Services\",\n    \"value\": \"Zephyrine HVAC Services\"\n  },\n  \"invoice_number\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"invoice_date\": {\n    \"label\": \"Service Date:\",\n    \"quote\": \"Service Date: 12 May 2025\",\n    \"value\": \"2025-05-12\"\n  },\n  \"subtotal\": {\n    \"label\": \"Subtotal\",\n    \"quote\": \"Subtotal $893.05\",\n    \"value\": 893.05\n  },\n  \"tax\": {\n    \"label\": \"Sales Tax\",\n    \"quote\": \"Sales Tax $71.44\",\n    \"value\": 71.44\n  },\n  \"total\": {\n    \"label\": \"Total Amount Due\",\n    \"quote\": \"Total Amount Due $964.49\",\n    \"value\": 964.49\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Rooftop unit spring tune-up\",\n      \"quantity\": 4,\n      \"unit_price\": 159.0,\n      \"amount\": 636.0\n    },\n    {\n      \"description\": \"Pleated filter, 20 x 25 x 2, MERV 8\",\n      \"quantity\": 16,\n      \"unit_price\": 11.4,\n      \"amount\": 182.4\n    },\n    {\n      \"description\": \"Contactor, 30 amp, replaced on unit 3\",\n      \"quantity\": 1,\n      \"unit_price\": 74.65,\n      \"amount\": 74.65\n    }\n  ]\n}",
+  "api_seconds": 2.03,
+  "input_tokens": 1424,
+  "output_tokens": 460
+}

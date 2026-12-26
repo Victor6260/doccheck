@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"approved 8 for\",\n    \"quote\": \"approved 8 for Noemi Vantressle\",\n    \"value\": \"Noemi Vantressle\"\n  },\n  \"member_id\": {\n    \"label\": \"member\",\n    \"quote\": \"member LHN20250618\",\n    \"value\": \"LHN20250618\"\n  },\n  \"auth_number\": {\n    \"label\": \"authorization\",\n    \"quote\": \"authorization LK-PA-1042\",\n    \"value\": \"LK-PA-1042\"\n  },\n  \"service\": {\n    \"label\": \"visits of\",\n    \"quote\": \"12 visits of Pelvic floor therapy\",\n    \"value\": \"Pelvic floor therapy\"\n  },\n  \"approved_visits\": {\n    \"label\": \"reviewer approved\",\n    \"quote\": \"reviewer approved 8\",\n    \"value\": 8\n  },\n  \"start_date\": {\n    \"label\": \"can be used from\",\n    \"quote\": \"can be used from 01 Jul 2025\",\n    \"value\": \"2025-07-01\"\n  },\n  \"end_date\": {\n    \"label\": \"until\",\n    \"quote\": \"until 30 Sep 2025\",\n    \"value\": \"2025-09-30\"\n  }\n}",
+  "api_seconds": 3.1,
+  "input_tokens": 1375,
+  "output_tokens": 353
+}

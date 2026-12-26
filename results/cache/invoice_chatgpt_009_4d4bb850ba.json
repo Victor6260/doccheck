@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Plumvault\",\n    \"value\": \"Plumvault\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Invoice identifier\",\n    \"quote\": \"Invoice identifier: v25-009271\",\n    \"value\": \"v25-009271\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Created on\",\n    \"quote\": \"Created on: September 01, 2025\",\n    \"value\": \"2025-09-01\"\n  },\n  \"subtotal\": {\n    \"label\": \"Storage fees\",\n    \"quote\": \"Storage fees\\n$553.50\",\n    \"value\": 553.50\n  },\n  \"tax\": {\n    \"label\": \"Tax\",\n    \"quote\": \"Tax\\n$33.21\",\n    \"value\": 33.21\n  },\n  \"total\": {\n    \"label\": \"Amount due\",\n    \"quote\": \"Amount due\\n$586.71\",\n    \"value\": 586.71\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Climate controlled art storage, per crate per month\",\n      \"quantity\": 5,\n      \"unit_price\": 89.00,\n      \"amount\": 445.00\n    },\n    {\n      \"description\": \"Condition photographs at intake, per artwork\",\n      \"quantity\": 7,\n      \"unit_price\": 15.50,\n      \"amount\": 108.50\n    }\n  ]\n}",
+  "api_seconds": 1.82,
+  "input_tokens": 1424,
+  "output_tokens": 417
+}

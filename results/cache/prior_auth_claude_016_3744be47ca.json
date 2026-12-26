@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Dear\",\n    \"quote\": \"Dear Dashiell Cromfordly\",\n    \"value\": \"Dashiell Cromfordly\"\n  },\n  \"member_id\": {\n    \"label\": \"member ID\",\n    \"quote\": \"member ID, OMHT-E-20761\",\n    \"value\": \"OMHT-E-20761\"\n  },\n  \"auth_number\": {\n    \"label\": \"authorization\",\n    \"quote\": \"authorization\\n1100-25-6648\",\n    \"value\": \"1100-25-6648\"\n  },\n  \"service\": {\n    \"label\": \"receive\",\n    \"quote\": \"receive Post-surgical knee rehabilitation\",\n    \"value\": \"Post-surgical knee rehabilitation\"\n  },\n  \"approved_visits\": {\n    \"label\": \"approval includes\",\n    \"quote\": \"approval includes 14 visits\",\n    \"value\": 14\n  },\n  \"start_date\": {\n    \"label\": \"beginning\",\n    \"quote\": \"beginning 10/13/2025\",\n    \"value\": \"2025-10-13\"\n  },\n  \"end_date\": {\n    \"label\": \"runs out on\",\n    \"quote\": \"runs out on\\n01/12/2026\",\n    \"value\": \"2026-01-12\"\n  }\n}",
+  "api_seconds": 4.05,
+  "input_tokens": 1375,
+  "output_tokens": 364
+}

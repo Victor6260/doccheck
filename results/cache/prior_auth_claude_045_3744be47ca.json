@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Thank you for reaching out for support,\",\n    \"quote\": \"Thank you for reaching out for support, Beatrix Yarnolds.\",\n    \"value\": \"Beatrix Yarnolds\"\n  },\n  \"member_id\": {\n    \"label\": \"member ID\",\n    \"quote\": \"member ID TQ-305-88-117\",\n    \"value\": \"TQ-305-88-117\"\n  },\n  \"auth_number\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"service\": {\n    \"label\": \"approved for\",\n    \"quote\": \"approved for Outpatient mental health counseling\",\n    \"value\": \"Outpatient mental health counseling\"\n  },\n  \"approved_visits\": {\n    \"label\": \"approval allows\",\n    \"quote\": \"approval allows 26 visits\",\n    \"value\": 26\n  },\n  \"start_date\": {\n    \"label\": \"between\",\n    \"quote\": \"between 20 Oct 2025\",\n    \"value\": \"2025-10-20\"\n  },\n  \"end_date\": {\n    \"label\": \"and\",\n    \"quote\": \"and 19 Apr 2026\",\n    \"value\": \"2026-04-19\"\n  }\n}",
+  "api_seconds": 1.75,
+  "input_tokens": 1375,
+  "output_tokens": 341
+}

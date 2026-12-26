@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Lumenfall Photography\",\n    \"value\": \"Lumenfall Photography\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Ref\",\n    \"quote\": \"Ref: LF-MAR-09\",\n    \"value\": \"LF-MAR-09\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Shoot date\",\n    \"quote\": \"Shoot date: March 19, 2025\",\n    \"value\": \"2025-03-19\"\n  },\n  \"subtotal\": {\n    \"label\": \"Session Fees\",\n    \"quote\": \"Session Fees\\n$1,146.00\",\n    \"value\": 1146.00\n  },\n  \"tax\": {\n    \"label\": \"Tax\",\n    \"quote\": \"Tax\\n$57.30\",\n    \"value\": 57.30\n  },\n  \"total\": {\n    \"label\": \"Total Payable\",\n    \"quote\": \"Total Payable\\n$1,203.30\",\n    \"value\": 1203.30\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Product shoot, half day\",\n      \"quantity\": 1,\n      \"unit_price\": 750.00,\n      \"amount\": 750.00\n    },\n    {\n      \"description\": \"Retouched image, high resolution\",\n      \"quantity\": 22,\n      \"unit_price\": 18.00,\n      \"amount\": 396.00\n    }\n  ]\n}",
+  "api_seconds": 2.23,
+  "input_tokens": 1424,
+  "output_tokens": 412
+}

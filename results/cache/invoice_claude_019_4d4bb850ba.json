@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Nubbin Creek Farm\",\n    \"value\": \"Nubbin Creek Farm\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Invoice #\",\n    \"quote\": \"Invoice #: 183\",\n    \"value\": \"183\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Date:\",\n    \"quote\": \"Date: 04/19/2025\",\n    \"value\": \"04/19/2025\"\n  },\n  \"subtotal\": {\n    \"label\": \"Subtotal\",\n    \"quote\": \"Subtotal $483.00\",\n    \"value\": 483.0\n  },\n  \"tax\": {\n    \"label\": \"Tax\",\n    \"quote\": \"Tax $0.00\",\n    \"value\": 0.0\n  },\n  \"total\": {\n    \"label\": \"Total\",\n    \"quote\": \"Total $483.00\",\n    \"value\": 483.0\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Pasture eggs, dozen\",\n      \"quantity\": 40,\n      \"unit_price\": 5.25,\n      \"amount\": 210.0\n    },\n    {\n      \"description\": \"Spring lettuce mix, 3 lb box\",\n      \"quantity\": 10,\n      \"unit_price\": 21.0,\n      \"amount\": 210.0\n    },\n    {\n      \"description\": \"Radishes, bunch\",\n      \"quantity\": 36,\n      \"unit_price\": 1.75,\n      \"amount\": 63.0\n    }\n  ]\n}",
+  "api_seconds": 3.31,
+  "input_tokens": 1424,
+  "output_tokens": 435
+}

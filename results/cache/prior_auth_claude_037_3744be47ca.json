@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"We are writing to\",\n    \"quote\": \"Saoirse Pemberwick\",\n    \"value\": \"Saoirse Pemberwick\"\n  },\n  \"member_id\": {\n    \"label\": \"your ID,\",\n    \"quote\": \"your ID, IGH.774.2090\",\n    \"value\": \"IGH.774.2090\"\n  },\n  \"auth_number\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"service\": {\n    \"label\": \"Infusion therapy\",\n    \"quote\": \"Infusion therapy at home\",\n    \"value\": \"Infusion therapy at home\"\n  },\n  \"approved_visits\": {\n    \"label\": \"visits\",\n    \"quote\": \"12 visits\",\n    \"value\": 12\n  },\n  \"start_date\": {\n    \"label\": \"first no sooner than\",\n    \"quote\": \"July 21, 2025\",\n    \"value\": \"2025-07-21\"\n  },\n  \"end_date\": {\n    \"label\": \"last no later than\",\n    \"quote\": \"October 20, 2025\",\n    \"value\": \"2025-10-20\"\n  }\n}",
+  "api_seconds": 1.58,
+  "input_tokens": 1375,
+  "output_tokens": 328
+}

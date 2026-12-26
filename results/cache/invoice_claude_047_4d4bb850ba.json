@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Inkwell and Otter Print Shop\",\n    \"value\": \"Inkwell and Otter Print Shop\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Job/Invoice No.\",\n    \"quote\": \"Job/Invoice No. : J25-0714\",\n    \"value\": \"J25-0714\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Completed\",\n    \"quote\": \"Completed: 05/20/2025\",\n    \"value\": \"2025-05-20\"\n  },\n  \"subtotal\": {\n    \"label\": \"Print Subtotal\",\n    \"quote\": \"Print Subtotal $1,005.00\",\n    \"value\": 1005.00\n  },\n  \"tax\": {\n    \"label\": \"Sales Tax\",\n    \"quote\": \"Sales Tax $62.81\",\n    \"value\": 62.81\n  },\n  \"total\": {\n    \"label\": \"Total\",\n    \"quote\": \"Total $1,067.81\",\n    \"value\": 1067.81\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Business cards, 16 pt matte, box of 500\",\n      \"quantity\": 7,\n      \"unit_price\": 48.00,\n      \"amount\": 336.00\n    },\n    {\n      \"description\": \"Tri-fold brochure, 100 lb gloss, per 1000\",\n      \"quantity\": 2,\n      \"unit_price\": 312.00,\n      \"amount\": 624.00\n    },\n    {\n      \"description\": \"File setup and proof\",\n      \"quantity\": 1,\n      \"unit_price\": 45.00,\n      \"amount\": 45.00\n    }\n  ]\n}",
+  "api_seconds": 2.1,
+  "input_tokens": 1424,
+  "output_tokens": 493
+}

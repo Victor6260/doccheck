@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Rillbox\",\n    \"value\": \"Rillbox\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Document Number:\",\n    \"quote\": \"Document Number: RBX:009875\",\n    \"value\": \"RBX:009875\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Issue Date:\",\n    \"quote\": \"Issue Date: 01 Aug 2026\",\n    \"value\": \"2026-08-01\"\n  },\n  \"subtotal\": {\n    \"label\": \"Usage Subtotal\",\n    \"quote\": \"Usage Subtotal $204.94\",\n    \"value\": 204.94\n  },\n  \"tax\": {\n    \"label\": \"GST\",\n    \"quote\": \"GST $20.49\",\n    \"value\": 20.49\n  },\n  \"total\": {\n    \"label\": \"Total Payable\",\n    \"quote\": \"Total Payable $225.43\",\n    \"value\": 225.43\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Archive storage, per terabyte per month\",\n      \"quantity\": 15,\n      \"unit_price\": 12.9,\n      \"amount\": 193.5\n    },\n    {\n      \"description\": \"Priority file retrieval, per gigabyte\",\n      \"quantity\": 286,\n      \"unit_price\": 0.04,\n      \"amount\": 11.44\n    }\n  ]\n}",
+  "api_seconds": 4.94,
+  "input_tokens": 1424,
+  "output_tokens": 408
+}

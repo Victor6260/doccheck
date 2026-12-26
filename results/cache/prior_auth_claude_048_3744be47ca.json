@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Dear\",\n    \"quote\": \"Dear Emeka Rushbourne\",\n    \"value\": \"Emeka Rushbourne\"\n  },\n  \"member_id\": {\n    \"label\": \"your member ID\",\n    \"quote\": \"your member ID, before you arrive. TV-2026-55-81\",\n    \"value\": \"TV-2026-55-81\"\n  },\n  \"auth_number\": {\n    \"label\": \"your authorization number\",\n    \"quote\": \"THA-PRI-1209, your authorization number\",\n    \"value\": \"THA-PRI-1209\"\n  },\n  \"service\": {\n    \"label\": \"authorized for\",\n    \"quote\": \"Transcranial magnetic stimulation is authorized for\",\n    \"value\": \"Transcranial magnetic stimulation\"\n  },\n  \"approved_visits\": {\n    \"label\": \"authorized for\",\n    \"quote\": \"authorized for 32 visits\",\n    \"value\": 32\n  },\n  \"start_date\": {\n    \"label\": \"no earlier than\",\n    \"quote\": \"no earlier than 16 Feb 2026\",\n    \"value\": \"2026-02-16\"\n  },\n  \"end_date\": {\n    \"label\": \"no later than\",\n    \"quote\": \"no later than 15 May 2026\",\n    \"value\": \"2026-05-15\"\n  }\n}",
+  "api_seconds": 1.76,
+  "input_tokens": 1375,
+  "output_tokens": 366
+}
