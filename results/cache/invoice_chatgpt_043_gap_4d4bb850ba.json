@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Siltglass Geotechnical Instruments\",\n    \"value\": \"Siltglass Geotechnical Instruments\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Tax Invoice No.\",\n    \"quote\": \"Tax Invoice No.: SGI/26/0903-A\",\n    \"value\": \"SGI/26/0903-A\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Customer order date\",\n    \"quote\": \"Customer order date: 2026-08-17\",\n    \"value\": \"2026-08-17\"\n  },\n  \"subtotal\": {\n    \"label\": \"Net Value\",\n    \"quote\": \"Net Value $1,798.60\",\n    \"value\": 1798.6\n  },\n  \"tax\": {\n    \"label\": \"Sales Tax\",\n    \"quote\": \"Sales Tax $152.88\",\n    \"value\": 152.88\n  },\n  \"total\": {\n    \"label\": \"Gross Invoice Value\",\n    \"quote\": \"Gross Invoice Value $1,951.48\",\n    \"value\": 1951.48\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Digital borehole water level meter, 100 foot reel\",\n      \"quantity\": 2,\n      \"unit_price\": 735.0,\n      \"amount\": 1470.0\n    },\n    {\n      \"description\": \"Spare stainless probe tip\",\n      \"quantity\": 4,\n      \"unit_price\": 48.95,\n      \"amount\": 195.8\n    },\n    {\n      \"description\": \"Padded field case\",\n      \"quantity\": 2,\n      \"unit_price\": 66.4,\n      \"amount\": 132.8\n    }\n  ]\n}",
+  "api_seconds": 2.78,
+  "input_tokens": 1424,
+  "output_tokens": 485
+}

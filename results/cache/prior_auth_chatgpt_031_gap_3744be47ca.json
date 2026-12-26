@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"The family of\",\n    \"quote\": \"The family of Otis Fenlow\",\n    \"value\": \"Otis Fenlow\"\n  },\n  \"member_id\": {\n    \"label\": \"member number\",\n    \"quote\": \"member number MJ-420083:03\",\n    \"value\": \"MJ-420083:03\"\n  },\n  \"auth_number\": {\n    \"label\": \"authorization\",\n    \"quote\": \"authorization FD-85106\",\n    \"value\": \"FD-85106\"\n  },\n  \"service\": {\n    \"label\": \"approval of\",\n    \"quote\": \"approval of pediatric feeding therapy\",\n    \"value\": \"pediatric feeding therapy\"\n  },\n  \"approved_visits\": {\n    \"label\": \"we approved\",\n    \"quote\": \"we approved\\n__________. This approval is effective 02 Jun 2025 through 12 Sep 2025.\",\n    \"value\": null\n  },\n  \"start_date\": {\n    \"label\": \"effective\",\n    \"quote\": \"effective 02 Jun 2025\",\n    \"value\": \"2025-06-02\"\n  },\n  \"end_date\": {\n    \"label\": \"through\",\n    \"quote\": \"through 12 Sep 2025\",\n    \"value\": \"2025-09-12\"\n  }\n}",
+  "api_seconds": 2.13,
+  "input_tokens": 1375,
+  "output_tokens": 363
+}

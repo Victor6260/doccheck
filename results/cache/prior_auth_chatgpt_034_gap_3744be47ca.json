@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Dear\",\n    \"quote\": \"Dear Dario Fellwick\",\n    \"value\": \"Dario Fellwick\"\n  },\n  \"member_id\": {\n    \"label\": \"member ID\",\n    \"quote\": \"member ID\",\n    \"value\": null\n  },\n  \"auth_number\": {\n    \"label\": \"authorization\",\n    \"quote\": \"authorization HN2948/05\",\n    \"value\": \"HN2948/05\"\n  },\n  \"service\": {\n    \"label\": \"home nursing for\",\n    \"quote\": \"home nursing for wound care\",\n    \"value\": \"wound care\"\n  },\n  \"approved_visits\": {\n    \"label\": \"maximum of\",\n    \"quote\": \"maximum of 9 home visits\",\n    \"value\": 9\n  },\n  \"start_date\": {\n    \"label\": \"between\",\n    \"quote\": \"between 2025-05-21\",\n    \"value\": \"2025-05-21\"\n  },\n  \"end_date\": {\n    \"label\": \"and\",\n    \"quote\": \"and 2025-06-18\",\n    \"value\": \"2025-06-18\"\n  }\n}",
+  "api_seconds": 2.57,
+  "input_tokens": 1375,
+  "output_tokens": 319
+}

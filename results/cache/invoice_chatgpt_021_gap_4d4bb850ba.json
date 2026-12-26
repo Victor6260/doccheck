@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Dewspoke\",\n    \"value\": \"Dewspoke\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Repair ticket #\",\n    \"quote\": \"Repair ticket #00073419\",\n    \"value\": \"00073419\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Bill Date:\",\n    \"quote\": \"Bill Date: 06/18/2026\",\n    \"value\": \"2026-06-18\"\n  },\n  \"subtotal\": {\n    \"label\": \"Parts and Labor\",\n    \"quote\": \"Parts and Labor $376.70\",\n    \"value\": 376.7\n  },\n  \"tax\": {\n    \"label\": \"Local Tax\",\n    \"quote\": \"Local Tax $31.08\",\n    \"value\": 31.08\n  },\n  \"total\": {\n    \"label\": \"Balance Due\",\n    \"quote\": \"Balance Due $407.78\",\n    \"value\": 407.78\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Cargo bike rear wheel rebuild\",\n      \"quantity\": 2,\n      \"unit_price\": 86.0,\n      \"amount\": 172.0\n    },\n    {\n      \"description\": \"Stainless spoke with brass nipple\",\n      \"quantity\": 72,\n      \"unit_price\": 1.15,\n      \"amount\": 82.8\n    },\n    {\n      \"description\": \"Rim tape, 24 inch\",\n      \"quantity\": 2,\n      \"unit_price\": 5.95,\n      \"amount\": 11.9\n    },\n    {\n      \"description\": \"Hydraulic brake bleed\",\n      \"quantity\": 4,\n      \"unit_price\": 27.5,\n      \"amount\": 110.0\n    }\n  ]\n}",
+  "api_seconds": 3.32,
+  "input_tokens": 1432,
+  "output_tokens": 502
+}

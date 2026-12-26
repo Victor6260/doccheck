@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Kettlemere Wayfinding\",\n    \"value\": \"Kettlemere Wayfinding\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Invoice Code\",\n    \"quote\": \"Invoice Code: KM-0058-R1\",\n    \"value\": \"KM-0058-R1\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Billing Date\",\n    \"quote\": \"Billing Date: 2025-07-07\",\n    \"value\": \"2025-07-07\"\n  },\n  \"subtotal\": {\n    \"label\": \"Fabrication and Installation\",\n    \"quote\": \"Fabrication and Installation $1,454.00\",\n    \"value\": 1454.00\n  },\n  \"tax\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"total\": {\n    \"label\": \"Total Due\",\n    \"quote\": \"Total Due $1,584.86\",\n    \"value\": 1584.86\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Raised letter room sign with tactile dots\",\n      \"quantity\": 18,\n      \"unit_price\": 44.50,\n      \"amount\": 801.00\n    },\n    {\n      \"description\": \"Double-sided corridor arrow sign\",\n      \"quantity\": 4,\n      \"unit_price\": 86.25,\n      \"amount\": 345.00\n    },\n    {\n      \"description\": \"Wall mount installation, per sign\",\n      \"quantity\": 22,\n      \"unit_price\": 14.00,\n      \"amount\": 308.00\n    }\n  ]\n}",
+  "api_seconds": 4.8,
+  "input_tokens": 1432,
+  "output_tokens": 465
+}

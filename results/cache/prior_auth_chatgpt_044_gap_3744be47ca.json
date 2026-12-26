@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"decision is for\",\n    \"quote\": \"decision is for Zoe Duskwell\",\n    \"value\": \"Zoe Duskwell\"\n  },\n  \"member_id\": {\n    \"label\": \"member ID\",\n    \"quote\": \"member ID PTHA 37155-09\",\n    \"value\": \"PTHA 37155-09\"\n  },\n  \"auth_number\": {\n    \"label\": \"authorization\",\n    \"quote\": \"authorization LYM-000693\",\n    \"value\": \"LYM-000693\"\n  },\n  \"service\": {\n    \"label\": \"approved\",\n    \"quote\": \"approved 12 for lymphedema therapy\",\n    \"value\": \"lymphedema therapy\"\n  },\n  \"approved_visits\": {\n    \"label\": \"approved\",\n    \"quote\": \"approved 12\",\n    \"value\": 12\n  },\n  \"start_date\": {\n    \"label\": \"opens on\",\n    \"quote\": \"opens on 09 Feb 2026\",\n    \"value\": \"2026-02-09\"\n  },\n  \"end_date\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  }\n}",
+  "api_seconds": 5.73,
+  "input_tokens": 1375,
+  "output_tokens": 327
+}

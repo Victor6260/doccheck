@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Dear\",\n    \"quote\": \"Dear Leila Bramblemont\",\n    \"value\": \"Leila Bramblemont\"\n  },\n  \"member_id\": {\n    \"label\": \"member account\",\n    \"quote\": \"member account IQV00533-7\",\n    \"value\": \"IQV00533-7\"\n  },\n  \"auth_number\": {\n    \"label\": \"approval number\",\n    \"quote\": \"approval number 0726/CL/918\",\n    \"value\": \"0726/CL/918\"\n  },\n  \"service\": {\n    \"label\": \"authorized\",\n    \"quote\": \"authorized 4 visits for scleral contact lens fitting\",\n    \"value\": \"scleral contact lens fitting\"\n  },\n  \"approved_visits\": {\n    \"label\": \"authorized\",\n    \"quote\": \"authorized 4 visits\",\n    \"value\": 4\n  },\n  \"start_date\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"end_date\": {\n    \"label\": \"through\",\n    \"quote\": \"through 10/26/2026\",\n    \"value\": \"10/26/2026\"\n  }\n}",
+  "api_seconds": 3.03,
+  "input_tokens": 1375,
+  "output_tokens": 327
+}

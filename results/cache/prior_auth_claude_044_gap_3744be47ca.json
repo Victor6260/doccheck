@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": null,\n    \"quote\": \"Henrike Dovecote\",\n    \"value\": \"Henrike Dovecote\"\n  },\n  \"member_id\": {\n    \"label\": \"member ID\",\n    \"quote\": \"EMC-771-Q\",\n    \"value\": \"EMC-771-Q\"\n  },\n  \"auth_number\": {\n    \"label\": \"approval\",\n    \"quote\": \"20251215-083\",\n    \"value\": \"20251215-083\"\n  },\n  \"service\": {\n    \"label\": \"Nutrition counseling\",\n    \"quote\": \"Nutrition counseling\",\n    \"value\": \"Nutrition counseling\"\n  },\n  \"approved_visits\": {\n    \"label\": \"at most, for any day from\",\n    \"quote\": \"7\",\n    \"value\": 7\n  },\n  \"start_date\": {\n    \"label\": \"December 15, 2025 to\",\n    \"quote\": \"December 15, 2025\",\n    \"value\": \"2025-12-15\"\n  },\n  \"end_date\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  }\n}",
+  "api_seconds": 3.22,
+  "input_tokens": 1375,
+  "output_tokens": 321
+}

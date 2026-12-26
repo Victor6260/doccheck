@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"auth_number\": \"same\",\n  \"approved_visits\": \"same\",\n  \"start_date\": \"same\",\n  \"end_date\": \"same\"\n}",
+  "api_seconds": 1.06,
+  "input_tokens": 193,
+  "output_tokens": 43
+}

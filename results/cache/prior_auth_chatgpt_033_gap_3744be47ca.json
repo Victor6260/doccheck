@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Silas Pikehaven under member ID\",\n    \"quote\": \"Silas Pikehaven\",\n    \"value\": \"Silas Pikehaven\"\n  },\n  \"member_id\": {\n    \"label\": \"member ID\",\n    \"quote\": \"GOH/009764/C\",\n    \"value\": \"GOH/009764/C\"\n  },\n  \"auth_number\": {\n    \"label\": \"Authorization\",\n    \"quote\": \"RT-519802-25\",\n    \"value\": \"RT-519802-25\"\n  },\n  \"service\": {\n    \"label\": \"plan for\",\n    \"quote\": \"radiation therapy\",\n    \"value\": \"radiation therapy\"\n  },\n  \"approved_visits\": {\n    \"label\": \"course of\",\n    \"quote\": \"30\",\n    \"value\": 30\n  },\n  \"start_date\": {\n    \"label\": \"takes effect\",\n    \"quote\": \"November 03, 2025\",\n    \"value\": \"2025-11-03\"\n  },\n  \"end_date\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  }\n}",
+  "api_seconds": 2.3,
+  "input_tokens": 1375,
+  "output_tokens": 319
+}

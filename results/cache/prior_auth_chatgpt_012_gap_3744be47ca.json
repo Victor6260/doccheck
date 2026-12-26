@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Dear\",\n    \"quote\": \"Dear Aviva Wicksong\",\n    \"value\": \"Aviva Wicksong\"\n  },\n  \"member_id\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"auth_number\": {\n    \"label\": \"authorization\",\n    \"quote\": \"authorization 604495/HH\",\n    \"value\": \"604495/HH\"\n  },\n  \"service\": {\n    \"label\": \"home health assistance\",\n    \"quote\": \"home health assistance\",\n    \"value\": \"home health assistance\"\n  },\n  \"approved_visits\": {\n    \"label\": \"visits for home health assistance\",\n    \"quote\": \"45 visits\",\n    \"value\": 45\n  },\n  \"start_date\": {\n    \"label\": \"begin on\",\n    \"quote\": \"01 Mar 2026\",\n    \"value\": \"2026-03-01\"\n  },\n  \"end_date\": {\n    \"label\": \"through\",\n    \"quote\": \"31 May 2026\",\n    \"value\": \"2026-05-31\"\n  }\n}",
+  "api_seconds": 1.65,
+  "input_tokens": 1375,
+  "output_tokens": 312
+}

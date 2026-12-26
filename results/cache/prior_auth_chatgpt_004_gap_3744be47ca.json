@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Dear\",\n    \"quote\": \"Dear Talia Kestwick\",\n    \"value\": \"Talia Kestwick\"\n  },\n  \"member_id\": {\n    \"label\": \"member number\",\n    \"quote\": \"member number SHM.08631.K2\",\n    \"value\": \"SHM.08631.K2\"\n  },\n  \"auth_number\": {\n    \"label\": \"authorization\",\n    \"quote\": \"authorization GYN00017684\",\n    \"value\": \"GYN00017684\"\n  },\n  \"service\": {\n    \"label\": \"sessions of\",\n    \"quote\": \"12 sessions of pelvic floor physical therapy\",\n    \"value\": \"pelvic floor physical therapy\"\n  },\n  \"approved_visits\": {\n    \"label\": \"sessions of\",\n    \"quote\": \"12 sessions\",\n    \"value\": 12\n  },\n  \"start_date\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"end_date\": {\n    \"label\": \"last date available under this approval\",\n    \"quote\": \"09/30/2026 is the last date available under this approval\",\n    \"value\": \"2026-09-30\"\n  }\n}",
+  "api_seconds": 1.99,
+  "input_tokens": 1375,
+  "output_tokens": 338
+}

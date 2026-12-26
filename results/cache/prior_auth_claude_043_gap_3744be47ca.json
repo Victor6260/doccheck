@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Ignatius Loomcroft\",\n    \"quote\": \"Ignatius Loomcroft\",\n    \"value\": \"Ignatius Loomcroft\"\n  },\n  \"member_id\": {\n    \"label\": \"member\",\n    \"quote\": \"member PW-A7-5590318\",\n    \"value\": \"PW-A7-5590318\"\n  },\n  \"auth_number\": {\n    \"label\": \"authorization, number\",\n    \"quote\": \"authorization, number PWH-24680-B\",\n    \"value\": \"PWH-24680-B\"\n  },\n  \"service\": {\n    \"label\": \"treatment\",\n    \"quote\": \"Hyperbaric oxygen treatment\",\n    \"value\": \"Hyperbaric oxygen treatment\"\n  },\n  \"approved_visits\": {\n    \"label\": \"authorized for\",\n    \"quote\": \"authorized for 40\\nvisits\",\n    \"value\": 40\n  },\n  \"start_date\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"end_date\": {\n    \"label\": \"terminates on\",\n    \"quote\": \"terminates on 01/30/2026\",\n    \"value\": \"01/30/2026\"\n  }\n}",
+  "api_seconds": 4.48,
+  "input_tokens": 1375,
+  "output_tokens": 337
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Snowtiller Rail Yard Clearing\",\n    \"value\": \"Snowtiller Rail Yard Clearing\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Bill ID\",\n    \"quote\": \"Bill ID: Y26-3660-Z\",\n    \"value\": \"Y26-3660-Z\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Date of Bill\",\n    \"quote\": \"Date of Bill: 12/31/2026\",\n    \"value\": \"2026-12-31\"\n  },\n  \"subtotal\": {\n    \"label\": \"Operations Subtotal\",\n    \"quote\": \"Operations Subtotal $2,734.50\",\n    \"value\": 2734.50\n  },\n  \"tax\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"total\": {\n    \"label\": \"Payment Due\",\n    \"quote\": \"Payment Due $2,980.61\",\n    \"value\": 2980.61\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Loader and operator for platform snow\\nremoval, per hour\",\n      \"quantity\": 9,\n      \"unit_price\": 178.50,\n      \"amount\": 1606.50\n    },\n    {\n      \"description\": \"Haul snow to disposal site, per truckload\",\n      \"quantity\": 12,\n      \"unit_price\": 94.00,\n      \"amount\": 1128.00\n    }\n  ]\n}",
+  "api_seconds": 2.34,
+  "input_tokens": 1424,
+  "output_tokens": 425
+}
