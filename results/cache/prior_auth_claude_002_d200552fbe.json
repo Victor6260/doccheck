@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"quote\": \"Imani Falterwick\",\n    \"value\": \"Imani Falterwick\"\n  },\n  \"member_id\": {\n    \"quote\": \"member ID BFH883102457\",\n    \"value\": \"BFH883102457\"\n  },\n  \"auth_number\": {\n    \"quote\": \"approval number 31-0088264\",\n    \"value\": \"31-0088264\"\n  },\n  \"service\": {\n    \"quote\": \"Speech therapy\",\n    \"value\": \"Speech therapy\"\n  },\n  \"approved_visits\": {\n    \"quote\": \"30\",\n    \"value\": 30\n  },\n  \"start_date\": {\n    \"quote\": \"01 Mar 2025\",\n    \"value\": \"2025-03-01\"\n  },\n  \"end_date\": {\n    \"quote\": \"31 Aug 2025\",\n    \"value\": \"2025-08-31\"\n  }\n}",
+  "api_seconds": 3.62,
+  "input_tokens": 1332,
+  "output_tokens": 276
+}

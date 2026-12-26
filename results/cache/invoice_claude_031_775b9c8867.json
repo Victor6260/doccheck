@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"quote\": \"Drs. Fennimore Vale Veterinary Clinic\",\n    \"value\": \"Drs. Fennimore Vale Veterinary Clinic\"\n  },\n  \"invoice_number\": {\n    \"quote\": null,\n    \"value\": null\n  },\n  \"invoice_date\": {\n    \"quote\": \"Visit Date: 03/17/2025\",\n    \"value\": \"2025-03-17\"\n  },\n  \"subtotal\": {\n    \"quote\": \"Services\\n$308.00\",\n    \"value\": 308.00\n  },\n  \"tax\": {\n    \"quote\": \"Tax\\n$0.00\",\n    \"value\": 0.00\n  },\n  \"total\": {\n    \"quote\": \"Amount Owed\\n$308.00\",\n    \"value\": 308.00\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Wellness exam, canine\",\n      \"quantity\": 1,\n      \"unit_price\": 68.00,\n      \"amount\": 68.00\n    },\n    {\n      \"description\": \"Rabies vaccine, 3 year\",\n      \"quantity\": 1,\n      \"unit_price\": 29.00,\n      \"amount\": 29.00\n    },\n    {\n      \"description\": \"Heartworm antigen test\",\n      \"quantity\": 1,\n      \"unit_price\": 47.50,\n      \"amount\": 47.50\n    },\n    {\n      \"description\": \"Nail trim\",\n      \"quantity\": 1,\n      \"unit_price\": 18.00,\n      \"amount\": 18.00\n    },\n    {\n      \"description\": \"Flea and tick chew, 45 to 88 lb\",\n      \"quantity\": 6,\n      \"unit_price\": 24.25,\n      \"amount\": 145.50\n    }\n  ]\n}",
+  "api_seconds": 4.83,
+  "input_tokens": 1381,
+  "output_tokens": 505
+}

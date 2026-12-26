@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"quote\": \"Drumlark Court Resurfacing\",\n    \"value\": \"Drumlark Court Resurfacing\"\n  },\n  \"invoice_number\": {\n    \"quote\": \"Contract Invoice: CR/3126-B\",\n    \"value\": \"CR/3126-B\"\n  },\n  \"invoice_date\": {\n    \"quote\": \"Date Submitted: 08 May 2026\",\n    \"value\": \"2026-05-08\"\n  },\n  \"subtotal\": {\n    \"quote\": \"Labour and Materials\\n$6,811.40\",\n    \"value\": 6811.4\n  },\n  \"tax\": {\n    \"quote\": \"Tax\\n$476.80\",\n    \"value\": 476.8\n  },\n  \"total\": {\n    \"quote\": \"Payment Now Due\\n$7,288.20\",\n    \"value\": 7288.2\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Clean and prepare outdoor tennis court\",\n      \"quantity\": 3,\n      \"unit_price\": 340.0,\n      \"amount\": 1020.0\n    },\n    {\n      \"description\": \"Fill surface cracks, per linear foot\",\n      \"quantity\": 126,\n      \"unit_price\": 4.75,\n      \"amount\": 598.5\n    },\n    {\n      \"description\": \"Apply two acrylic color coats, per court\",\n      \"quantity\": 3,\n      \"unit_price\": 1460.0,\n      \"amount\": 4380.0\n    },\n    {\n      \"description\": \"Paint regulation doubles lines, per court\",\n      \"quantity\": 3,\n      \"unit_price\": 225.0,\n      \"amount\": 675.0\n    },\n    {\n      \"description\": \"Replace center strap anchor\",\n      \"quantity\": 2,\n      \"unit_price\": 68.95,\n      \"amount\": 137.9\n    }\n  ]\n}",
+  "api_seconds": 3.41,
+  "input_tokens": 1352,
+  "output_tokens": 532
+}

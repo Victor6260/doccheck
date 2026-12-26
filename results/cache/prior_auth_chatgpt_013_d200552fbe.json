@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"quote\": \"Dear Miles Torrensby\",\n    \"value\": \"Miles Torrensby\"\n  },\n  \"member_id\": {\n    \"quote\": \"member ID ACC-90-11853\",\n    \"value\": \"ACC-90-11853\"\n  },\n  \"auth_number\": {\n    \"quote\": \"authorization code MOB 0764-5\",\n    \"value\": \"MOB 0764-5\"\n  },\n  \"service\": {\n    \"quote\": \"orientation and mobility training for low vision\",\n    \"value\": \"orientation and mobility training for low vision\"\n  },\n  \"approved_visits\": {\n    \"quote\": \"11 visits\",\n    \"value\": 11\n  },\n  \"start_date\": {\n    \"quote\": \"2025-06-23\",\n    \"value\": \"2025-06-23\"\n  },\n  \"end_date\": {\n    \"quote\": \"2025-09-26\",\n    \"value\": \"2025-09-26\"\n  }\n}",
+  "api_seconds": 5.5,
+  "input_tokens": 1332,
+  "output_tokens": 283
+}

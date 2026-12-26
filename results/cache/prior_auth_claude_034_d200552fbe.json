@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"quote\": \"Gideon Marchbanksly\",\n    \"value\": \"Gideon Marchbanksly\"\n  },\n  \"member_id\": {\n    \"quote\": \"SEHF-448-21-7\",\n    \"value\": \"SEHF-448-21-7\"\n  },\n  \"auth_number\": {\n    \"quote\": null,\n    \"value\": null\n  },\n  \"service\": {\n    \"quote\": \"Chiropractic care\",\n    \"value\": \"Chiropractic care\"\n  },\n  \"approved_visits\": {\n    \"quote\": \"10 visits\",\n    \"value\": 10\n  },\n  \"start_date\": {\n    \"quote\": \"05/27/2025\",\n    \"value\": \"2025-05-27\"\n  },\n  \"end_date\": {\n    \"quote\": \"08/26/2025\",\n    \"value\": \"2025-08-26\"\n  }\n}",
+  "api_seconds": 1.42,
+  "input_tokens": 1332,
+  "output_tokens": 259
+}

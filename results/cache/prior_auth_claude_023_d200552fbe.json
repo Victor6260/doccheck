@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"quote\": \"Verity Longacreby\",\n    \"value\": \"Verity Longacreby\"\n  },\n  \"member_id\": {\n    \"quote\": \"MGU-208-4471\",\n    \"value\": \"MGU-208-4471\"\n  },\n  \"auth_number\": {\n    \"quote\": \"MG-PA-62-05\",\n    \"value\": \"MG-PA-62-05\"\n  },\n  \"service\": {\n    \"quote\": \"Botulinum toxin injections for migraine\",\n    \"value\": \"Botulinum toxin injections for migraine\"\n  },\n  \"approved_visits\": {\n    \"quote\": \"4 visits\",\n    \"value\": 4\n  },\n  \"start_date\": {\n    \"quote\": \"06/01/2026\",\n    \"value\": \"2026-06-01\"\n  },\n  \"end_date\": {\n    \"quote\": \"05/31/2027\",\n    \"value\": \"2027-05-31\"\n  }\n}",
+  "api_seconds": 1.75,
+  "input_tokens": 1303,
+  "output_tokens": 282
+}

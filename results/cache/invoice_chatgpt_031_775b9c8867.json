@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"quote\": \"Ashpetal Mosaic House\",\n    \"value\": \"Ashpetal Mosaic House\"\n  },\n  \"invoice_number\": {\n    \"quote\": \"Sample request 00039/25-M\",\n    \"value\": \"00039/25-M\"\n  },\n  \"invoice_date\": {\n    \"quote\": \"Issue date: 27 Jan 2025\",\n    \"value\": \"2025-01-27\"\n  },\n  \"subtotal\": {\n    \"quote\": \"Amount Excluding GST\\n$491.25\",\n    \"value\": 491.25\n  },\n  \"tax\": {\n    \"quote\": \"GST Amount\\n$49.13\",\n    \"value\": 49.13\n  },\n  \"total\": {\n    \"quote\": \"Amount Including GST\\n$540.38\",\n    \"value\": 540.38\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Sea green glass tile, sheet of 144\",\n      \"quantity\": 22,\n      \"unit_price\": 14.85,\n      \"amount\": 326.70\n    },\n    {\n      \"description\": \"Ivory border tile, 12 inch strip\",\n      \"quantity\": 16,\n      \"unit_price\": 7.00,\n      \"amount\": 112.00\n    },\n    {\n      \"description\": \"White grout, 2 pound pouch\",\n      \"quantity\": 3,\n      \"unit_price\": 11.25,\n      \"amount\": 33.75\n    },\n    {\n      \"description\": \"Rubber grout float\",\n      \"quantity\": 2,\n      \"unit_price\": 9.40,\n      \"amount\": 18.80\n    }\n  ]\n}",
+  "api_seconds": 3.18,
+  "input_tokens": 1381,
+  "output_tokens": 478
+}

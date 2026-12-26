@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"quote\": \"Marguerite Solvander\",\n    \"value\": \"Marguerite Solvander\"\n  },\n  \"member_id\": {\n    \"quote\": \"member ID KF66201884\",\n    \"value\": \"KF66201884\"\n  },\n  \"auth_number\": {\n    \"quote\": \"prior approval. KDL.0077.42\",\n    \"value\": \"KDL.0077.42\"\n  },\n  \"service\": {\n    \"quote\": \"Diabetes self-management training\",\n    \"value\": \"Diabetes self-management training\"\n  },\n  \"approved_visits\": {\n    \"quote\": \"5 visits\",\n    \"value\": 5\n  },\n  \"start_date\": {\n    \"quote\": \"October 01, 2025\",\n    \"value\": \"2025-10-01\"\n  },\n  \"end_date\": {\n    \"quote\": \"March 31, 2026\",\n    \"value\": \"2026-03-31\"\n  }\n}",
+  "api_seconds": 2.52,
+  "input_tokens": 1332,
+  "output_tokens": 281
+}

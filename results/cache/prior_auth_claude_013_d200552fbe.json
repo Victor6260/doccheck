@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"quote\": \"Leopold Askerby\",\n    \"value\": \"Leopold Askerby\"\n  },\n  \"member_id\": {\n    \"quote\": \"VHG_7082231\",\n    \"value\": \"VHG_7082231\"\n  },\n  \"auth_number\": {\n    \"quote\": \"V-AUTH-61190\",\n    \"value\": \"V-AUTH-61190\"\n  },\n  \"service\": {\n    \"quote\": \"Vestibular therapy\",\n    \"value\": \"Vestibular therapy\"\n  },\n  \"approved_visits\": {\n    \"quote\": \"9 visits\",\n    \"value\": 9\n  },\n  \"start_date\": {\n    \"quote\": \"02 Sep 2025\",\n    \"value\": \"2025-09-02\"\n  },\n  \"end_date\": {\n    \"quote\": \"28 Nov 2025\",\n    \"value\": \"2025-11-28\"\n  }\n}",
+  "api_seconds": 2.39,
+  "input_tokens": 1332,
+  "output_tokens": 268
+}

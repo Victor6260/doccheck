@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"quote\": \"Highmoor Elevator Inspection Bureau\",\n    \"value\": \"Highmoor Elevator Inspection Bureau\"\n  },\n  \"invoice_number\": {\n    \"quote\": \"HEIB-INS-26-1408\",\n    \"value\": \"HEIB-INS-26-1408\"\n  },\n  \"invoice_date\": {\n    \"quote\": \"June 11, 2026\",\n    \"value\": \"2026-06-11\"\n  },\n  \"subtotal\": {\n    \"quote\": \"$1,235.00\",\n    \"value\": 1235.00\n  },\n  \"tax\": {\n    \"quote\": \"$0.00\",\n    \"value\": 0.00\n  },\n  \"total\": {\n    \"quote\": \"$1,235.00\",\n    \"value\": 1235.00\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Annual inspection, hydraulic elevator\",\n      \"quantity\": 3,\n      \"unit_price\": 240.00,\n      \"amount\": 720.00\n    },\n    {\n      \"description\": \"Five-year load test, witnessed\",\n      \"quantity\": 1,\n      \"unit_price\": 410.00,\n      \"amount\": 410.00\n    },\n    {\n      \"description\": \"Certificate filing fee\",\n      \"quantity\": 3,\n      \"unit_price\": 35.00,\n      \"amount\": 105.00\n    }\n  ]\n}",
+  "api_seconds": 3.59,
+  "input_tokens": 1381,
+  "output_tokens": 406
+}

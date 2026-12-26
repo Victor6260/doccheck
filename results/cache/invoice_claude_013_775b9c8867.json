@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"quote\": \"Thornapple Accounting Group\",\n    \"value\": \"Thornapple Accounting Group\"\n  },\n  \"invoice_number\": {\n    \"quote\": \"Client Invoice: 10277-26\",\n    \"value\": \"10277-26\"\n  },\n  \"invoice_date\": {\n    \"quote\": \"January 23, 2026\",\n    \"value\": \"2026-01-23\"\n  },\n  \"subtotal\": {\n    \"quote\": \"Fees for Services\\n$632.50\",\n    \"value\": 632.5\n  },\n  \"tax\": {\n    \"quote\": \"Sales Tax\\n$0.00\",\n    \"value\": 0.0\n  },\n  \"total\": {\n    \"quote\": \"Total Fees\\n$632.50\",\n    \"value\": 632.5\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Monthly bookkeeping, December\",\n      \"quantity\": 1,\n      \"unit_price\": 425.0,\n      \"amount\": 425.0\n    },\n    {\n      \"description\": \"Payroll processing, per employee\",\n      \"quantity\": 19,\n      \"unit_price\": 6.5,\n      \"amount\": 123.5\n    },\n    {\n      \"description\": \"Year-end contractor forms, each\",\n      \"quantity\": 7,\n      \"unit_price\": 12.0,\n      \"amount\": 84.0\n    }\n  ]\n}",
+  "api_seconds": 5.13,
+  "input_tokens": 1381,
+  "output_tokens": 402
+}

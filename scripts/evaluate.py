@@ -77,12 +77,14 @@ def main():
         model = models[doc["doc_type"]]
         answer = json.loads((DATA / "answers" / f"{doc['id']}.json").read_text())
         expected = to_types(model, answer)
-        predicted = to_types(model, method.extract(DATA / "docs" / f"{doc['id']}.pdf", doc["doc_type"]))
+        raw = method.extract(DATA / "docs" / f"{doc['id']}.pdf", doc["doc_type"])
+        predicted = to_types(model, raw)
         for field in expected:
             results.append({
                 "id": doc["id"], "doc_type": doc["doc_type"], "source": doc["source"],
                 "condition": doc["condition"], "field": field,
                 "result": judge(expected[field], predicted[field]),
+                "review": "yes" if field in raw.get("_review", []) else "",
                 "expected": expected[field], "predicted": predicted[field]})
     seconds = (time.time() - start) / len(documents)
 
@@ -96,6 +98,13 @@ def main():
     empty = [r for r in results if r["expected"] is None]
     made_up = sum(r["result"] == "fabricated" for r in empty)
     print(f"\nFields that were not in the document: {len(empty)}. Made up: {made_up}.")
+
+    # An error is only dangerous if nobody is told to look at it.
+    errors = [r for r in results if r["result"] != "correct"]
+    flagged = [r for r in results if r["review"]]
+    caught = sum(bool(r["review"]) for r in errors)
+    print(f"Sent to a person: {len(flagged)} of {len(results)} fields. "
+          f"Errors: {len(errors)}, of which flagged: {caught}, silent: {len(errors) - caught}.")
     if args.limit:
         print("Trial run, so no results file was saved.")
         return

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"quote\": \"The family of Otis Fenlow\",\n    \"value\": \"Otis Fenlow\"\n  },\n  \"member_id\": {\n    \"quote\": null,\n    \"value\": null\n  },\n  \"auth_number\": {\n    \"quote\": \"authorization FD-85106\",\n    \"value\": \"FD-85106\"\n  },\n  \"service\": {\n    \"quote\": \"pediatric feeding therapy\",\n    \"value\": \"pediatric feeding therapy\"\n  },\n  \"approved_visits\": {\n    \"quote\": \"approved 14\",\n    \"value\": 14\n  },\n  \"start_date\": {\n    \"quote\": \"02 Jun 2025\",\n    \"value\": \"2025-06-02\"\n  },\n  \"end_date\": {\n    \"quote\": \"12 Sep 2025\",\n    \"value\": \"2025-09-12\"\n  }\n}",
+  "api_seconds": 2.05,
+  "input_tokens": 1332,
+  "output_tokens": 249
+}

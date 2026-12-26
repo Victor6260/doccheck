@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"quote\": \"Juniper Slate Roofing\",\n    \"value\": \"Juniper Slate Roofing\"\n  },\n  \"invoice_number\": {\n    \"quote\": \"Progress Invoice: JSR2607-3\",\n    \"value\": \"JSR2607-3\"\n  },\n  \"invoice_date\": {\n    \"quote\": \"Billing Date: 09 Jul 2026\",\n    \"value\": \"2026-07-09\"\n  },\n  \"subtotal\": {\n    \"quote\": \"Work Completed\\n$14,251.00\",\n    \"value\": 14251.00\n  },\n  \"tax\": {\n    \"quote\": \"Materials Tax\\n$712.55\",\n    \"value\": 712.55\n  },\n  \"total\": {\n    \"quote\": \"Amount Now Due\\n$14,963.55\",\n    \"value\": 14963.55\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Tear-off of existing shingles, per square\",\n      \"quantity\": 28,\n      \"unit_price\": 95.00,\n      \"amount\": 2660.00\n    },\n    {\n      \"description\": \"Architectural shingles, installed, per square\",\n      \"quantity\": 28,\n      \"unit_price\": 365.00,\n      \"amount\": 10220.00\n    },\n    {\n      \"description\": \"Ice and water barrier, per roll\",\n      \"quantity\": 6,\n      \"unit_price\": 88.50,\n      \"amount\": 531.00\n    },\n    {\n      \"description\": \"Ridge vent, per 4 ft section\",\n      \"quantity\": 15,\n      \"unit_price\": 21.00,\n      \"amount\": 315.00\n    },\n    {\n      \"description\": \"Dumpster, 20 yard\",\n      \"quantity\": 1,\n      \"unit_price\": 525.00,\n      \"amount\": 525.00\n    }\n  ]\n}",
+  "api_seconds": 1.82,
+  "input_tokens": 1381,
+  "output_tokens": 550
+}

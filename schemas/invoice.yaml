@@ -15,3 +15,7 @@ fields:
       quantity:    {type: integer, required: true, description: Number of units}
       unit_price:  {type: money,   required: true, description: Price per unit}
       amount:      {type: money,   required: true, description: Row total}
+checks:
+  - {rule: sum, parts: [subtotal, tax], total: total}
+  - {rule: row_product, list: line_items, parts: [quantity, unit_price], total: amount}
+  - {rule: list_sum, list: line_items, column: amount, total: subtotal}

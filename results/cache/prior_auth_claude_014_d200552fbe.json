@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"quote\": \"Zebulon Carrowmoor\",\n    \"value\": \"Zebulon Carrowmoor\"\n  },\n  \"member_id\": {\n    \"quote\": \"ETH-5-20-8867\",\n    \"value\": \"ETH-5-20-8867\"\n  },\n  \"auth_number\": {\n    \"quote\": \"E26PA-33970\",\n    \"value\": \"E26PA-33970\"\n  },\n  \"service\": {\n    \"quote\": \"Colonoscopy with possible biopsy\",\n    \"value\": \"Colonoscopy with possible biopsy\"\n  },\n  \"approved_visits\": {\n    \"quote\": \"1\",\n    \"value\": 1\n  },\n  \"start_date\": {\n    \"quote\": \"August 10, 2026\",\n    \"value\": \"2026-08-10\"\n  },\n  \"end_date\": {\n    \"quote\": \"November 09, 2026\",\n    \"value\": \"2026-11-09\"\n  }\n}",
+  "api_seconds": 2.62,
+  "input_tokens": 1332,
+  "output_tokens": 283
+}

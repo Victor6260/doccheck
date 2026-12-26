@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"quote\": \"Snowtiller Rail Yard Clearing\",\n    \"value\": \"Snowtiller Rail Yard Clearing\"\n  },\n  \"invoice_number\": {\n    \"quote\": \"Bill ID: Y26-3660-Z\",\n    \"value\": \"Y26-3660-Z\"\n  },\n  \"invoice_date\": {\n    \"quote\": \"Date of Bill: 12/31/2026\",\n    \"value\": \"2026-12-31\"\n  },\n  \"subtotal\": {\n    \"quote\": \"Operations Subtotal\\n$2,734.50\",\n    \"value\": 2734.5\n  },\n  \"tax\": {\n    \"quote\": \"Service Sales Tax\\n$246.11\",\n    \"value\": 246.11\n  },\n  \"total\": {\n    \"quote\": null,\n    \"value\": null\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Loader and operator for platform snow removal, per\\nhour\",\n      \"quantity\": 9,\n      \"unit_price\": 178.5,\n      \"amount\": 1606.5\n    },\n    {\n      \"description\": \"Haul snow to disposal site, per truckload\",\n      \"quantity\": 12,\n      \"unit_price\": 94.0,\n      \"amount\": 1128.0\n    }\n  ]\n}",
+  "api_seconds": 4.01,
+  "input_tokens": 1381,
+  "output_tokens": 370
+}

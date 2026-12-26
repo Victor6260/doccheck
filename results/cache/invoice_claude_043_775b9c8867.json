@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"quote\": \"Little Quarry Daycare\",\n    \"value\": \"Little Quarry Daycare\"\n  },\n  \"invoice_number\": {\n    \"quote\": \"Bill No.: OCT-41\",\n    \"value\": \"OCT-41\"\n  },\n  \"invoice_date\": {\n    \"quote\": \"Bill Date: 10/10/2025\",\n    \"value\": \"2025-10-10\"\n  },\n  \"subtotal\": {\n    \"quote\": \"Care Charges $1,214.00\",\n    \"value\": 1214.0\n  },\n  \"tax\": {\n    \"quote\": \"Tax $0.00\",\n    \"value\": 0.0\n  },\n  \"total\": {\n    \"quote\": \"Family Total $1,214.00\",\n    \"value\": 1214.0\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Toddler room, full week\",\n      \"quantity\": 4,\n      \"unit_price\": 295.0,\n      \"amount\": 1180.0\n    },\n    {\n      \"description\": \"Late pickup, per 15 minutes\",\n      \"quantity\": 2,\n      \"unit_price\": 10.0,\n      \"amount\": 20.0\n    },\n    {\n      \"description\": \"Field trip fee, pumpkin farm\",\n      \"quantity\": 1,\n      \"unit_price\": 14.0,\n      \"amount\": 14.0\n    }\n  ]\n}",
+  "api_seconds": 3.48,
+  "input_tokens": 1381,
+  "output_tokens": 397
+}

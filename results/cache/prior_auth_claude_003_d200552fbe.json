@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"quote\": \"Augustin Pellerby\",\n    \"value\": \"Augustin Pellerby\"\n  },\n  \"member_id\": {\n    \"quote\": \"CDW-41-6638-9\",\n    \"value\": \"CDW-41-6638-9\"\n  },\n  \"auth_number\": {\n    \"quote\": \"CWA118250\",\n    \"value\": \"CWA118250\"\n  },\n  \"service\": {\n    \"quote\": \"Low vision rehabilitation\",\n    \"value\": \"Low vision rehabilitation\"\n  },\n  \"approved_visits\": {\n    \"quote\": \"14 visits\",\n    \"value\": 14\n  },\n  \"start_date\": {\n    \"quote\": \"2026-05-18\",\n    \"value\": \"2026-05-18\"\n  },\n  \"end_date\": {\n    \"quote\": \"2026-10-17\",\n    \"value\": \"2026-10-17\"\n  }\n}",
+  "api_seconds": 3.9,
+  "input_tokens": 1332,
+  "output_tokens": 276
+}

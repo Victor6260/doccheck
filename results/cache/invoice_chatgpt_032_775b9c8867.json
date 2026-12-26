@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"quote\": \"Ternwick Conference Captioning\",\n    \"value\": \"Ternwick Conference Captioning\"\n  },\n  \"invoice_number\": {\n    \"quote\": \"Invoice Reference: CC/2025/029\",\n    \"value\": \"CC/2025/029\"\n  },\n  \"invoice_date\": {\n    \"quote\": \"Issued On: 28 Feb 2025\",\n    \"value\": \"2025-02-28\"\n  },\n  \"subtotal\": {\n    \"quote\": null,\n    \"value\": null\n  },\n  \"tax\": {\n    \"quote\": null,\n    \"value\": null\n  },\n  \"total\": {\n    \"quote\": \"Please Pay\\n$1,425.60\",\n    \"value\": 1425.6\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Live captions for keynote sessions, per hour\",\n      \"quantity\": 6,\n      \"unit_price\": 135.0,\n      \"amount\": 810.0\n    },\n    {\n      \"description\": \"Edited transcript, per recorded minute\",\n      \"quantity\": 342,\n      \"unit_price\": 1.8,\n      \"amount\": 615.6\n    }\n  ]\n}",
+  "api_seconds": 4.1,
+  "input_tokens": 1381,
+  "output_tokens": 338
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"quote\": \"Siltglass Geotechnical Instruments\",\n    \"value\": \"Siltglass Geotechnical Instruments\"\n  },\n  \"invoice_number\": {\n    \"quote\": \"SGI/26/0903-A\",\n    \"value\": \"SGI/26/0903-A\"\n  },\n  \"invoice_date\": {\n    \"quote\": \"2026-09-03\",\n    \"value\": \"2026-09-03\"\n  },\n  \"subtotal\": {\n    \"quote\": \"$1,798.60\",\n    \"value\": 1798.6\n  },\n  \"tax\": {\n    \"quote\": \"$152.88\",\n    \"value\": 152.88\n  },\n  \"total\": {\n    \"quote\": \"$1,951.48\",\n    \"value\": 1951.48\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Digital borehole water level meter, 100 foot reel\",\n      \"quantity\": 2,\n      \"unit_price\": 735.0,\n      \"amount\": 1470.0\n    },\n    {\n      \"description\": \"Spare stainless probe tip\",\n      \"quantity\": 4,\n      \"unit_price\": 48.95,\n      \"amount\": 195.8\n    },\n    {\n      \"description\": \"Padded field case\",\n      \"quantity\": 2,\n      \"unit_price\": 66.4,\n      \"amount\": 132.8\n    }\n  ]\n}",
+  "api_seconds": 3.8,
+  "input_tokens": 1381,
+  "output_tokens": 411
+}

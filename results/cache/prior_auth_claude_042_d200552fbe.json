@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"quote\": \"Osric Pennington-Vale\",\n    \"value\": \"Osric Pennington-Vale\"\n  },\n  \"member_id\": {\n    \"quote\": \"7710-5526-03\",\n    \"value\": \"7710-5526-03\"\n  },\n  \"auth_number\": {\n    \"quote\": \"QHC25A00917\",\n    \"value\": \"QHC25A00917\"\n  },\n  \"service\": {\n    \"quote\": \"MRI of the lumbar spine without contrast\",\n    \"value\": \"MRI of the lumbar spine without contrast\"\n  },\n  \"approved_visits\": {\n    \"quote\": \"Visits allowed: 1\",\n    \"value\": 1\n  },\n  \"start_date\": {\n    \"quote\": \"02/18/2025\",\n    \"value\": \"2025-02-18\"\n  },\n  \"end_date\": {\n    \"quote\": \"04/18/2025\",\n    \"value\": \"2025-04-18\"\n  }\n}",
+  "api_seconds": 2.15,
+  "input_tokens": 1332,
+  "output_tokens": 290
+}
