@@ -1,0 +1,561 @@
+id,doc_type,source,condition,field,result,expected,predicted
+invoice_claude_001,invoice,claude,clean,vendor_name,correct,Juniper Slate Roofing,Juniper Slate Roofing
+invoice_claude_001,invoice,claude,clean,invoice_number,correct,JSR2607-3,JSR2607-3
+invoice_claude_001,invoice,claude,clean,invoice_date,correct,2026-07-09,2026-07-09
+invoice_claude_001,invoice,claude,clean,subtotal,missed,14251.00,
+invoice_claude_001,invoice,claude,clean,tax,correct,712.55,712.55
+invoice_claude_001,invoice,claude,clean,total,correct,14963.55,14963.55
+invoice_claude_001,invoice,claude,clean,line_items,correct,"[{'description': 'Tear-off of existing shingles, per square', 'quantity': 28, 'unit_price': Decimal('95.00'), 'amount': Decimal('2660.00')}, {'description': 'Architectural shingles, installed, per square', 'quantity': 28, 'unit_price': Decimal('365.00'), 'amount': Decimal('10220.00')}, {'description': 'Ice and water barrier, per roll', 'quantity': 6, 'unit_price': Decimal('88.50'), 'amount': Decimal('531.00')}, {'description': 'Ridge vent, per 4 ft section', 'quantity': 15, 'unit_price': Decimal('21.00'), 'amount': Decimal('315.00')}, {'description': 'Dumpster, 20 yard', 'quantity': 1, 'unit_price': Decimal('525.00'), 'amount': Decimal('525.00')}]","[{'description': 'Tear-off of existing shingles, per square', 'quantity': 28, 'unit_price': Decimal('95.00'), 'amount': Decimal('2660.00')}, {'description': 'Architectural shingles, installed, per square', 'quantity': 28, 'unit_price': Decimal('365.00'), 'amount': Decimal('10220.00')}, {'description': 'Ice and water barrier, per roll', 'quantity': 6, 'unit_price': Decimal('88.50'), 'amount': Decimal('531.00')}, {'description': 'Ridge vent, per 4 ft section', 'quantity': 15, 'unit_price': Decimal('21.00'), 'amount': Decimal('315.00')}, {'description': 'Dumpster, 20 yard', 'quantity': 1, 'unit_price': Decimal('525.00'), 'amount': Decimal('525.00')}]"
+invoice_claude_002,invoice,claude,clean,vendor_name,correct,Solvane Industrial Adhesives,Solvane Industrial Adhesives
+invoice_claude_002,invoice,claude,clean,invoice_number,correct,SIA-90-88124-01,SIA-90-88124-01
+invoice_claude_002,invoice,claude,clean,invoice_date,correct,2025-10-06,2025-10-06
+invoice_claude_002,invoice,claude,clean,subtotal,correct,4183.20,4183.20
+invoice_claude_002,invoice,claude,clean,tax,wrong,186.15,4183.20
+invoice_claude_002,invoice,claude,clean,total,wrong,4369.35,4183.20
+invoice_claude_002,invoice,claude,clean,line_items,wrong,"[{'description': 'Two-part epoxy, 5 gallon kit', 'quantity': 9, 'unit_price': Decimal('386.00'), 'amount': Decimal('3474.00')}, {'description': 'Static mixing nozzle, bag of 50', 'quantity': 4, 'unit_price': Decimal('71.20'), 'amount': Decimal('284.80')}, {'description': 'Solvent cleaner, 1 gallon', 'quantity': 12, 'unit_price': Decimal('29.95'), 'amount': Decimal('359.40')}, {'description': 'Hazardous material handling', 'quantity': 1, 'unit_price': Decimal('65.00'), 'amount': Decimal('65.00')}]","[{'description': 'Two-part epoxy, 5 gallon kit', 'quantity': 9, 'unit_price': Decimal('386.00'), 'amount': Decimal('3474.00')}, {'description': 'Static mixing nozzle, bag of 50', 'quantity': 4, 'unit_price': Decimal('71.20'), 'amount': Decimal('284.80')}, {'description': 'Solvent cleaner, | gallon', 'quantity': 12, 'unit_price': Decimal('29.95'), 'amount': Decimal('359.40')}, {'description': 'Hazardous material handling', 'quantity': 1, 'unit_price': Decimal('65.00'), 'amount': Decimal('65.00')}]"
+invoice_claude_003,invoice,claude,clean,vendor_name,correct,Ironvale Tool and Die,Ironvale Tool and Die
+invoice_claude_003,invoice,claude,clean,invoice_number,correct,ITD 60519,ITD 60519
+invoice_claude_003,invoice,claude,clean,invoice_date,correct,2026-02-17,2026-02-17
+invoice_claude_003,invoice,claude,clean,subtotal,correct,3373.60,3373.60
+invoice_claude_003,invoice,claude,clean,tax,correct,202.42,202.42
+invoice_claude_003,invoice,claude,clean,total,correct,3576.02,3576.02
+invoice_claude_003,invoice,claude,clean,line_items,correct,"[{'description': 'Progressive die repair, station 4', 'quantity': 1, 'unit_price': Decimal('1940.00'), 'amount': Decimal('1940.00')}, {'description': 'Punch, D2 steel, 0.375 in.', 'quantity': 12, 'unit_price': Decimal('47.30'), 'amount': Decimal('567.60')}, {'description': 'Surface grinding, per hour', 'quantity': 7, 'unit_price': Decimal('88.00'), 'amount': Decimal('616.00')}, {'description': 'Tryout run, per hour', 'quantity': 2, 'unit_price': Decimal('125.00'), 'amount': Decimal('250.00')}]","[{'description': 'Progressive die repair, station 4', 'quantity': 1, 'unit_price': Decimal('1940.00'), 'amount': Decimal('1940.00')}, {'description': 'Punch, D2 steel, 0.375 in.', 'quantity': 12, 'unit_price': Decimal('47.30'), 'amount': Decimal('567.60')}, {'description': 'Surface grinding, per hour', 'quantity': 7, 'unit_price': Decimal('88.00'), 'amount': Decimal('616.00')}, {'description': 'Tryout run, per hour', 'quantity': 2, 'unit_price': Decimal('125.00'), 'amount': Decimal('250.00')}]"
+invoice_claude_004,invoice,claude,clean,vendor_name,correct,Ember Knoll Chimney and Hearth,Ember Knoll Chimney and Hearth
+invoice_claude_004,invoice,claude,clean,invoice_number,correct,EK-8850,EK-8850
+invoice_claude_004,invoice,claude,clean,invoice_date,missed,2025-11-03,
+invoice_claude_004,invoice,claude,clean,subtotal,missed,686.00,
+invoice_claude_004,invoice,claude,clean,tax,missed,41.16,
+invoice_claude_004,invoice,claude,clean,total,missed,727.16,
+invoice_claude_004,invoice,claude,clean,line_items,missed,"[{'description': 'Chimney sweep and level 1 inspection', 'quantity': 2, 'unit_price': Decimal('219.00'), 'amount': Decimal('438.00')}, {'description': 'Stainless chimney cap, 13 x 13 in., installed', 'quantity': 1, 'unit_price': Decimal('248.00'), 'amount': Decimal('248.00')}]",
+invoice_claude_011,invoice,claude,blurry,vendor_name,wrong,Grubb Hollow Plumbing,Grubb Hollow Plumbing Nes uchienen _—e an
+invoice_claude_011,invoice,claude,blurry,invoice_number,missed,4471,
+invoice_claude_011,invoice,claude,blurry,invoice_date,correct,2025-01-29,2025-01-29
+invoice_claude_011,invoice,claude,blurry,subtotal,missed,630.75,
+invoice_claude_011,invoice,claude,blurry,tax,correct,0.00,0.00
+invoice_claude_011,invoice,claude,blurry,total,correct,630.75,630.75
+invoice_claude_011,invoice,claude,blurry,line_items,wrong,"[{'description': 'Emergency call-out, burst pipe in basement', 'quantity': 1, 'unit_price': Decimal('185.00'), 'amount': Decimal('185.00')}, {'description': 'Plumber labor, per hour', 'quantity': 3, 'unit_price': Decimal('110.00'), 'amount': Decimal('330.00')}, {'description': 'Copper pipe, 3/4 in. x 10 ft', 'quantity': 2, 'unit_price': Decimal('46.80'), 'amount': Decimal('93.60')}, {'description': 'Ball valve, brass, 3/4 in.', 'quantity': 1, 'unit_price': Decimal('22.15'), 'amount': Decimal('22.15')}]","[{'description': 'Piumber labor, per hour', 'quantity': 3, 'unit_price': Decimal('110.00'), 'amount': Decimal('330.00')}, {'description': 'Copper pipe, 3/4 in. x 10 ft', 'quantity': 2, 'unit_price': Decimal('46.80'), 'amount': Decimal('93.60')}, {'description': 'Ball valve, brass, 3/4 in', 'quantity': 1, 'unit_price': Decimal('22.15'), 'amount': Decimal('22.15')}]"
+invoice_claude_012,invoice,claude,blurry,vendor_name,correct,Tarnwick Paper and Desk Co.,Tarnwick Paper and Desk Co.
+invoice_claude_012,invoice,claude,blurry,invoice_number,correct,TPD-118402,TPD-118402
+invoice_claude_012,invoice,claude,blurry,invoice_date,correct,2025-01-14,2025-01-14
+invoice_claude_012,invoice,claude,blurry,subtotal,correct,454.30,454.30
+invoice_claude_012,invoice,claude,blurry,tax,correct,27.26,27.26
+invoice_claude_012,invoice,claude,blurry,total,correct,481.56,481.56
+invoice_claude_012,invoice,claude,blurry,line_items,wrong,"[{'description': 'Copy paper, 20 lb, case of 10 reams', 'quantity': 6, 'unit_price': Decimal('41.75'), 'amount': Decimal('250.50')}, {'description': 'Gel pens, black, box of 12', 'quantity': 10, 'unit_price': Decimal('13.20'), 'amount': Decimal('132.00')}, {'description': 'Hanging file folders, letter size, box of 25', 'quantity': 4, 'unit_price': Decimal('17.95'), 'amount': Decimal('71.80')}]","[{'description': 'Copy paper, 20 Ib, case of 10 reams', 'quantity': 6, 'unit_price': Decimal('41.75'), 'amount': Decimal('250.50')}, {'description': 'Gel pens, black, box of 12', 'quantity': 10, 'unit_price': Decimal('13.20'), 'amount': Decimal('132.00')}, {'description': 'Hanging file folders, letter size, box of 25', 'quantity': 4, 'unit_price': Decimal('17.95'), 'amount': Decimal('71.80')}]"
+invoice_claude_013,invoice,claude,blurry,vendor_name,correct,Thornapple Accounting Group,Thornapple Accounting Group
+invoice_claude_013,invoice,claude,blurry,invoice_number,correct,10277-26,10277-26
+invoice_claude_013,invoice,claude,blurry,invoice_date,correct,2026-01-23,2026-01-23
+invoice_claude_013,invoice,claude,blurry,subtotal,correct,632.50,632.50
+invoice_claude_013,invoice,claude,blurry,tax,correct,0.00,0.00
+invoice_claude_013,invoice,claude,blurry,total,correct,632.50,632.50
+invoice_claude_013,invoice,claude,blurry,line_items,wrong,"[{'description': 'Monthly bookkeeping, December', 'quantity': 1, 'unit_price': Decimal('425.00'), 'amount': Decimal('425.00')}, {'description': 'Payroll processing, per employee', 'quantity': 19, 'unit_price': Decimal('6.50'), 'amount': Decimal('123.50')}, {'description': 'Year-end contractor forms, each', 'quantity': 7, 'unit_price': Decimal('12.00'), 'amount': Decimal('84.00')}]","[{'description': 'Payroll processing, per employee', 'quantity': 19, 'unit_price': Decimal('6.50'), 'amount': Decimal('123.50')}, {'description': 'Year-end contractor forms, each', 'quantity': 7, 'unit_price': Decimal('12.00'), 'amount': Decimal('84.00')}]"
+invoice_claude_014,invoice,claude,blurry,vendor_name,wrong,"Oskerby Freight Lines, Inc.","Oekerpy Freight Lines, Inc. Peep ame: 90 Jon 2008"
+invoice_claude_014,invoice,claude,blurry,invoice_number,missed,OFL/25/000731,
+invoice_claude_014,invoice,claude,blurry,invoice_date,missed,2025-02-03,
+invoice_claude_014,invoice,claude,blurry,subtotal,correct,2388.40,2388.40
+invoice_claude_014,invoice,claude,blurry,tax,wrong,0.00,2388.40
+invoice_claude_014,invoice,claude,blurry,total,missed,2388.40,
+invoice_claude_014,invoice,claude,blurry,line_items,wrong,"[{'description': 'Linehaul, 14 pallets, dry van', 'quantity': 1, 'unit_price': Decimal('1865.00'), 'amount': Decimal('1865.00')}, {'description': 'Fuel surcharge', 'quantity': 1, 'unit_price': Decimal('298.40'), 'amount': Decimal('298.40')}, {'description': 'Liftgate delivery', 'quantity': 1, 'unit_price': Decimal('85.00'), 'amount': Decimal('85.00')}, {'description': 'Detention, per hour after first two hours', 'quantity': 2, 'unit_price': Decimal('70.00'), 'amount': Decimal('140.00')}]","[{'description': 'Unenaul, 14 pallets, dry van', 'quantity': 1, 'unit_price': Decimal('1865.00'), 'amount': Decimal('1865.00')}, {'description': 'Fuel surcharge', 'quantity': 1, 'unit_price': Decimal('298.40'), 'amount': Decimal('298.40')}, {'description': 'Liftgate delivery', 'quantity': 1, 'unit_price': Decimal('85.00'), 'amount': Decimal('85.00')}, {'description': 'Detention, per hour after first two hours', 'quantity': 2, 'unit_price': Decimal('70.00'), 'amount': Decimal('140.00')}]"
+invoice_claude_021,invoice,claude,rotated,vendor_name,correct,Brackwater Towing,Brackwater Towing
+invoice_claude_021,invoice,claude,rotated,invoice_number,missed,T-77093,
+invoice_claude_021,invoice,claude,rotated,invoice_date,correct,2025-09-21,2025-09-21
+invoice_claude_021,invoice,claude,rotated,subtotal,missed,266.50,
+invoice_claude_021,invoice,claude,rotated,tax,missed,0.00,
+invoice_claude_021,invoice,claude,rotated,total,missed,266.50,
+invoice_claude_021,invoice,claude,rotated,line_items,missed,"[{'description': 'Hook-up fee, light duty', 'quantity': 1, 'unit_price': Decimal('95.00'), 'amount': Decimal('95.00')}, {'description': 'Mileage, per loaded mile', 'quantity': 27, 'unit_price': Decimal('4.50'), 'amount': Decimal('121.50')}, {'description': 'After hours surcharge', 'quantity': 1, 'unit_price': Decimal('50.00'), 'amount': Decimal('50.00')}]",
+invoice_claude_022,invoice,claude,rotated,vendor_name,wrong,Dunmarrow IT Consulting,00°
+invoice_claude_022,invoice,claude,rotated,invoice_number,missed,DIT-2025-0042,
+invoice_claude_022,invoice,claude,rotated,invoice_date,missed,2025-07-10,
+invoice_claude_022,invoice,claude,rotated,subtotal,missed,3795.00,
+invoice_claude_022,invoice,claude,rotated,tax,missed,0.00,
+invoice_claude_022,invoice,claude,rotated,total,missed,3795.00,
+invoice_claude_022,invoice,claude,rotated,line_items,missed,"[{'description': 'Network assessment, onsite, per day', 'quantity': 2, 'unit_price': Decimal('1200.00'), 'amount': Decimal('2400.00')}, {'description': 'Firewall configuration, per hour', 'quantity': 9, 'unit_price': Decimal('155.00'), 'amount': Decimal('1395.00')}]",
+invoice_claude_023,invoice,claude,rotated,vendor_name,correct,Pim and Thistle Bakery,Pim and Thistle Bakery
+invoice_claude_023,invoice,claude,rotated,invoice_number,correct,W-0586,W-0586
+invoice_claude_023,invoice,claude,rotated,invoice_date,correct,2025-02-11,2025-02-11
+invoice_claude_023,invoice,claude,rotated,subtotal,missed,456.40,
+invoice_claude_023,invoice,claude,rotated,tax,correct,9.13,9.13
+invoice_claude_023,invoice,claude,rotated,total,correct,465.53,465.53
+invoice_claude_023,invoice,claude,rotated,line_items,wrong,"[{'description': 'Sourdough loaf, 2 lb', 'quantity': 24, 'unit_price': Decimal('4.60'), 'amount': Decimal('110.40')}, {'description': 'Butter croissant, unbaked, frozen', 'quantity': 96, 'unit_price': Decimal('1.35'), 'amount': Decimal('129.60')}, {'description': 'Seeded rye loaf', 'quantity': 12, 'unit_price': Decimal('4.95'), 'amount': Decimal('59.40')}, {'description': 'Cinnamon morning bun, tray of 15', 'quantity': 3, 'unit_price': Decimal('27.00'), 'amount': Decimal('81.00')}, {'description': 'Burger bun, brioche, dozen', 'quantity': 8, 'unit_price': Decimal('9.50'), 'amount': Decimal('76.00')}]","[{'description': 'Sourdough loaf, 2 Ib', 'quantity': 24, 'unit_price': Decimal('4.60'), 'amount': Decimal('110.40')}, {'description': 'Butter croissant, unbaked, frozen', 'quantity': 96, 'unit_price': Decimal('1.35'), 'amount': Decimal('129.60')}, {'description': 'Seeded rye loaf', 'quantity': 12, 'unit_price': Decimal('4.95'), 'amount': Decimal('59.40')}, {'description': 'Cinnamon morning bun, tray of 15', 'quantity': 3, 'unit_price': Decimal('27.00'), 'amount': Decimal('81.00')}, {'description': 'Burger bun, brioche, dozen', 'quantity': 8, 'unit_price': Decimal('9.50'), 'amount': Decimal('76.00')}]"
+invoice_claude_024,invoice,claude,rotated,vendor_name,wrong,Hobart Glen Landscaping and Snow Removal,"vs"""
+invoice_claude_024,invoice,claude,rotated,invoice_number,missed,HG 2217,
+invoice_claude_024,invoice,claude,rotated,invoice_date,missed,2025-03-05,
+invoice_claude_024,invoice,claude,rotated,subtotal,missed,2092.00,
+invoice_claude_024,invoice,claude,rotated,tax,missed,132.84,
+invoice_claude_024,invoice,claude,rotated,total,missed,2224.84,
+invoice_claude_024,invoice,claude,rotated,line_items,missed,"[{'description': 'Parking lot plowing, per visit', 'quantity': 5, 'unit_price': Decimal('240.00'), 'amount': Decimal('1200.00')}, {'description': 'Walkway shoveling, per visit', 'quantity': 5, 'unit_price': Decimal('65.00'), 'amount': Decimal('325.00')}, {'description': 'Ice melt, 50 lb bag, applied', 'quantity': 18, 'unit_price': Decimal('31.50'), 'amount': Decimal('567.00')}]",
+invoice_claude_031,invoice,claude,missing,vendor_name,correct,Drs. Fennimore Vale Veterinary Clinic,Drs. Fennimore Vale Veterinary Clinic
+invoice_claude_031,invoice,claude,missing,invoice_number,correct,,
+invoice_claude_031,invoice,claude,missing,invoice_date,correct,2025-03-17,2025-03-17
+invoice_claude_031,invoice,claude,missing,subtotal,missed,308.00,
+invoice_claude_031,invoice,claude,missing,tax,correct,0.00,0.00
+invoice_claude_031,invoice,claude,missing,total,missed,308.00,
+invoice_claude_031,invoice,claude,missing,line_items,missed,"[{'description': 'Wellness exam, canine', 'quantity': 1, 'unit_price': Decimal('68.00'), 'amount': Decimal('68.00')}, {'description': 'Rabies vaccine, 3 year', 'quantity': 1, 'unit_price': Decimal('29.00'), 'amount': Decimal('29.00')}, {'description': 'Heartworm antigen test', 'quantity': 1, 'unit_price': Decimal('47.50'), 'amount': Decimal('47.50')}, {'description': 'Nail trim', 'quantity': 1, 'unit_price': Decimal('18.00'), 'amount': Decimal('18.00')}, {'description': 'Flea and tick chew, 45 to 88 lb', 'quantity': 6, 'unit_price': Decimal('24.25'), 'amount': Decimal('145.50')}]",
+invoice_claude_032,invoice,claude,missing,vendor_name,correct,Yarrow and Finch Tutoring,Yarrow and Finch Tutoring
+invoice_claude_032,invoice,claude,missing,invoice_number,correct,YF-AUG25-12,YF-AUG25-12
+invoice_claude_032,invoice,claude,missing,invoice_date,correct,,
+invoice_claude_032,invoice,claude,missing,subtotal,missed,520.00,
+invoice_claude_032,invoice,claude,missing,tax,correct,0.00,0.00
+invoice_claude_032,invoice,claude,missing,total,correct,520.00,520.00
+invoice_claude_032,invoice,claude,missing,line_items,missed,"[{'description': 'Algebra tutoring, 60 minute session', 'quantity': 8, 'unit_price': Decimal('62.00'), 'amount': Decimal('496.00')}, {'description': 'Workbook, algebra level 2', 'quantity': 1, 'unit_price': Decimal('24.00'), 'amount': Decimal('24.00')}]",
+invoice_claude_033,invoice,claude,missing,vendor_name,correct,Underhill and Crane Moving Company,Underhill and Crane Moving Company
+invoice_claude_033,invoice,claude,missing,invoice_number,correct,,
+invoice_claude_033,invoice,claude,missing,invoice_date,correct,2026-03-28,2026-03-28
+invoice_claude_033,invoice,claude,missing,subtotal,correct,1594.00,1594.00
+invoice_claude_033,invoice,claude,missing,tax,correct,0.00,0.00
+invoice_claude_033,invoice,claude,missing,total,correct,1594.00,1594.00
+invoice_claude_033,invoice,claude,missing,line_items,correct,"[{'description': 'Three movers and truck, per hour', 'quantity': 7, 'unit_price': Decimal('189.00'), 'amount': Decimal('1323.00')}, {'description': 'Wardrobe box', 'quantity': 6, 'unit_price': Decimal('17.00'), 'amount': Decimal('102.00')}, {'description': 'Mattress cover, queen', 'quantity': 2, 'unit_price': Decimal('9.50'), 'amount': Decimal('19.00')}, {'description': 'Piano handling, upright', 'quantity': 1, 'unit_price': Decimal('150.00'), 'amount': Decimal('150.00')}]","[{'description': 'Three movers and truck, per hour', 'quantity': 7, 'unit_price': Decimal('189.00'), 'amount': Decimal('1323.00')}, {'description': 'Wardrobe box', 'quantity': 6, 'unit_price': Decimal('17.00'), 'amount': Decimal('102.00')}, {'description': 'Mattress cover, queen', 'quantity': 2, 'unit_price': Decimal('9.50'), 'amount': Decimal('19.00')}, {'description': 'Piano handling, upright', 'quantity': 1, 'unit_price': Decimal('150.00'), 'amount': Decimal('150.00')}]"
+invoice_claude_034,invoice,claude,missing,vendor_name,correct,Highmoor Elevator Inspection Bureau,Highmoor Elevator Inspection Bureau
+invoice_claude_034,invoice,claude,missing,invoice_number,correct,HEIB-INS-26-1408,HEIB-INS-26-1408
+invoice_claude_034,invoice,claude,missing,invoice_date,correct,2026-06-11,2026-06-11
+invoice_claude_034,invoice,claude,missing,subtotal,correct,1235.00,1235.00
+invoice_claude_034,invoice,claude,missing,tax,correct,0.00,0.00
+invoice_claude_034,invoice,claude,missing,total,correct,,
+invoice_claude_034,invoice,claude,missing,line_items,correct,"[{'description': 'Annual inspection, hydraulic elevator', 'quantity': 3, 'unit_price': Decimal('240.00'), 'amount': Decimal('720.00')}, {'description': 'Five-year load test, witnessed', 'quantity': 1, 'unit_price': Decimal('410.00'), 'amount': Decimal('410.00')}, {'description': 'Certificate filing fee', 'quantity': 3, 'unit_price': Decimal('35.00'), 'amount': Decimal('105.00')}]","[{'description': 'Annual inspection, hydraulic elevator', 'quantity': 3, 'unit_price': Decimal('240.00'), 'amount': Decimal('720.00')}, {'description': 'Five-year load test, witnessed', 'quantity': 1, 'unit_price': Decimal('410.00'), 'amount': Decimal('410.00')}, {'description': 'Certificate filing fee', 'quantity': 3, 'unit_price': Decimal('35.00'), 'amount': Decimal('105.00')}]"
+invoice_claude_041,invoice,claude,handwritten,vendor_name,correct,Strand and Pellow Architects LLP,Strand and Pellow Architects LLP
+invoice_claude_041,invoice,claude,handwritten,invoice_number,wrong,2025.041.03,2025.041.
+invoice_claude_041,invoice,claude,handwritten,invoice_date,correct,2025-04-30,2025-04-30
+invoice_claude_041,invoice,claude,handwritten,subtotal,correct,12445.20,12445.20
+invoice_claude_041,invoice,claude,handwritten,tax,correct,0.00,0.00
+invoice_claude_041,invoice,claude,handwritten,total,correct,12445.20,12445.20
+invoice_claude_041,invoice,claude,handwritten,line_items,correct,"[{'description': 'Design development, principal architect, hours', 'quantity': 12, 'unit_price': Decimal('215.00'), 'amount': Decimal('2580.00')}, {'description': 'Design development, project architect, hours', 'quantity': 46, 'unit_price': Decimal('148.00'), 'amount': Decimal('6808.00')}, {'description': 'Drafting support, hours', 'quantity': 31, 'unit_price': Decimal('92.00'), 'amount': Decimal('2852.00')}, {'description': 'Large format printing, per sheet', 'quantity': 54, 'unit_price': Decimal('3.80'), 'amount': Decimal('205.20')}]","[{'description': 'Design development, principal architect, hours', 'quantity': 12, 'unit_price': Decimal('215.00'), 'amount': Decimal('2580.00')}, {'description': 'Design development, project architect, hours', 'quantity': 46, 'unit_price': Decimal('148.00'), 'amount': Decimal('6808.00')}, {'description': 'Drafting support, hours', 'quantity': 31, 'unit_price': Decimal('92.00'), 'amount': Decimal('2852.00')}, {'description': 'Large format printing, per sheet', 'quantity': 54, 'unit_price': Decimal('3.80'), 'amount': Decimal('205.20')}]"
+invoice_claude_042,invoice,claude,handwritten,vendor_name,wrong,Hexley Street Coffee Roasters,Cee Dana
+invoice_claude_042,invoice,claude,handwritten,invoice_number,correct,HSC25-1186,HSC25-1186
+invoice_claude_042,invoice,claude,handwritten,invoice_date,correct,2025-09-15,2025-09-15
+invoice_claude_042,invoice,claude,handwritten,subtotal,missed,1409.00,
+invoice_claude_042,invoice,claude,handwritten,tax,missed,14.09,
+invoice_claude_042,invoice,claude,handwritten,total,wrong,1423.09,1409.00
+invoice_claude_042,invoice,claude,handwritten,line_items,missed,"[{'description': 'House blend, whole bean, 5 lb bag', 'quantity': 12, 'unit_price': Decimal('58.00'), 'amount': Decimal('696.00')}, {'description': 'Decaf, whole bean, 5 lb bag', 'quantity': 3, 'unit_price': Decimal('63.50'), 'amount': Decimal('190.50')}, {'description': 'Espresso blend, whole bean, 5 lb bag', 'quantity': 8, 'unit_price': Decimal('61.00'), 'amount': Decimal('488.00')}, {'description': 'Paper filters, 12 cup, pack of 1000', 'quantity': 2, 'unit_price': Decimal('17.25'), 'amount': Decimal('34.50')}]",
+invoice_claude_043,invoice,claude,handwritten,vendor_name,wrong,Little Quarry Daycare,Ack about thie
+invoice_claude_043,invoice,claude,handwritten,invoice_number,correct,OCT-41,OCT-41
+invoice_claude_043,invoice,claude,handwritten,invoice_date,correct,2025-10-10,2025-10-10
+invoice_claude_043,invoice,claude,handwritten,subtotal,correct,1214.00,1214.00
+invoice_claude_043,invoice,claude,handwritten,tax,correct,0.00,0.00
+invoice_claude_043,invoice,claude,handwritten,total,correct,1214.00,1214.00
+invoice_claude_043,invoice,claude,handwritten,line_items,wrong,"[{'description': 'Toddler room, full week', 'quantity': 4, 'unit_price': Decimal('295.00'), 'amount': Decimal('1180.00')}, {'description': 'Late pickup, per 15 minutes', 'quantity': 2, 'unit_price': Decimal('10.00'), 'amount': Decimal('20.00')}, {'description': 'Field trip fee, pumpkin farm', 'quantity': 1, 'unit_price': Decimal('14.00'), 'amount': Decimal('14.00')}]","[{'description': 'Toddler room, full week', 'quantity': 4, 'unit_price': Decimal('295.00'), 'amount': Decimal('1180.00')}]"
+invoice_claude_044,invoice,claude,handwritten,vendor_name,wrong,Peppercorn Vale Catering,Ack about thi¢
+invoice_claude_044,invoice,claude,handwritten,invoice_number,missed,PVC 0719-2,
+invoice_claude_044,invoice,claude,handwritten,invoice_date,correct,2025-07-19,2025-07-19
+invoice_claude_044,invoice,claude,handwritten,subtotal,missed,2556.50,
+invoice_claude_044,invoice,claude,handwritten,tax,correct,226.89,226.89
+invoice_claude_044,invoice,claude,handwritten,total,correct,2783.39,2783.39
+invoice_claude_044,invoice,claude,handwritten,line_items,wrong,"[{'description': 'Buffet lunch, per guest', 'quantity': 65, 'unit_price': Decimal('23.50'), 'amount': Decimal('1527.50')}, {'description': 'Vegetarian plate, per guest', 'quantity': 9, 'unit_price': Decimal('21.00'), 'amount': Decimal('189.00')}, {'description': 'Iced tea and lemonade station', 'quantity': 1, 'unit_price': Decimal('140.00'), 'amount': Decimal('140.00')}, {'description': 'Serving staff, per person, 5 hour shift', 'quantity': 4, 'unit_price': Decimal('175.00'), 'amount': Decimal('700.00')}]","[{'description': 'Buffet lunch, per guest', 'quantity': 65, 'unit_price': Decimal('23.50'), 'amount': Decimal('1527.50')}, {'description': 'Vegetarian plate, per guest', 'quantity': 9, 'unit_price': Decimal('21.00'), 'amount': Decimal('189.00')}]"
+prior_auth_claude_001,prior_auth,claude,clean,patient_name,correct,Anneliese Crowhurstly,Anneliese Crowhurstly
+prior_auth_claude_001,prior_auth,claude,clean,member_id,correct,BM17702935,BM17702935
+prior_auth_claude_001,prior_auth,claude,clean,auth_number,correct,BMC-26-00561,BMC-26-00561
+prior_auth_claude_001,prior_auth,claude,clean,service,wrong,Radiation therapy,the full treatment plan sent by your cancer center
+prior_auth_claude_001,prior_auth,claude,clean,approved_visits,correct,33,33
+prior_auth_claude_001,prior_auth,claude,clean,start_date,correct,2026-03-16,2026-03-16
+prior_auth_claude_001,prior_auth,claude,clean,end_date,correct,2026-05-29,2026-05-29
+prior_auth_claude_002,prior_auth,claude,clean,patient_name,missed,Imani Falterwick,
+prior_auth_claude_002,prior_auth,claude,clean,member_id,correct,BFH883102457,BFH883102457
+prior_auth_claude_002,prior_auth,claude,clean,auth_number,correct,31-0088264,31-0088264
+prior_auth_claude_002,prior_auth,claude,clean,service,missed,Speech therapy,
+prior_auth_claude_002,prior_auth,claude,clean,approved_visits,correct,30,30
+prior_auth_claude_002,prior_auth,claude,clean,start_date,correct,2025-03-01,2025-03-01
+prior_auth_claude_002,prior_auth,claude,clean,end_date,correct,2025-08-31,2025-08-31
+prior_auth_claude_003,prior_auth,claude,clean,patient_name,missed,Augustin Pellerby,
+prior_auth_claude_003,prior_auth,claude,clean,member_id,correct,CDW-41-6638-9,CDW-41-6638-9
+prior_auth_claude_003,prior_auth,claude,clean,auth_number,correct,CWA118250,CWA118250
+prior_auth_claude_003,prior_auth,claude,clean,service,missed,Low vision rehabilitation,
+prior_auth_claude_003,prior_auth,claude,clean,approved_visits,correct,14,14
+prior_auth_claude_003,prior_auth,claude,clean,start_date,correct,2026-05-18,2026-05-18
+prior_auth_claude_003,prior_auth,claude,clean,end_date,correct,2026-10-17,2026-10-17
+prior_auth_claude_004,prior_auth,claude,clean,patient_name,missed,Alaric Stonebridgeley,
+prior_auth_claude_004,prior_auth,claude,clean,member_id,missed,RHF 2209-7714,
+prior_auth_claude_004,prior_auth,claude,clean,auth_number,correct,RK/2025/4413,RK/2025/4413
+prior_auth_claude_004,prior_auth,claude,clean,service,missed,Oxygen equipment setup and training,
+prior_auth_claude_004,prior_auth,claude,clean,approved_visits,correct,3,3
+prior_auth_claude_004,prior_auth,claude,clean,start_date,correct,2025-11-17,2025-11-17
+prior_auth_claude_004,prior_auth,claude,clean,end_date,correct,2025-12-31,2025-12-31
+prior_auth_claude_011,prior_auth,claude,blurry,patient_name,missed,Marguerite Solvander,
+prior_auth_claude_011,prior_auth,claude,blurry,member_id,correct,KF66201884,KF66201884
+prior_auth_claude_011,prior_auth,claude,blurry,auth_number,missed,KDL.0077.42,
+prior_auth_claude_011,prior_auth,claude,blurry,service,correct,Diabetes self-management training,Diabetes self-management training
+prior_auth_claude_011,prior_auth,claude,blurry,approved_visits,correct,5,5
+prior_auth_claude_011,prior_auth,claude,blurry,start_date,correct,2025-10-01,2025-10-01
+prior_auth_claude_011,prior_auth,claude,blurry,end_date,correct,2026-03-31,2026-03-31
+prior_auth_claude_012,prior_auth,claude,blurry,patient_name,missed,Ruben Applegarthy,
+prior_auth_claude_012,prior_auth,claude,blurry,member_id,correct,FHP-0901-3357,FHP-0901-3357
+prior_auth_claude_012,prior_auth,claude,blurry,auth_number,missed,FN-6604-A,
+prior_auth_claude_012,prior_auth,claude,blurry,service,correct,Skilled nursing wound care at home,Skilled nursing wound care at home
+prior_auth_claude_012,prior_auth,claude,blurry,approved_visits,correct,28,28
+prior_auth_claude_012,prior_auth,claude,blurry,start_date,correct,2026-01-05,2026-01-05
+prior_auth_claude_012,prior_auth,claude,blurry,end_date,correct,2026-03-06,2026-03-06
+prior_auth_claude_013,prior_auth,claude,blurry,patient_name,missed,Leopold Askerby,
+prior_auth_claude_013,prior_auth,claude,blurry,member_id,correct,VHG_7082231,VHG_7082231
+prior_auth_claude_013,prior_auth,claude,blurry,auth_number,correct,V-AUTH-61190,V-AUTH-61190
+prior_auth_claude_013,prior_auth,claude,blurry,service,wrong,Vestibular therapy,in full
+prior_auth_claude_013,prior_auth,claude,blurry,approved_visits,correct,9,9
+prior_auth_claude_013,prior_auth,claude,blurry,start_date,correct,2025-09-02,2025-09-02
+prior_auth_claude_013,prior_auth,claude,blurry,end_date,correct,2025-11-28,2025-11-28
+prior_auth_claude_014,prior_auth,claude,blurry,patient_name,missed,Zebulon Carrowmoor,
+prior_auth_claude_014,prior_auth,claude,blurry,member_id,missed,ETH-5-20-8867,
+prior_auth_claude_014,prior_auth,claude,blurry,auth_number,missed,E26PA-33970,
+prior_auth_claude_014,prior_auth,claude,blurry,service,wrong,Colonoscopy with possible biopsy,under your plan
+prior_auth_claude_014,prior_auth,claude,blurry,approved_visits,missed,1,
+prior_auth_claude_014,prior_auth,claude,blurry,start_date,correct,2026-08-10,2026-08-10
+prior_auth_claude_014,prior_auth,claude,blurry,end_date,correct,2026-11-09,2026-11-09
+prior_auth_claude_021,prior_auth,claude,rotated,patient_name,missed,Mateo Quillfeather,
+prior_auth_claude_021,prior_auth,claude,rotated,member_id,missed,TRH-A-3384,
+prior_auth_claude_021,prior_auth,claude,rotated,auth_number,missed,2025-04-77310,
+prior_auth_claude_021,prior_auth,claude,rotated,service,missed,Applied behavior analysis,
+prior_auth_claude_021,prior_auth,claude,rotated,approved_visits,missed,60,
+prior_auth_claude_021,prior_auth,claude,rotated,start_date,missed,2025-05-01,
+prior_auth_claude_021,prior_auth,claude,rotated,end_date,missed,2025-10-31,
+prior_auth_claude_022,prior_auth,claude,rotated,patient_name,missed,Caspian Thurlowe-Finch,
+prior_auth_claude_022,prior_auth,claude,rotated,member_id,missed,BW-3-117-6602,
+prior_auth_claude_022,prior_auth,claude,rotated,auth_number,missed,BWPA0055124,
+prior_auth_claude_022,prior_auth,claude,rotated,service,missed,Epidural steroid injection,
+prior_auth_claude_022,prior_auth,claude,rotated,approved_visits,missed,2,
+prior_auth_claude_022,prior_auth,claude,rotated,start_date,wrong,2025-12-08,2026-03-07
+prior_auth_claude_022,prior_auth,claude,rotated,end_date,missed,2026-03-07,
+prior_auth_claude_023,prior_auth,claude,rotated,patient_name,missed,Verity Longacreby,
+prior_auth_claude_023,prior_auth,claude,rotated,member_id,missed,MGU-208-4471,
+prior_auth_claude_023,prior_auth,claude,rotated,auth_number,missed,MG-PA-62-05,
+prior_auth_claude_023,prior_auth,claude,rotated,service,missed,Botulinum toxin injections for migraine,
+prior_auth_claude_023,prior_auth,claude,rotated,approved_visits,missed,4,
+prior_auth_claude_023,prior_auth,claude,rotated,start_date,missed,2026-06-01,
+prior_auth_claude_023,prior_auth,claude,rotated,end_date,missed,2027-05-31,
+prior_auth_claude_024,prior_auth,claude,rotated,patient_name,missed,Philippa Ransomby,
+prior_auth_claude_024,prior_auth,claude,rotated,member_id,missed,SG.55.20418,
+prior_auth_claude_024,prior_auth,claude,rotated,auth_number,correct,GUILD-7785,GUILD-7785
+prior_auth_claude_024,prior_auth,claude,rotated,service,missed,Hand therapy,
+prior_auth_claude_024,prior_auth,claude,rotated,approved_visits,correct,13,13
+prior_auth_claude_024,prior_auth,claude,rotated,start_date,correct,2026-01-12,2026-01-12
+prior_auth_claude_024,prior_auth,claude,rotated,end_date,correct,2026-04-10,2026-04-10
+prior_auth_claude_031,prior_auth,claude,missing,patient_name,missed,Fitzgerald Umberleigh,
+prior_auth_claude_031,prior_auth,claude,missing,member_id,correct,,
+prior_auth_claude_031,prior_auth,claude,missing,auth_number,missed,YB/26/70094,
+prior_auth_claude_031,prior_auth,claude,missing,service,missed,Neuropsychological evaluation,
+prior_auth_claude_031,prior_auth,claude,missing,approved_visits,correct,3,3
+prior_auth_claude_031,prior_auth,claude,missing,start_date,correct,2026-10-19,2026-10-19
+prior_auth_claude_031,prior_auth,claude,missing,end_date,correct,2027-01-18,2027-01-18
+prior_auth_claude_032,prior_auth,claude,missing,patient_name,missed,Montgomery Selwick,
+prior_auth_claude_032,prior_auth,claude,missing,member_id,correct,HX-990-1274,HX-990-1274
+prior_auth_claude_032,prior_auth,claude,missing,auth_number,correct,,
+prior_auth_claude_032,prior_auth,claude,missing,service,missed,Insulin pump training,
+prior_auth_claude_032,prior_auth,claude,missing,approved_visits,missed,3,
+prior_auth_claude_032,prior_auth,claude,missing,start_date,correct,2026-03-09,2026-03-09
+prior_auth_claude_032,prior_auth,claude,missing,end_date,correct,2026-05-08,2026-05-08
+prior_auth_claude_033,prior_auth,claude,missing,patient_name,missed,Ottoline Greavesby,
+prior_auth_claude_033,prior_auth,claude,missing,member_id,missed,SEP-770034-01,
+prior_auth_claude_033,prior_auth,claude,missing,auth_number,correct,POOL-A-5128,POOL-A-5128
+prior_auth_claude_033,prior_auth,claude,missing,service,missed,Custom orthotic fitting,
+prior_auth_claude_033,prior_auth,claude,missing,approved_visits,correct,2,2
+prior_auth_claude_033,prior_auth,claude,missing,start_date,correct,2026-07-06,2026-07-06
+prior_auth_claude_033,prior_auth,claude,missing,end_date,correct,,
+prior_auth_claude_034,prior_auth,claude,missing,patient_name,missed,Gideon Marchbanksly,
+prior_auth_claude_034,prior_auth,claude,missing,member_id,missed,SEHF-448-21-7,
+prior_auth_claude_034,prior_auth,claude,missing,auth_number,correct,,
+prior_auth_claude_034,prior_auth,claude,missing,service,wrong,Chiropractic care,as described below
+prior_auth_claude_034,prior_auth,claude,missing,approved_visits,correct,10,10
+prior_auth_claude_034,prior_auth,claude,missing,start_date,correct,2025-05-27,2025-05-27
+prior_auth_claude_034,prior_auth,claude,missing,end_date,correct,2025-08-26,2025-08-26
+prior_auth_claude_041,prior_auth,claude,handwritten,patient_name,missed,Clementine Ashdownley,
+prior_auth_claude_041,prior_auth,claude,handwritten,member_id,correct,WBHP-4-30096,WBHP-4-30096
+prior_auth_claude_041,prior_auth,claude,handwritten,auth_number,missed,WB770125,
+prior_auth_claude_041,prior_auth,claude,handwritten,service,missed,Hospice home visits,
+prior_auth_claude_041,prior_auth,claude,handwritten,approved_visits,missed,48,
+prior_auth_claude_041,prior_auth,claude,handwritten,start_date,correct,2026-02-09,2026-02-09
+prior_auth_claude_041,prior_auth,claude,handwritten,end_date,correct,2026-05-09,2026-05-09
+prior_auth_claude_042,prior_auth,claude,handwritten,patient_name,missed,Osric Pennington-Vale,
+prior_auth_claude_042,prior_auth,claude,handwritten,member_id,missed,7710-5526-03,
+prior_auth_claude_042,prior_auth,claude,handwritten,auth_number,correct,QHC25A00917,QHC25A00917
+prior_auth_claude_042,prior_auth,claude,handwritten,service,missed,MRI of the lumbar spine without contrast,
+prior_auth_claude_042,prior_auth,claude,handwritten,approved_visits,missed,1,
+prior_auth_claude_042,prior_auth,claude,handwritten,start_date,correct,2025-02-18,2025-02-18
+prior_auth_claude_042,prior_auth,claude,handwritten,end_date,correct,2025-04-18,2025-04-18
+prior_auth_claude_043,prior_auth,claude,handwritten,patient_name,missed,Ignatius Loomcroft,
+prior_auth_claude_043,prior_auth,claude,handwritten,member_id,missed,PW-A7-5590318,
+prior_auth_claude_043,prior_auth,claude,handwritten,auth_number,missed,PWH-24680-B,
+prior_auth_claude_043,prior_auth,claude,handwritten,service,missed,Hyperbaric oxygen treatment,
+prior_auth_claude_043,prior_auth,claude,handwritten,approved_visits,correct,40,40
+prior_auth_claude_043,prior_auth,claude,handwritten,start_date,correct,2025-11-03,2025-11-03
+prior_auth_claude_043,prior_auth,claude,handwritten,end_date,correct,2026-01-30,2026-01-30
+prior_auth_claude_044,prior_auth,claude,handwritten,patient_name,missed,Henrike Dovecote,
+prior_auth_claude_044,prior_auth,claude,handwritten,member_id,missed,EMC-771-Q,
+prior_auth_claude_044,prior_auth,claude,handwritten,auth_number,missed,20251215-083,
+prior_auth_claude_044,prior_auth,claude,handwritten,service,missed,Nutrition counseling,
+prior_auth_claude_044,prior_auth,claude,handwritten,approved_visits,missed,7,
+prior_auth_claude_044,prior_auth,claude,handwritten,start_date,correct,2025-12-15,2025-12-15
+prior_auth_claude_044,prior_auth,claude,handwritten,end_date,missed,2026-06-14,
+invoice_chatgpt_001,invoice,chatgpt,clean,vendor_name,wrong,North Gable Clocktower Access,North Gable Clocktower
+invoice_chatgpt_001,invoice,chatgpt,clean,invoice_number,correct,25-1047/INS,25-1047/INS
+invoice_chatgpt_001,invoice,chatgpt,clean,invoice_date,correct,2025-10-27,2025-10-27
+invoice_chatgpt_001,invoice,chatgpt,clean,subtotal,missed,1875.00,
+invoice_chatgpt_001,invoice,chatgpt,clean,tax,correct,103.13,103.13
+invoice_chatgpt_001,invoice,chatgpt,clean,total,correct,1978.13,1978.13
+invoice_chatgpt_001,invoice,chatgpt,clean,line_items,wrong,"[{'description': 'Rope access inspection and photo report for four clock faces', 'quantity': 1, 'unit_price': Decimal('1875.00'), 'amount': Decimal('1875.00')}]","[{'description': 'Rope access inspection and photo report', 'quantity': 1, 'unit_price': Decimal('1875.00'), 'amount': Decimal('1875.00')}]"
+invoice_chatgpt_002,invoice,chatgpt,clean,vendor_name,correct,Lemonkeel Mobile Lunch Kitchen,Lemonkeel Mobile Lunch Kitchen
+invoice_chatgpt_002,invoice,chatgpt,clean,invoice_number,correct,LK 906-118,LK 906-118
+invoice_chatgpt_002,invoice,chatgpt,clean,invoice_date,correct,2026-09-17,2026-09-17
+invoice_chatgpt_002,invoice,chatgpt,clean,subtotal,missed,1399.05,
+invoice_chatgpt_002,invoice,chatgpt,clean,tax,correct,139.91,139.91
+invoice_chatgpt_002,invoice,chatgpt,clean,total,correct,1538.96,1538.96
+invoice_chatgpt_002,invoice,chatgpt,clean,line_items,correct,"[{'description': 'Roast vegetable wrap lunch box', 'quantity': 27, 'unit_price': Decimal('12.50'), 'amount': Decimal('337.50')}, {'description': 'Herb chicken sandwich lunch box', 'quantity': 53, 'unit_price': Decimal('13.75'), 'amount': Decimal('728.75')}, {'description': 'Fresh fruit cup', 'quantity': 80, 'unit_price': Decimal('2.40'), 'amount': Decimal('192.00')}, {'description': 'Iced tea dispenser, 3 gallons', 'quantity': 3, 'unit_price': Decimal('22.00'), 'amount': Decimal('66.00')}, {'description': 'Compostable cup, sleeve of 50', 'quantity': 2, 'unit_price': Decimal('4.90'), 'amount': Decimal('9.80')}, {'description': 'Lunch station setup and removal', 'quantity': 1, 'unit_price': Decimal('65.00'), 'amount': Decimal('65.00')}]","[{'description': 'Roast vegetable wrap lunch box', 'quantity': 27, 'unit_price': Decimal('12.50'), 'amount': Decimal('337.50')}, {'description': 'Herb chicken sandwich lunch box', 'quantity': 53, 'unit_price': Decimal('13.75'), 'amount': Decimal('728.75')}, {'description': 'Fresh fruit cup', 'quantity': 80, 'unit_price': Decimal('2.40'), 'amount': Decimal('192.00')}, {'description': 'Iced tea dispenser, 3 gallons', 'quantity': 3, 'unit_price': Decimal('22.00'), 'amount': Decimal('66.00')}, {'description': 'Compostable cup, sleeve of 50', 'quantity': 2, 'unit_price': Decimal('4.90'), 'amount': Decimal('9.80')}, {'description': 'Lunch station setup and removal', 'quantity': 1, 'unit_price': Decimal('65.00'), 'amount': Decimal('65.00')}]"
+invoice_chatgpt_003,invoice,chatgpt,clean,vendor_name,correct,Kettlemere Wayfinding,Kettlemere Wayfinding
+invoice_chatgpt_003,invoice,chatgpt,clean,invoice_number,missed,KM-0058-R1,
+invoice_chatgpt_003,invoice,chatgpt,clean,invoice_date,correct,2025-07-07,2025-07-07
+invoice_chatgpt_003,invoice,chatgpt,clean,subtotal,missed,1454.00,
+invoice_chatgpt_003,invoice,chatgpt,clean,tax,correct,130.86,130.86
+invoice_chatgpt_003,invoice,chatgpt,clean,total,correct,1584.86,1584.86
+invoice_chatgpt_003,invoice,chatgpt,clean,line_items,correct,"[{'description': 'Raised letter room sign with tactile dots', 'quantity': 18, 'unit_price': Decimal('44.50'), 'amount': Decimal('801.00')}, {'description': 'Double-sided corridor arrow sign', 'quantity': 4, 'unit_price': Decimal('86.25'), 'amount': Decimal('345.00')}, {'description': 'Wall mount installation, per sign', 'quantity': 22, 'unit_price': Decimal('14.00'), 'amount': Decimal('308.00')}]","[{'description': 'Raised letter room sign with tactile dots', 'quantity': 18, 'unit_price': Decimal('44.50'), 'amount': Decimal('801.00')}, {'description': 'Double-sided corridor arrow sign', 'quantity': 4, 'unit_price': Decimal('86.25'), 'amount': Decimal('345.00')}, {'description': 'Wall mount installation, per sign', 'quantity': 22, 'unit_price': Decimal('14.00'), 'amount': Decimal('308.00')}]"
+invoice_chatgpt_004,invoice,chatgpt,clean,vendor_name,correct,Fablemoor Museum Mounts,Fablemoor Museum Mounts
+invoice_chatgpt_004,invoice,chatgpt,clean,invoice_number,correct,EXH.125.049,EXH.125.049
+invoice_chatgpt_004,invoice,chatgpt,clean,invoice_date,correct,2025-12-29,2025-12-29
+invoice_chatgpt_004,invoice,chatgpt,clean,subtotal,correct,2328.10,2328.10
+invoice_chatgpt_004,invoice,chatgpt,clean,tax,correct,139.69,139.69
+invoice_chatgpt_004,invoice,chatgpt,clean,total,correct,2467.79,2467.79
+invoice_chatgpt_004,invoice,chatgpt,clean,line_items,correct,"[{'description': 'Custom brass stand for ceramic vessel', 'quantity': 7, 'unit_price': Decimal('164.50'), 'amount': Decimal('1151.50')}, {'description': 'Clear acrylic book cradle, adjustable', 'quantity': 4, 'unit_price': Decimal('98.00'), 'amount': Decimal('392.00')}, {'description': 'Archival padding for display supports, per set', 'quantity': 11, 'unit_price': Decimal('12.60'), 'amount': Decimal('138.60')}, {'description': 'Powder coating, matte charcoal finish', 'quantity': 7, 'unit_price': Decimal('25.00'), 'amount': Decimal('175.00')}, {'description': 'On-site case fitting, per hour', 'quantity': 6, 'unit_price': Decimal('78.50'), 'amount': Decimal('471.00')}]","[{'description': 'Custom brass stand for ceramic vessel', 'quantity': 7, 'unit_price': Decimal('164.50'), 'amount': Decimal('1151.50')}, {'description': 'Clear acrylic book cradle, adjustable', 'quantity': 4, 'unit_price': Decimal('98.00'), 'amount': Decimal('392.00')}, {'description': 'Archival padding for display supports, per set', 'quantity': 11, 'unit_price': Decimal('12.60'), 'amount': Decimal('138.60')}, {'description': 'Powder coating, matte charcoal finish', 'quantity': 7, 'unit_price': Decimal('25.00'), 'amount': Decimal('175.00')}, {'description': 'On-site case fitting, per hour', 'quantity': 6, 'unit_price': Decimal('78.50'), 'amount': Decimal('471.00')}]"
+invoice_chatgpt_011,invoice,chatgpt,blurry,vendor_name,correct,Kitebriar Locker Maintenance,Kitebriar Locker Maintenance
+invoice_chatgpt_011,invoice,chatgpt,blurry,invoice_number,missed,KBM 260811-05,
+invoice_chatgpt_011,invoice,chatgpt,blurry,invoice_date,missed,2026-08-11,
+invoice_chatgpt_011,invoice,chatgpt,blurry,subtotal,missed,413.25,
+invoice_chatgpt_011,invoice,chatgpt,blurry,tax,missed,28.93,
+invoice_chatgpt_011,invoice,chatgpt,blurry,total,missed,442.18,
+invoice_chatgpt_011,invoice,chatgpt,blurry,line_items,missed,"[{'description': 'Replace recessed locker latch', 'quantity': 11, 'unit_price': Decimal('23.75'), 'amount': Decimal('261.25')}, {'description': 'Realign locker doors in east corridor', 'quantity': 16, 'unit_price': Decimal('9.50'), 'amount': Decimal('152.00')}]",
+invoice_chatgpt_012,invoice,chatgpt,blurry,vendor_name,correct,Twillbarrow Linen Service,Twillbarrow Linen Service
+invoice_chatgpt_012,invoice,chatgpt,blurry,invoice_number,missed,502-001867,
+invoice_chatgpt_012,invoice,chatgpt,blurry,invoice_date,missed,2025-11-14,
+invoice_chatgpt_012,invoice,chatgpt,blurry,subtotal,wrong,275.00,294.94
+invoice_chatgpt_012,invoice,chatgpt,blurry,tax,correct,19.94,19.94
+invoice_chatgpt_012,invoice,chatgpt,blurry,total,correct,294.94,294.94
+invoice_chatgpt_012,invoice,chatgpt,blurry,line_items,wrong,"[{'description': 'Wash and press banquet tablecloth', 'quantity': 28, 'unit_price': Decimal('4.65'), 'amount': Decimal('130.20')}, {'description': 'Launder white dinner napkin', 'quantity': 240, 'unit_price': Decimal('0.38'), 'amount': Decimal('91.20')}, {'description': 'Replace torn chair sash', 'quantity': 6, 'unit_price': Decimal('3.10'), 'amount': Decimal('18.60')}, {'description': 'Extra collection on event night', 'quantity': 1, 'unit_price': Decimal('35.00'), 'amount': Decimal('35.00')}]","[{'description': 'Wash and press banquet tablecioth', 'quantity': 28, 'unit_price': Decimal('4.65'), 'amount': Decimal('130.20')}, {'description': 'Launder white dinner napkin', 'quantity': 240, 'unit_price': Decimal('0.38'), 'amount': Decimal('91.26')}, {'description': 'Replace torn chair sash', 'quantity': 6, 'unit_price': Decimal('3.20'), 'amount': Decimal('18.60')}]"
+invoice_chatgpt_013,invoice,chatgpt,blurry,vendor_name,correct,Mothwick Film Lab,Mothwick Film Lab
+invoice_chatgpt_013,invoice,chatgpt,blurry,invoice_number,correct,MFL25100577,MFL25100577
+invoice_chatgpt_013,invoice,chatgpt,blurry,invoice_date,correct,2025-10-10,2025-10-10
+invoice_chatgpt_013,invoice,chatgpt,blurry,subtotal,correct,508.60,508.60
+invoice_chatgpt_013,invoice,chatgpt,blurry,tax,correct,40.69,40.69
+invoice_chatgpt_013,invoice,chatgpt,blurry,total,correct,549.29,549.29
+invoice_chatgpt_013,invoice,chatgpt,blurry,line_items,wrong,"[{'description': 'Black and white film processing, per roll', 'quantity': 14, 'unit_price': Decimal('11.50'), 'amount': Decimal('161.00')}, {'description': 'High resolution scan, per negative', 'quantity': 37, 'unit_price': Decimal('2.95'), 'amount': Decimal('109.15')}, {'description': 'Archival negative sleeve', 'quantity': 14, 'unit_price': Decimal('0.80'), 'amount': Decimal('11.20')}, {'description': 'Contact sheet, 8 by 10 inch', 'quantity': 14, 'unit_price': Decimal('6.75'), 'amount': Decimal('94.50')}, {'description': 'Luster print, 16 by 20 inch', 'quantity': 5, 'unit_price': Decimal('24.90'), 'amount': Decimal('124.50')}, {'description': 'Rigid print mailer', 'quantity': 1, 'unit_price': Decimal('8.25'), 'amount': Decimal('8.25')}]","[{'description': 'High resolution scan, per negative', 'quantity': 37, 'unit_price': Decimal('2.95'), 'amount': Decimal('109.15')}, {'description': 'Archival negative sleeve', 'quantity': 14, 'unit_price': Decimal('0.80'), 'amount': Decimal('11.20')}, {'description': 'Contact sheet, 8 by 10 inch', 'quantity': 14, 'unit_price': Decimal('6.75'), 'amount': Decimal('94.50')}, {'description': 'Luster print, 16 by 20 inch', 'quantity': 5, 'unit_price': Decimal('24.90'), 'amount': Decimal('124.50')}, {'description': 'Rigid print mailer', 'quantity': 1, 'unit_price': Decimal('8.25'), 'amount': Decimal('8.25')}]"
+invoice_chatgpt_014,invoice,chatgpt,blurry,vendor_name,correct,Greypaddle Ice Rink Services,Greypaddle Ice Rink Services
+invoice_chatgpt_014,invoice,chatgpt,blurry,invoice_number,missed,2026W02-013,
+invoice_chatgpt_014,invoice,chatgpt,blurry,invoice_date,missed,2026-01-09,
+invoice_chatgpt_014,invoice,chatgpt,blurry,subtotal,missed,893.00,
+invoice_chatgpt_014,invoice,chatgpt,blurry,tax,missed,71.44,
+invoice_chatgpt_014,invoice,chatgpt,blurry,total,missed,964.44,
+invoice_chatgpt_014,invoice,chatgpt,blurry,line_items,wrong,"[{'description': 'Ice resurfacing between practice sessions, per pass', 'quantity': 21, 'unit_price': Decimal('34.00'), 'amount': Decimal('714.00')}, {'description': 'Sharpen resurfacer blade', 'quantity': 1, 'unit_price': Decimal('76.50'), 'amount': Decimal('76.50')}, {'description': 'Replace rubber gate threshold', 'quantity': 2, 'unit_price': Decimal('51.25'), 'amount': Decimal('102.50')}]","[{'description': 'Ice resurfacing between practice', 'quantity': 21, 'unit_price': Decimal('34.00'), 'amount': Decimal('714.00')}]"
+invoice_chatgpt_021,invoice,chatgpt,rotated,vendor_name,wrong,Dewspoke,8L° LOPS
+invoice_chatgpt_021,invoice,chatgpt,rotated,invoice_number,missed,00073491,
+invoice_chatgpt_021,invoice,chatgpt,rotated,invoice_date,missed,2026-06-18,
+invoice_chatgpt_021,invoice,chatgpt,rotated,subtotal,missed,376.70,
+invoice_chatgpt_021,invoice,chatgpt,rotated,tax,missed,31.08,
+invoice_chatgpt_021,invoice,chatgpt,rotated,total,missed,407.78,
+invoice_chatgpt_021,invoice,chatgpt,rotated,line_items,missed,"[{'description': 'Cargo bike rear wheel rebuild', 'quantity': 2, 'unit_price': Decimal('86.00'), 'amount': Decimal('172.00')}, {'description': 'Stainless spoke with brass nipple', 'quantity': 72, 'unit_price': Decimal('1.15'), 'amount': Decimal('82.80')}, {'description': 'Rim tape, 24 inch', 'quantity': 2, 'unit_price': Decimal('5.95'), 'amount': Decimal('11.90')}, {'description': 'Hydraulic brake bleed', 'quantity': 4, 'unit_price': Decimal('27.50'), 'amount': Decimal('110.00')}]",
+invoice_chatgpt_022,invoice,chatgpt,rotated,vendor_name,correct,Oatcrest Roastery Equipment,Oatcrest Roastery Equipment
+invoice_chatgpt_022,invoice,chatgpt,rotated,invoice_number,correct,RO-26-11-044B,RO-26-11-044B
+invoice_chatgpt_022,invoice,chatgpt,rotated,invoice_date,correct,2026-11-30,2026-11-30
+invoice_chatgpt_022,invoice,chatgpt,rotated,subtotal,missed,4651.30,
+invoice_chatgpt_022,invoice,chatgpt,rotated,tax,missed,290.71,
+invoice_chatgpt_022,invoice,chatgpt,rotated,total,missed,4942.01,
+invoice_chatgpt_022,invoice,chatgpt,rotated,line_items,missed,"[{'description': 'Countertop sample coffee roaster', 'quantity': 1, 'unit_price': Decimal('3680.00'), 'amount': Decimal('3680.00')}, {'description': 'Stainless cooling tray', 'quantity': 2, 'unit_price': Decimal('146.00'), 'amount': Decimal('292.00')}, {'description': 'Replacement chaff screen', 'quantity': 4, 'unit_price': Decimal('19.95'), 'amount': Decimal('79.80')}, {'description': 'Temperature probe kit', 'quantity': 1, 'unit_price': Decimal('189.50'), 'amount': Decimal('189.50')}, {'description': 'Bench setup and test roast', 'quantity': 1, 'unit_price': Decimal('240.00'), 'amount': Decimal('240.00')}, {'description': 'Operator orientation, per hour', 'quantity': 2, 'unit_price': Decimal('85.00'), 'amount': Decimal('170.00')}]",
+invoice_chatgpt_023,invoice,chatgpt,rotated,vendor_name,correct,Hushweft,Hushweft
+invoice_chatgpt_023,invoice,chatgpt,rotated,invoice_number,correct,26/00104,26/00104
+invoice_chatgpt_023,invoice,chatgpt,rotated,invoice_date,correct,2026-01-29,2026-01-29
+invoice_chatgpt_023,invoice,chatgpt,rotated,subtotal,missed,297.00,
+invoice_chatgpt_023,invoice,chatgpt,rotated,tax,correct,11.88,11.88
+invoice_chatgpt_023,invoice,chatgpt,rotated,total,correct,308.88,308.88
+invoice_chatgpt_023,invoice,chatgpt,rotated,line_items,missed,"[{'description': 'Acoustic curtain rental for rehearsal room, per panel', 'quantity': 12, 'unit_price': Decimal('24.75'), 'amount': Decimal('297.00')}]",
+invoice_chatgpt_024,invoice,chatgpt,rotated,vendor_name,correct,Drumlark Court Resurfacing,Drumlark Court Resurfacing
+invoice_chatgpt_024,invoice,chatgpt,rotated,invoice_number,correct,CR/3126-B,CR/3126-B
+invoice_chatgpt_024,invoice,chatgpt,rotated,invoice_date,correct,2026-05-08,2026-05-08
+invoice_chatgpt_024,invoice,chatgpt,rotated,subtotal,missed,6811.40,
+invoice_chatgpt_024,invoice,chatgpt,rotated,tax,missed,476.80,
+invoice_chatgpt_024,invoice,chatgpt,rotated,total,missed,7288.20,
+invoice_chatgpt_024,invoice,chatgpt,rotated,line_items,missed,"[{'description': 'Clean and prepare outdoor tennis court', 'quantity': 3, 'unit_price': Decimal('340.00'), 'amount': Decimal('1020.00')}, {'description': 'Fill surface cracks, per linear foot', 'quantity': 126, 'unit_price': Decimal('4.75'), 'amount': Decimal('598.50')}, {'description': 'Apply two acrylic color coats, per court', 'quantity': 3, 'unit_price': Decimal('1460.00'), 'amount': Decimal('4380.00')}, {'description': 'Paint regulation doubles lines, per court', 'quantity': 3, 'unit_price': Decimal('225.00'), 'amount': Decimal('675.00')}, {'description': 'Replace center strap anchor', 'quantity': 2, 'unit_price': Decimal('68.95'), 'amount': Decimal('137.90')}]",
+invoice_chatgpt_031,invoice,chatgpt,missing,vendor_name,wrong,Ashpetal Mosaic House,Ashpetal Mosaic House Issue date: 27 Jan 2025
+invoice_chatgpt_031,invoice,chatgpt,missing,invoice_number,correct,,
+invoice_chatgpt_031,invoice,chatgpt,missing,invoice_date,correct,2025-01-27,2025-01-27
+invoice_chatgpt_031,invoice,chatgpt,missing,subtotal,missed,491.25,
+invoice_chatgpt_031,invoice,chatgpt,missing,tax,missed,49.13,
+invoice_chatgpt_031,invoice,chatgpt,missing,total,missed,540.38,
+invoice_chatgpt_031,invoice,chatgpt,missing,line_items,correct,"[{'description': 'Sea green glass tile, sheet of 144', 'quantity': 22, 'unit_price': Decimal('14.85'), 'amount': Decimal('326.70')}, {'description': 'Ivory border tile, 12 inch strip', 'quantity': 16, 'unit_price': Decimal('7.00'), 'amount': Decimal('112.00')}, {'description': 'White grout, 2 pound pouch', 'quantity': 3, 'unit_price': Decimal('11.25'), 'amount': Decimal('33.75')}, {'description': 'Rubber grout float', 'quantity': 2, 'unit_price': Decimal('9.40'), 'amount': Decimal('18.80')}]","[{'description': 'Sea green glass tile, sheet of 144', 'quantity': 22, 'unit_price': Decimal('14.85'), 'amount': Decimal('326.70')}, {'description': 'Ivory border tile, 12 inch strip', 'quantity': 16, 'unit_price': Decimal('7.00'), 'amount': Decimal('112.00')}, {'description': 'White grout, 2 pound pouch', 'quantity': 3, 'unit_price': Decimal('11.25'), 'amount': Decimal('33.75')}, {'description': 'Rubber grout float', 'quantity': 2, 'unit_price': Decimal('9.40'), 'amount': Decimal('18.80')}]"
+invoice_chatgpt_032,invoice,chatgpt,missing,vendor_name,correct,Ternwick Conference Captioning,Ternwick Conference Captioning
+invoice_chatgpt_032,invoice,chatgpt,missing,invoice_number,missed,CC/2025/029,
+invoice_chatgpt_032,invoice,chatgpt,missing,invoice_date,wrong,2025-02-28,2025-02-25
+invoice_chatgpt_032,invoice,chatgpt,missing,subtotal,correct,1425.60,1425.60
+invoice_chatgpt_032,invoice,chatgpt,missing,tax,correct,,
+invoice_chatgpt_032,invoice,chatgpt,missing,total,correct,1425.60,1425.60
+invoice_chatgpt_032,invoice,chatgpt,missing,line_items,wrong,"[{'description': 'Live captions for keynote sessions, per hour', 'quantity': 6, 'unit_price': Decimal('135.00'), 'amount': Decimal('810.00')}, {'description': 'Edited transcript, per recorded minute', 'quantity': 342, 'unit_price': Decimal('1.80'), 'amount': Decimal('615.60')}]","[{'description': 'Live captions for keynote sessions, per', 'quantity': 6, 'unit_price': Decimal('135.00'), 'amount': Decimal('810.00')}, {'description': 'Edited transcript, per recorded minute', 'quantity': 342, 'unit_price': Decimal('1.80'), 'amount': Decimal('615.60')}]"
+invoice_chatgpt_033,invoice,chatgpt,missing,vendor_name,correct,Copper Finch and Thimble Costume Rentals,Copper Finch and Thimble Costume Rentals
+invoice_chatgpt_033,invoice,chatgpt,missing,invoice_number,correct,R-5816/2,R-5816/2
+invoice_chatgpt_033,invoice,chatgpt,missing,invoice_date,missed,2025-05-19,
+invoice_chatgpt_033,invoice,chatgpt,missing,subtotal,correct,365.25,365.25
+invoice_chatgpt_033,invoice,chatgpt,missing,tax,correct,,
+invoice_chatgpt_033,invoice,chatgpt,missing,total,correct,388.08,388.08
+invoice_chatgpt_033,invoice,chatgpt,missing,line_items,correct,"[{'description': 'Velvet tailcoat, one week hire', 'quantity': 3, 'unit_price': Decimal('48.00'), 'amount': Decimal('144.00')}, {'description': 'Striped waistcoat, one week hire', 'quantity': 6, 'unit_price': Decimal('17.50'), 'amount': Decimal('105.00')}, {'description': 'Felt top hat, one week hire', 'quantity': 5, 'unit_price': Decimal('12.00'), 'amount': Decimal('60.00')}, {'description': 'Post-show garment cleaning', 'quantity': 9, 'unit_price': Decimal('6.25'), 'amount': Decimal('56.25')}]","[{'description': 'Velvet tailcoat, one week hire', 'quantity': 3, 'unit_price': Decimal('48.00'), 'amount': Decimal('144.00')}, {'description': 'Striped waistcoat, one week hire', 'quantity': 6, 'unit_price': Decimal('17.50'), 'amount': Decimal('105.00')}, {'description': 'Felt top hat, one week hire', 'quantity': 5, 'unit_price': Decimal('12.00'), 'amount': Decimal('60.00')}, {'description': 'Post-show garment cleaning', 'quantity': 9, 'unit_price': Decimal('6.25'), 'amount': Decimal('56.25')}]"
+invoice_chatgpt_034,invoice,chatgpt,missing,vendor_name,correct,Snowtiller Rail Yard Clearing,Snowtiller Rail Yard Clearing
+invoice_chatgpt_034,invoice,chatgpt,missing,invoice_number,wrong,Y26-3660-Z,12/31/2026
+invoice_chatgpt_034,invoice,chatgpt,missing,invoice_date,correct,2026-12-31,2026-12-31
+invoice_chatgpt_034,invoice,chatgpt,missing,subtotal,correct,2734.50,2734.50
+invoice_chatgpt_034,invoice,chatgpt,missing,tax,correct,246.11,246.11
+invoice_chatgpt_034,invoice,chatgpt,missing,total,correct,,
+invoice_chatgpt_034,invoice,chatgpt,missing,line_items,wrong,"[{'description': 'Loader and operator for platform snow removal, per hour', 'quantity': 9, 'unit_price': Decimal('178.50'), 'amount': Decimal('1606.50')}, {'description': 'Haul snow to disposal site, per truckload', 'quantity': 12, 'unit_price': Decimal('94.00'), 'amount': Decimal('1128.00')}]","[{'description': 'Loader and operator for platform snow removal, per', 'quantity': 9, 'unit_price': Decimal('178.50'), 'amount': Decimal('1606.50')}, {'description': 'Haul snow to disposal site, per truckload', 'quantity': 12, 'unit_price': Decimal('94.00'), 'amount': Decimal('1128.00')}]"
+invoice_chatgpt_041,invoice,chatgpt,handwritten,vendor_name,wrong,Cloveranvil Arena Footing,Copy sent
+invoice_chatgpt_041,invoice,chatgpt,handwritten,invoice_number,correct,2604220096,2604220096
+invoice_chatgpt_041,invoice,chatgpt,handwritten,invoice_date,correct,2026-04-22,2026-04-22
+invoice_chatgpt_041,invoice,chatgpt,handwritten,subtotal,missed,3658.00,
+invoice_chatgpt_041,invoice,chatgpt,handwritten,tax,missed,164.61,
+invoice_chatgpt_041,invoice,chatgpt,handwritten,total,missed,3822.61,
+invoice_chatgpt_041,invoice,chatgpt,handwritten,line_items,missed,"[{'description': 'Washed riding arena sand, per ton', 'quantity': 48, 'unit_price': Decimal('34.75'), 'amount': Decimal('1668.00')}, {'description': 'Dust control fiber, compressed bale', 'quantity': 14, 'unit_price': Decimal('52.50'), 'amount': Decimal('735.00')}, {'description': 'Truck delivery, per load', 'quantity': 3, 'unit_price': Decimal('185.00'), 'amount': Decimal('555.00')}, {'description': 'Laser grading with tractor, per hour', 'quantity': 5, 'unit_price': Decimal('140.00'), 'amount': Decimal('700.00')}]",
+invoice_chatgpt_042,invoice,chatgpt,handwritten,vendor_name,correct,Driftmoss Aquarium Care,Driftmoss Aquarium Care
+invoice_chatgpt_042,invoice,chatgpt,handwritten,invoice_number,correct,2025-04-118,2025-04-118
+invoice_chatgpt_042,invoice,chatgpt,handwritten,invoice_date,correct,2025-04-30,2025-04-30
+invoice_chatgpt_042,invoice,chatgpt,handwritten,subtotal,wrong,338.40,362.09
+invoice_chatgpt_042,invoice,chatgpt,handwritten,tax,correct,23.69,23.69
+invoice_chatgpt_042,invoice,chatgpt,handwritten,total,wrong,362.09,23.69
+invoice_chatgpt_042,invoice,chatgpt,handwritten,line_items,missed,"[{'description': 'Weekly lobby aquarium cleaning', 'quantity': 4, 'unit_price': Decimal('72.50'), 'amount': Decimal('290.00')}, {'description': 'Replacement carbon filter pad', 'quantity': 2, 'unit_price': Decimal('11.20'), 'amount': Decimal('22.40')}, {'description': 'Freshwater plant trimming', 'quantity': 1, 'unit_price': Decimal('26.00'), 'amount': Decimal('26.00')}]",
+invoice_chatgpt_043,invoice,chatgpt,handwritten,vendor_name,wrong,Siltglass Geotechnical Instruments,"Called, left message"
+invoice_chatgpt_043,invoice,chatgpt,handwritten,invoice_number,correct,SGI/26/0903-A,SGI/26/0903-A
+invoice_chatgpt_043,invoice,chatgpt,handwritten,invoice_date,correct,2026-09-03,2026-09-03
+invoice_chatgpt_043,invoice,chatgpt,handwritten,subtotal,missed,1798.60,
+invoice_chatgpt_043,invoice,chatgpt,handwritten,tax,correct,152.88,152.88
+invoice_chatgpt_043,invoice,chatgpt,handwritten,total,missed,1951.48,
+invoice_chatgpt_043,invoice,chatgpt,handwritten,line_items,missed,"[{'description': 'Digital borehole water level meter, 100 foot reel', 'quantity': 2, 'unit_price': Decimal('735.00'), 'amount': Decimal('1470.00')}, {'description': 'Spare stainless probe tip', 'quantity': 4, 'unit_price': Decimal('48.95'), 'amount': Decimal('195.80')}, {'description': 'Padded field case', 'quantity': 2, 'unit_price': Decimal('66.40'), 'amount': Decimal('132.80')}]",
+invoice_chatgpt_044,invoice,chatgpt,handwritten,vendor_name,wrong,Brindlecrest Trail Outfitters,Reed by Front deck
+invoice_chatgpt_044,invoice,chatgpt,handwritten,invoice_number,missed,T0051287,
+invoice_chatgpt_044,invoice,chatgpt,handwritten,invoice_date,correct,2025-04-08,2025-04-08
+invoice_chatgpt_044,invoice,chatgpt,handwritten,subtotal,correct,1567.15,1567.15
+invoice_chatgpt_044,invoice,chatgpt,handwritten,tax,correct,105.78,105.78
+invoice_chatgpt_044,invoice,chatgpt,handwritten,total,correct,1672.93,1672.93
+invoice_chatgpt_044,invoice,chatgpt,handwritten,line_items,wrong,"[{'description': 'Two person backpacking tent', 'quantity': 6, 'unit_price': Decimal('147.50'), 'amount': Decimal('885.00')}, {'description': 'Tent footprint', 'quantity': 6, 'unit_price': Decimal('22.95'), 'amount': Decimal('137.70')}, {'description': 'Foam sleeping pad', 'quantity': 12, 'unit_price': Decimal('19.85'), 'amount': Decimal('238.20')}, {'description': 'Dry bag, 20 liter', 'quantity': 12, 'unit_price': Decimal('16.40'), 'amount': Decimal('196.80')}, {'description': 'Reflective guy line, 50 foot spool', 'quantity': 3, 'unit_price': Decimal('9.75'), 'amount': Decimal('29.25')}, {'description': 'Aluminum tent stakes, pack of 8', 'quantity': 4, 'unit_price': Decimal('11.20'), 'amount': Decimal('44.80')}, {'description': 'Mesh equipment sack', 'quantity': 6, 'unit_price': Decimal('5.90'), 'amount': Decimal('35.40')}]","[{'description': 'Two péfson backpacking tent', 'quantity': 6, 'unit_price': Decimal('147.50'), 'amount': Decimal('885.00')}, {'description': 'Drybag.20liter =', 'quantity': 12, 'unit_price': Decimal('16.40'), 'amount': Decimal('196.80')}, {'description': 'Reflective guy line, 50 foot spool', 'quantity': 3, 'unit_price': Decimal('9.75'), 'amount': Decimal('29.25')}, {'description': 'Mesh equipment sack', 'quantity': 6, 'unit_price': Decimal('5.90'), 'amount': Decimal('35.40')}]"
+prior_auth_chatgpt_001,prior_auth,chatgpt,clean,patient_name,missed,Ellis Norvale,
+prior_auth_chatgpt_001,prior_auth,chatgpt,clean,member_id,correct,008693251,008693251
+prior_auth_chatgpt_001,prior_auth,chatgpt,clean,auth_number,correct,VB-MR-7785-A,VB-MR-7785-A
+prior_auth_chatgpt_001,prior_auth,chatgpt,clean,service,wrong,MRI of the left knee without contrast,visit count is l
+prior_auth_chatgpt_001,prior_auth,chatgpt,clean,approved_visits,missed,1,
+prior_auth_chatgpt_001,prior_auth,chatgpt,clean,start_date,correct,2025-11-14,2025-11-14
+prior_auth_chatgpt_001,prior_auth,chatgpt,clean,end_date,correct,2025-12-14,2025-12-14
+prior_auth_chatgpt_002,prior_auth,chatgpt,clean,patient_name,missed,Amir Loxbridge,
+prior_auth_chatgpt_002,prior_auth,chatgpt,clean,member_id,missed,LMC:093511,
+prior_auth_chatgpt_002,prior_auth,chatgpt,clean,auth_number,missed,26-044083-RE,
+prior_auth_chatgpt_002,prior_auth,chatgpt,clean,service,correct,individual psychotherapy,individual psychotherapy
+prior_auth_chatgpt_002,prior_auth,chatgpt,clean,approved_visits,correct,20,20
+prior_auth_chatgpt_002,prior_auth,chatgpt,clean,start_date,correct,2026-06-01,2026-06-01
+prior_auth_chatgpt_002,prior_auth,chatgpt,clean,end_date,correct,2026-11-30,2026-11-30
+prior_auth_chatgpt_003,prior_auth,chatgpt,clean,patient_name,missed,Juno Brackensail,
+prior_auth_chatgpt_003,prior_auth,chatgpt,clean,member_id,correct,A2W93670,A2W93670
+prior_auth_chatgpt_003,prior_auth,chatgpt,clean,auth_number,correct,AAC-25-1096,AAC-25-1096
+prior_auth_chatgpt_003,prior_auth,chatgpt,clean,service,wrong,speech-generating device training,visits across that period
+prior_auth_chatgpt_003,prior_auth,chatgpt,clean,approved_visits,correct,8,8
+prior_auth_chatgpt_003,prior_auth,chatgpt,clean,start_date,correct,2025-10-22,2025-10-22
+prior_auth_chatgpt_003,prior_auth,chatgpt,clean,end_date,correct,2026-01-21,2026-01-21
+prior_auth_chatgpt_004,prior_auth,chatgpt,clean,patient_name,correct,Talia Kestwick,Talia Kestwick
+prior_auth_chatgpt_004,prior_auth,chatgpt,clean,member_id,correct,SHM.08631.K2,SHM.08631.K2
+prior_auth_chatgpt_004,prior_auth,chatgpt,clean,auth_number,correct,GYN00017684,GYN00017684
+prior_auth_chatgpt_004,prior_auth,chatgpt,clean,service,missed,pelvic floor physical therapy,
+prior_auth_chatgpt_004,prior_auth,chatgpt,clean,approved_visits,correct,12,12
+prior_auth_chatgpt_004,prior_auth,chatgpt,clean,start_date,wrong,2026-06-11,2026-09-30
+prior_auth_chatgpt_004,prior_auth,chatgpt,clean,end_date,wrong,2026-09-30,2026-06-11
+prior_auth_chatgpt_011,prior_auth,chatgpt,blurry,patient_name,missed,Lyle Perewick,
+prior_auth_chatgpt_011,prior_auth,chatgpt,blurry,member_id,missed,BCH693807-5,
+prior_auth_chatgpt_011,prior_auth,chatgpt,blurry,auth_number,correct,WC26.03458,WC26.03458
+prior_auth_chatgpt_011,prior_auth,chatgpt,blurry,service,wrong,wheelchair seating assessment,the assessment
+prior_auth_chatgpt_011,prior_auth,chatgpt,blurry,approved_visits,missed,1,
+prior_auth_chatgpt_011,prior_auth,chatgpt,blurry,start_date,correct,2026-09-28,2026-09-28
+prior_auth_chatgpt_011,prior_auth,chatgpt,blurry,end_date,correct,2026-11-25,2026-11-25
+prior_auth_chatgpt_012,prior_auth,chatgpt,blurry,patient_name,correct,Aviva Wicksong,Aviva Wicksong
+prior_auth_chatgpt_012,prior_auth,chatgpt,blurry,member_id,correct,HQ-530-809-2,HQ-530-809-2
+prior_auth_chatgpt_012,prior_auth,chatgpt,blurry,auth_number,correct,604495/HH,604495/HH
+prior_auth_chatgpt_012,prior_auth,chatgpt,blurry,service,correct,home health aide assistance,home health aide assistance
+prior_auth_chatgpt_012,prior_auth,chatgpt,blurry,approved_visits,correct,45,45
+prior_auth_chatgpt_012,prior_auth,chatgpt,blurry,start_date,wrong,2026-03-01,2026-02-19
+prior_auth_chatgpt_012,prior_auth,chatgpt,blurry,end_date,correct,2026-05-31,2026-05-31
+prior_auth_chatgpt_013,prior_auth,chatgpt,blurry,patient_name,correct,Miles Torrensby,Miles Torrensby
+prior_auth_chatgpt_013,prior_auth,chatgpt,blurry,member_id,wrong,ACC-90-11853,ACC-90-1
+prior_auth_chatgpt_013,prior_auth,chatgpt,blurry,auth_number,missed,MOB 0764-5,
+prior_auth_chatgpt_013,prior_auth,chatgpt,blurry,service,wrong,orientation and mobility training for low vision,orientation and mobility training
+prior_auth_chatgpt_013,prior_auth,chatgpt,blurry,approved_visits,missed,11,
+prior_auth_chatgpt_013,prior_auth,chatgpt,blurry,start_date,wrong,2025-06-23,2025-09-26
+prior_auth_chatgpt_013,prior_auth,chatgpt,blurry,end_date,wrong,2025-09-26,2025-06-23
+prior_auth_chatgpt_014,prior_auth,chatgpt,blurry,patient_name,correct,Asha Nettleby,Asha Nettleby
+prior_auth_chatgpt_014,prior_auth,chatgpt,blurry,member_id,missed,OWM 488264 A,
+prior_auth_chatgpt_014,prior_auth,chatgpt,blurry,auth_number,wrong,TR-00978-25,TR400978-25
+prior_auth_chatgpt_014,prior_auth,chatgpt,blurry,service,missed,home dialysis training,
+prior_auth_chatgpt_014,prior_auth,chatgpt,blurry,approved_visits,correct,18,18
+prior_auth_chatgpt_014,prior_auth,chatgpt,blurry,start_date,wrong,2025-04-07,2025-03-31
+prior_auth_chatgpt_014,prior_auth,chatgpt,blurry,end_date,wrong,2025-06-06,2025-04-07
+prior_auth_chatgpt_021,prior_auth,chatgpt,rotated,patient_name,missed,Ezra Clovehart,
+prior_auth_chatgpt_021,prior_auth,chatgpt,rotated,member_id,missed,WL58Z00091,
+prior_auth_chatgpt_021,prior_auth,chatgpt,rotated,auth_number,missed,PRST-7041/B,
+prior_auth_chatgpt_021,prior_auth,chatgpt,rotated,service,missed,prosthetic gait training,
+prior_auth_chatgpt_021,prior_auth,chatgpt,rotated,approved_visits,missed,28,
+prior_auth_chatgpt_021,prior_auth,chatgpt,rotated,start_date,missed,2025-05-12,
+prior_auth_chatgpt_021,prior_auth,chatgpt,rotated,end_date,missed,2025-10-31,
+prior_auth_chatgpt_022,prior_auth,chatgpt,rotated,patient_name,missed,Nadia Crossmere,
+prior_auth_chatgpt_022,prior_auth,chatgpt,rotated,member_id,correct,MTR-029871-00,MTR-029871-00
+prior_auth_chatgpt_022,prior_auth,chatgpt,rotated,auth_number,correct,60174293,60174293
+prior_auth_chatgpt_022,prior_auth,chatgpt,rotated,service,missed,individual nutrition counseling,
+prior_auth_chatgpt_022,prior_auth,chatgpt,rotated,approved_visits,correct,6,6
+prior_auth_chatgpt_022,prior_auth,chatgpt,rotated,start_date,correct,2025-07-01,2025-07-01
+prior_auth_chatgpt_022,prior_auth,chatgpt,rotated,end_date,correct,2025-12-31,2025-12-31
+prior_auth_chatgpt_023,prior_auth,chatgpt,rotated,patient_name,missed,Kaya Ellersprig,
+prior_auth_chatgpt_023,prior_auth,chatgpt,rotated,member_id,missed,DHF30258101,
+prior_auth_chatgpt_023,prior_auth,chatgpt,rotated,auth_number,correct,26/BR/04961,26/BR/04961
+prior_auth_chatgpt_023,prior_auth,chatgpt,rotated,service,wrong,breast MRI with contrast,visit count
+prior_auth_chatgpt_023,prior_auth,chatgpt,rotated,approved_visits,missed,1,
+prior_auth_chatgpt_023,prior_auth,chatgpt,rotated,start_date,correct,2026-01-19,2026-01-19
+prior_auth_chatgpt_023,prior_auth,chatgpt,rotated,end_date,correct,2026-03-19,2026-03-19
+prior_auth_chatgpt_024,prior_auth,chatgpt,rotated,patient_name,correct,Inez Doveshore,Inez Doveshore
+prior_auth_chatgpt_024,prior_auth,chatgpt,rotated,member_id,missed,HMT-0030521-F,
+prior_auth_chatgpt_024,prior_auth,chatgpt,rotated,auth_number,missed,PA/699042/26,
+prior_auth_chatgpt_024,prior_auth,chatgpt,rotated,service,wrong,allergy immunotherapy injections,your renewal
+prior_auth_chatgpt_024,prior_auth,chatgpt,rotated,approved_visits,missed,40,
+prior_auth_chatgpt_024,prior_auth,chatgpt,rotated,start_date,missed,2026-12-14,
+prior_auth_chatgpt_024,prior_auth,chatgpt,rotated,end_date,missed,2027-12-13,
+prior_auth_chatgpt_031,prior_auth,chatgpt,missing,patient_name,missed,Otis Fenlow,
+prior_auth_chatgpt_031,prior_auth,chatgpt,missing,member_id,correct,,
+prior_auth_chatgpt_031,prior_auth,chatgpt,missing,auth_number,correct,FD-85106,FD-85106
+prior_auth_chatgpt_031,prior_auth,chatgpt,missing,service,missed,pediatric feeding therapy,
+prior_auth_chatgpt_031,prior_auth,chatgpt,missing,approved_visits,wrong,14,20
+prior_auth_chatgpt_031,prior_auth,chatgpt,missing,start_date,correct,2025-06-02,2025-06-02
+prior_auth_chatgpt_031,prior_auth,chatgpt,missing,end_date,correct,2025-09-12,2025-09-12
+prior_auth_chatgpt_032,prior_auth,chatgpt,missing,patient_name,missed,Ansel Prynwood,
+prior_auth_chatgpt_032,prior_auth,chatgpt,missing,member_id,correct,BWM00260751,BWM00260751
+prior_auth_chatgpt_032,prior_auth,chatgpt,missing,auth_number,correct,VEST/00187,VEST/00187
+prior_auth_chatgpt_032,prior_auth,chatgpt,missing,service,wrong,vestibular rehabilitation,sessions of vestibular rehabilitation
+prior_auth_chatgpt_032,prior_auth,chatgpt,missing,approved_visits,correct,10,10
+prior_auth_chatgpt_032,prior_auth,chatgpt,missing,start_date,correct,2026-04-15,2026-04-15
+prior_auth_chatgpt_032,prior_auth,chatgpt,missing,end_date,correct,,
+prior_auth_chatgpt_033,prior_auth,chatgpt,missing,patient_name,missed,Silas Pikehaven,
+prior_auth_chatgpt_033,prior_auth,chatgpt,missing,member_id,correct,GOH/009764/C,GOH/009764/C
+prior_auth_chatgpt_033,prior_auth,chatgpt,missing,auth_number,correct,RT-519802-25,RT-519802-25
+prior_auth_chatgpt_033,prior_auth,chatgpt,missing,service,wrong,radiation therapy,the full course of visits
+prior_auth_chatgpt_033,prior_auth,chatgpt,missing,approved_visits,correct,,
+prior_auth_chatgpt_033,prior_auth,chatgpt,missing,start_date,wrong,2025-11-03,2025-10-27
+prior_auth_chatgpt_033,prior_auth,chatgpt,missing,end_date,wrong,2026-01-09,2025-11-03
+prior_auth_chatgpt_034,prior_auth,chatgpt,missing,patient_name,correct,Dario Fellwick,Dario Fellwick
+prior_auth_chatgpt_034,prior_auth,chatgpt,missing,member_id,correct,RCA.61072.3,RCA.61072.3
+prior_auth_chatgpt_034,prior_auth,chatgpt,missing,auth_number,correct,HN2948/05,HN2948/05
+prior_auth_chatgpt_034,prior_auth,chatgpt,missing,service,missed,home nursing for wound care,
+prior_auth_chatgpt_034,prior_auth,chatgpt,missing,approved_visits,correct,9,9
+prior_auth_chatgpt_034,prior_auth,chatgpt,missing,start_date,correct,2025-05-21,2025-05-21
+prior_auth_chatgpt_034,prior_auth,chatgpt,missing,end_date,correct,,
+prior_auth_chatgpt_041,prior_auth,chatgpt,handwritten,patient_name,missed,Owen Starlingby,
+prior_auth_chatgpt_041,prior_auth,chatgpt,handwritten,member_id,correct,MRU-005819-A,MRU-005819-A
+prior_auth_chatgpt_041,prior_auth,chatgpt,handwritten,auth_number,missed,REH:2605319,
+prior_auth_chatgpt_041,prior_auth,chatgpt,handwritten,service,wrong,cognitive rehabilitation,Owen Starlingby
+prior_auth_chatgpt_041,prior_auth,chatgpt,handwritten,approved_visits,wrong,32,40
+prior_auth_chatgpt_041,prior_auth,chatgpt,handwritten,start_date,correct,2026-05-18,2026-05-18
+prior_auth_chatgpt_041,prior_auth,chatgpt,handwritten,end_date,correct,2026-10-16,2026-10-16
+prior_auth_chatgpt_042,prior_auth,chatgpt,handwritten,patient_name,missed,Isla Quillstone,
+prior_auth_chatgpt_042,prior_auth,chatgpt,handwritten,member_id,missed,CBH-81156009,
+prior_auth_chatgpt_042,prior_auth,chatgpt,handwritten,auth_number,correct,RDX.CB.00528,RDX.CB.00528
+prior_auth_chatgpt_042,prior_auth,chatgpt,handwritten,service,missed,CT scan of the sinuses,
+prior_auth_chatgpt_042,prior_auth,chatgpt,handwritten,approved_visits,missed,1,
+prior_auth_chatgpt_042,prior_auth,chatgpt,handwritten,start_date,correct,2025-03-03,2025-03-03
+prior_auth_chatgpt_042,prior_auth,chatgpt,handwritten,end_date,correct,2025-04-02,2025-04-02
+prior_auth_chatgpt_043,prior_auth,chatgpt,handwritten,patient_name,correct,Leila Bramblemont,Leila Bramblemont
+prior_auth_chatgpt_043,prior_auth,chatgpt,handwritten,member_id,missed,IQV00533-7,
+prior_auth_chatgpt_043,prior_auth,chatgpt,handwritten,auth_number,correct,0726/CL/918,0726/CL/918
+prior_auth_chatgpt_043,prior_auth,chatgpt,handwritten,service,missed,scleral contact lens fitting,
+prior_auth_chatgpt_043,prior_auth,chatgpt,handwritten,approved_visits,correct,4,4
+prior_auth_chatgpt_043,prior_auth,chatgpt,handwritten,start_date,correct,2026-07-28,2026-07-28
+prior_auth_chatgpt_043,prior_auth,chatgpt,handwritten,end_date,correct,2026-10-26,2026-10-26
+prior_auth_chatgpt_044,prior_auth,chatgpt,handwritten,patient_name,missed,Zoe Duskwell,
+prior_auth_chatgpt_044,prior_auth,chatgpt,handwritten,member_id,missed,PTHA 37155-09,
+prior_auth_chatgpt_044,prior_auth,chatgpt,handwritten,auth_number,correct,LYM-000693,LYM-000693
+prior_auth_chatgpt_044,prior_auth,chatgpt,handwritten,service,missed,lymphedema therapy,
+prior_auth_chatgpt_044,prior_auth,chatgpt,handwritten,approved_visits,wrong,12,18
+prior_auth_chatgpt_044,prior_auth,chatgpt,handwritten,start_date,correct,2026-02-09,2026-02-09
+prior_auth_chatgpt_044,prior_auth,chatgpt,handwritten,end_date,correct,2026-04-17,2026-04-17
