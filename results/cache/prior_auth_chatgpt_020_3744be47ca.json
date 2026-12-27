@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"for\",\n    \"quote\": \"for Callum Winteroak\",\n    \"value\": \"Callum Winteroak\"\n  },\n  \"member_id\": {\n    \"label\": \"member ID\",\n    \"quote\": \"member ID 69920503X\",\n    \"value\": \"69920503X\"\n  },\n  \"auth_number\": {\n    \"label\": \"authorization\",\n    \"quote\": \"authorization 25-82-310097\",\n    \"value\": \"25-82-310097\"\n  },\n  \"service\": {\n    \"label\": \"classes in\",\n    \"quote\": \"6 classes in diabetes self-management education\",\n    \"value\": \"diabetes self-management education\"\n  },\n  \"approved_visits\": {\n    \"label\": \"approved\",\n    \"quote\": \"approved 6 classes\",\n    \"value\": 6\n  },\n  \"start_date\": {\n    \"label\": \"from\",\n    \"quote\": \"from 2025-02-24\",\n    \"value\": \"2025-02-24\"\n  },\n  \"end_date\": {\n    \"label\": \"through\",\n    \"quote\": \"through 2025-08-22\",\n    \"value\": \"2025-08-22\"\n  }\n}",
+  "api_seconds": 6.49,
+  "input_tokens": 1375,
+  "output_tokens": 350
+}

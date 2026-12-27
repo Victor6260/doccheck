@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"To the parent or guardian of\",\n    \"quote\": \"To the parent or guardian of Theo Kintarrow\",\n    \"value\": \"Theo Kintarrow\"\n  },\n  \"member_id\": {\n    \"label\": \"Under member ID\",\n    \"quote\": \"Under member ID FC-078915-D\",\n    \"value\": \"FC-078915-D\"\n  },\n  \"auth_number\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"service\": {\n    \"label\": \"for\",\n    \"quote\": \"for center-based behavioral therapy\",\n    \"value\": \"center-based behavioral therapy\"\n  },\n  \"approved_visits\": {\n    \"label\": \"up to\",\n    \"quote\": \"up to 60 visits\",\n    \"value\": 60\n  },\n  \"start_date\": {\n    \"label\": \"scheduling care for\",\n    \"quote\": \"scheduling care for January 05, 2026\",\n    \"value\": \"2026-01-05\"\n  },\n  \"end_date\": {\n    \"label\": \"expires at the end of\",\n    \"quote\": \"expires at the end of June 30, 2026\",\n    \"value\": \"2026-06-30\"\n  }\n}",
+  "api_seconds": 5.03,
+  "input_tokens": 1375,
+  "output_tokens": 347
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"parents or guardians of\",\n    \"quote\": \"parents or guardians of Opal Wickenshire\",\n    \"value\": \"Opal Wickenshire\"\n  },\n  \"member_id\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"auth_number\": {\n    \"label\": \"approval number is\",\n    \"quote\": \"approval number is JB-55-2093\",\n    \"value\": \"JB-55-2093\"\n  },\n  \"service\": {\n    \"label\": \"is approved\",\n    \"quote\": \"Pediatric feeding therapy is approved\",\n    \"value\": \"Pediatric feeding therapy\"\n  },\n  \"approved_visits\": {\n    \"label\": \"visits to use\",\n    \"quote\": \"11 visits to use\",\n    \"value\": 11\n  },\n  \"start_date\": {\n    \"label\": \"starting\",\n    \"quote\": \"starting November 10, 2025\",\n    \"value\": \"2025-11-10\"\n  },\n  \"end_date\": {\n    \"label\": \"after\",\n    \"quote\": \"after February 09, 2026\",\n    \"value\": \"2026-02-09\"\n  }\n}",
+  "api_seconds": 1.79,
+  "input_tokens": 1375,
+  "output_tokens": 330
+}

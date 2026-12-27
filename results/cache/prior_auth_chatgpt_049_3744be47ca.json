@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"referral for\",\n    \"quote\": \"referral for Hugo Claythorn\",\n    \"value\": \"Hugo Claythorn\"\n  },\n  \"member_id\": {\n    \"label\": \"member number\",\n    \"quote\": \"member number FNB70084.09\",\n    \"value\": \"FNB70084.09\"\n  },\n  \"auth_number\": {\n    \"label\": \"Our authorization number is\",\n    \"quote\": \"Our authorization number is NC-386710\",\n    \"value\": \"NC-386710\"\n  },\n  \"service\": {\n    \"label\": \"We approved\",\n    \"quote\": \"We approved in-home speech therapy after a stroke\",\n    \"value\": \"in-home speech therapy after a stroke\"\n  },\n  \"approved_visits\": {\n    \"label\": \"approved allowance is\",\n    \"quote\": \"approved allowance is 22 home visits\",\n    \"value\": 22\n  },\n  \"start_date\": {\n    \"label\": \"period\",\n    \"quote\": \"period 17 Mar 2025\",\n    \"value\": \"2025-03-17\"\n  },\n  \"end_date\": {\n    \"label\": \"to\",\n    \"quote\": \"to 18 Jul 2025\",\n    \"value\": \"2025-07-18\"\n  }\n}",
+  "api_seconds": 3.21,
+  "input_tokens": 1375,
+  "output_tokens": 359
+}

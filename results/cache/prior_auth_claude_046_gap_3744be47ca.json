@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Dear\",\n    \"quote\": \"Dear Delphine Marrowby\",\n    \"value\": \"Delphine Marrowby\"\n  },\n  \"member_id\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"auth_number\": {\n    \"label\": \"authorization number\",\n    \"quote\": \"authorization number PA-610442\",\n    \"value\": \"PA-610442\"\n  },\n  \"service\": {\n    \"label\": \"request for\",\n    \"quote\": \"request for Occupational therapy\",\n    \"value\": \"Occupational therapy\"\n  },\n  \"approved_visits\": {\n    \"label\": \"approval covers\",\n    \"quote\": \"approval covers 16 visits\",\n    \"value\": 16\n  },\n  \"start_date\": {\n    \"label\": \"from\",\n    \"quote\": \"from February 03, 2025\",\n    \"value\": \"2025-02-03\"\n  },\n  \"end_date\": {\n    \"label\": \"to\",\n    \"quote\": \"to May 02, 2025\",\n    \"value\": \"2025-05-02\"\n  }\n}",
+  "api_seconds": 3.19,
+  "input_tokens": 1375,
+  "output_tokens": 318
+}

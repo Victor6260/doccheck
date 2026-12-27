@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Embercoil Exhaust Cleaning\",\n    \"value\": \"Embercoil Exhaust Cleaning\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Invoice Num.:\",\n    \"quote\": \"Invoice Num.: EC-771/26-JUL\",\n    \"value\": \"EC-771/26-JUL\"\n  },\n  \"invoice_date\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"subtotal\": {\n    \"label\": \"Cleaning Charges\",\n    \"quote\": \"Cleaning Charges $795.00\",\n    \"value\": 795.00\n  },\n  \"tax\": {\n    \"label\": \"Service Tax\",\n    \"quote\": \"Service Tax $47.70\",\n    \"value\": 47.70\n  },\n  \"total\": {\n    \"label\": \"Pay This Amount\",\n    \"quote\": \"Pay This Amount $842.70\",\n    \"value\": 842.70\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Overnight cleaning of kitchen hood and duct\",\n      \"quantity\": 2,\n      \"unit_price\": 310.00,\n      \"amount\": 620.00\n    },\n    {\n      \"description\": \"Degrease rooftop exhaust fan\",\n      \"quantity\": 2,\n      \"unit_price\": 87.50,\n      \"amount\": 175.00\n    }\n  ]\n}",
+  "api_seconds": 2.03,
+  "input_tokens": 1424,
+  "output_tokens": 393
+}

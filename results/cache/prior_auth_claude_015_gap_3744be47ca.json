@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"member ID\",\n    \"quote\": \"Kwabena Thistledown (member ID ZCC 5501 7742)\",\n    \"value\": \"Kwabena Thistledown\"\n  },\n  \"member_id\": {\n    \"label\": \"member ID\",\n    \"quote\": \"member ID ZCC 5501 7742\",\n    \"value\": \"ZCC 5501 7742\"\n  },\n  \"auth_number\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"service\": {\n    \"label\": \"Approval number\",\n    \"quote\": \"Approval number ________ is now active. It lets Kwabena Thistledown (member ID ZCC 5501 7742) receive Wheelchair fitting and training\",\n    \"value\": \"Wheelchair fitting and training\"\n  },\n  \"approved_visits\": {\n    \"label\": \"no more than\",\n    \"quote\": \"no more than 4 visits\",\n    \"value\": 4\n  },\n  \"start_date\": {\n    \"label\": \"take place on or after\",\n    \"quote\": \"take place on or after 2025-04-07\",\n    \"value\": \"2025-04-07\"\n  },\n  \"end_date\": {\n    \"label\": \"must take place by\",\n    \"quote\": \"must take place by 2025-06-06\",\n    \"value\": \"2025-06-06\"\n  }\n}",
+  "api_seconds": 2.01,
+  "input_tokens": 1375,
+  "output_tokens": 397
+}

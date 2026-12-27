@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Rookfern Records Transfer\",\n    \"value\": \"Rookfern Records Transfer\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Billing Document ID\",\n    \"quote\": \"Billing Document ID: 000018-FY25\",\n    \"value\": \"000018-FY25\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Document Date\",\n    \"quote\": \"Document Date: August 05, 2025\",\n    \"value\": \"2025-08-05\"\n  },\n  \"subtotal\": {\n    \"label\": \"Processing Fees\",\n    \"quote\": \"Processing Fees $1,246.80\",\n    \"value\": 1246.8\n  },\n  \"tax\": {\n    \"label\": \"Tax on Services\",\n    \"quote\": \"Tax on Services $0.00\",\n    \"value\": 0.0\n  },\n  \"total\": {\n    \"label\": \"Amount to Remit\",\n    \"quote\": \"Amount to Remit $1,246.80\",\n    \"value\": 1246.8\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Letter size document scanning, per image\",\n      \"quantity\": 12840,\n      \"unit_price\": 0.07,\n      \"amount\": 898.8\n    },\n    {\n      \"description\": \"Indexing by folder and year, per folder\",\n      \"quantity\": 216,\n      \"unit_price\": 1.25,\n      \"amount\": 270.0\n    },\n    {\n      \"description\": \"Return of archive cartons by courier\",\n      \"quantity\": 1,\n      \"unit_price\": 78.0,\n      \"amount\": 78.0\n    }\n  ]\n}",
+  "api_seconds": 5.24,
+  "input_tokens": 1424,
+  "output_tokens": 478
+}

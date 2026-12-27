@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"We are writing to\",\n    \"quote\": \"Saoirse Pemberwick\",\n    \"value\": \"Saoirse Pemberwick\"\n  },\n  \"member_id\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"auth_number\": {\n    \"label\": \"reference\",\n    \"quote\": \"IG25-REF-5583\",\n    \"value\": \"IG25-REF-5583\"\n  },\n  \"service\": {\n    \"label\": \"agreed that\",\n    \"quote\": \"Infusion therapy at home\",\n    \"value\": \"Infusion therapy at home\"\n  },\n  \"approved_visits\": {\n    \"label\": \"for\",\n    \"quote\": \"12 visits\",\n    \"value\": 12\n  },\n  \"start_date\": {\n    \"label\": \"no sooner than\",\n    \"quote\": \"July 21, 2025\",\n    \"value\": \"2025-07-21\"\n  },\n  \"end_date\": {\n    \"label\": \"no later than\",\n    \"quote\": \"October 20, 2025\",\n    \"value\": \"2025-10-20\"\n  }\n}",
+  "api_seconds": 3.34,
+  "input_tokens": 1346,
+  "output_tokens": 321
+}

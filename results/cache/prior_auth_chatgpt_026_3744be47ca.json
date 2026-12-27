@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"for\",\n    \"quote\": \"for Levi Moorhaven\",\n    \"value\": \"Levi Moorhaven\"\n  },\n  \"member_id\": {\n    \"label\": \"member\",\n    \"quote\": \"member BV-412-8703\",\n    \"value\": \"BV-412-8703\"\n  },\n  \"auth_number\": {\n    \"label\": \"authorization\",\n    \"quote\": \"authorization BVP/25/SN662\",\n    \"value\": \"BVP/25/SN662\"\n  },\n  \"service\": {\n    \"label\": \"schedule an\",\n    \"quote\": \"schedule an overnight sleep study\",\n    \"value\": \"overnight sleep study\"\n  },\n  \"approved_visits\": {\n    \"label\": \"visit limit of\",\n    \"quote\": \"visit limit of 1\",\n    \"value\": 1\n  },\n  \"start_date\": {\n    \"label\": \"within the approved window of\",\n    \"quote\": \"August 11, 2025\",\n    \"value\": \"2025-08-11\"\n  },\n  \"end_date\": {\n    \"label\": \"through\",\n    \"quote\": \"November 10, 2025\",\n    \"value\": \"2025-11-10\"\n  }\n}",
+  "api_seconds": 7.65,
+  "input_tokens": 1375,
+  "output_tokens": 342
+}

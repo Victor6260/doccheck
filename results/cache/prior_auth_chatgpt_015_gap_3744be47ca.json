@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"the name on the intake form is\",\n    \"quote\": \"the name on the intake form is Reid Vellthorn\",\n    \"value\": \"Reid Vellthorn\"\n  },\n  \"member_id\": {\n    \"label\": \"member\",\n    \"quote\": \"member SBR 061892 02\",\n    \"value\": \"SBR 061892 02\"\n  },\n  \"auth_number\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"service\": {\n    \"label\": \"approved\",\n    \"quote\": \"approved intensive outpatient rehabilitation\",\n    \"value\": \"intensive outpatient rehabilitation\"\n  },\n  \"approved_visits\": {\n    \"label\": \"approved visits under authorization\",\n    \"quote\": \"48\\nattendance days as approved visits under authorization\",\n    \"value\": 48\n  },\n  \"start_date\": {\n    \"label\": \"The first eligible day is\",\n    \"quote\": \"The first eligible day is\\n01/13/2025.\",\n    \"value\": \"2025-01-13\"\n  },\n  \"end_date\": {\n    \"label\": \"Attendance after\",\n    \"quote\": \"Attendance after 05/30/2025\",\n    \"value\": \"2025-05-30\"\n  }\n}",
+  "api_seconds": 2.69,
+  "input_tokens": 1375,
+  "output_tokens": 352
+}

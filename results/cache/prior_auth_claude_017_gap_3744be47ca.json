@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Lucinda Farthingworth!\",\n    \"quote\": \"Lucinda Farthingworth!\",\n    \"value\": \"Lucinda Farthingworth\"\n  },\n  \"member_id\": {\n    \"label\": \"member ID\",\n    \"quote\": \"member ID (MCA-L-88013)\",\n    \"value\": \"MCA-L-88013\"\n  },\n  \"auth_number\": {\n    \"label\": \"approval number\",\n    \"quote\": \"approval number (ME-4-2201-9)\",\n    \"value\": \"ME-4-2201-9\"\n  },\n  \"service\": {\n    \"label\": \"Aquatic therapy\",\n    \"quote\": \"Aquatic therapy\",\n    \"value\": \"Aquatic therapy\"\n  },\n  \"approved_visits\": {\n    \"label\": \"visits, good from\",\n    \"quote\": \"17 visits\",\n    \"value\": 17\n  },\n  \"start_date\": {\n    \"label\": \"good from\",\n    \"quote\": \"good from _________\",\n    \"value\": null\n  },\n  \"end_date\": {\n    \"label\": \"until\",\n    \"quote\": \"until 06/01/2026\",\n    \"value\": \"2026-06-01\"\n  }\n}",
+  "api_seconds": 5.2,
+  "input_tokens": 1375,
+  "output_tokens": 332
+}

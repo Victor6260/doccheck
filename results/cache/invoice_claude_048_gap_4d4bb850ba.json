@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Varrick and Stowe\\nTranslation Services\",\n    \"value\": \"Varrick and Stowe Translation Services\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Our Reference\",\n    \"quote\": \"Our Reference: VS/2025/318\",\n    \"value\": \"VS/2025/318\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Date of Invoice\",\n    \"quote\": \"Date of Invoice: 22 Oct 2025\",\n    \"value\": \"2025-10-22\"\n  },\n  \"subtotal\": {\n    \"label\": \"Net\",\n    \"quote\": \"Net\\n$3,836.00\",\n    \"value\": 3836.00\n  },\n  \"tax\": {\n    \"label\": \"Tax\",\n    \"quote\": \"Tax\\n$0.00\",\n    \"value\": 0.00\n  },\n  \"total\": {\n    \"label\": \"Net\",\n    \"quote\": \"Net\\n$3,836.00\",\n    \"value\": 3836.00\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Technical manual, German to English, per\\n100 words\",\n      \"quantity\": 184,\n      \"unit_price\": 17.00,\n      \"amount\": 3128.00\n    },\n    {\n      \"description\": \"Second reviewer pass, per hour\",\n      \"quantity\": 11,\n      \"unit_price\": 58.00,\n      \"amount\": 638.00\n    },\n    {\n      \"description\": \"Certified translation stamp, per document\",\n      \"quantity\": 2,\n      \"unit_price\": 35.00,\n      \"amount\": 70.00\n    }\n  ]\n}",
+  "api_seconds": 2.4,
+  "input_tokens": 1424,
+  "output_tokens": 488
+}

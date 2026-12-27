@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Chimeburrow Audio Description\",\n    \"value\": \"Chimeburrow Audio Description\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Reference Number:\",\n    \"quote\": \"Reference Number: AD-06-26-7B\",\n    \"value\": \"AD-06-26-7B\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Date Prepared:\",\n    \"quote\": \"Date Prepared: June 26, 2026\",\n    \"value\": \"2026-06-26\"\n  },\n  \"subtotal\": {\n    \"label\": \"Professional Fees\",\n    \"quote\": \"Professional Fees $1,573.00\",\n    \"value\": 1573.0\n  },\n  \"tax\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"total\": {\n    \"label\": \"Payable Now\",\n    \"quote\": \"Payable Now $1,573.00\",\n    \"value\": 1573.0\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Write descriptive narration, per finished minute\",\n      \"quantity\": 48,\n      \"unit_price\": 18.5,\n      \"amount\": 888.0\n    },\n    {\n      \"description\": \"Narration recording session\",\n      \"quantity\": 1,\n      \"unit_price\": 425.0,\n      \"amount\": 425.0\n    },\n    {\n      \"description\": \"Mix narration into stereo master\",\n      \"quantity\": 1,\n      \"unit_price\": 260.0,\n      \"amount\": 260.0\n    }\n  ]\n}",
+  "api_seconds": 4.51,
+  "input_tokens": 1424,
+  "output_tokens": 454
+}

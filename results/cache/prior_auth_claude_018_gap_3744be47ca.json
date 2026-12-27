@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Dear\",\n    \"quote\": \"Dear Thandiwe Brackenbury-Lowe\",\n    \"value\": \"Thandiwe Brackenbury-Lowe\"\n  },\n  \"member_id\": {\n    \"label\": \"member ID\",\n    \"quote\": \"ALC-000-7316 as the member ID\",\n    \"value\": \"ALC-000-7316\"\n  },\n  \"auth_number\": {\n    \"label\": \"approval\",\n    \"quote\": \"AMB-PA-25-0903 as the approval\",\n    \"value\": \"AMB-PA-25-0903\"\n  },\n  \"service\": {\n    \"label\": \"approved with a visit limit of 1. You must have it done between\",\n    \"quote\": \"PET scan, whole body is approved with a visit limit of 1.\",\n    \"value\": \"PET scan, whole body\"\n  },\n  \"approved_visits\": {\n    \"label\": \"visit limit of\",\n    \"quote\": \"visit limit of 1\",\n    \"value\": 1\n  },\n  \"start_date\": {\n    \"label\": \"between\",\n    \"quote\": \"between 09/08/2025\",\n    \"value\": \"09/08/2025\"\n  },\n  \"end_date\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  }\n}",
+  "api_seconds": 6.14,
+  "input_tokens": 1375,
+  "output_tokens": 363
+}

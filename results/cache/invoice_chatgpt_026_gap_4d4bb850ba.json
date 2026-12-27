@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Quillhaven Bindery\",\n    \"value\": \"Quillhaven Bindery\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Invoice No.:\",\n    \"quote\": \"Invoice No.: QH-25-0017\",\n    \"value\": \"QH-25-0017\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Date Issued:\",\n    \"quote\": \"Date Issued: January 03, 2025\",\n    \"value\": \"2025-01-03\"\n  },\n  \"subtotal\": {\n    \"label\": \"Bindery Charges\",\n    \"quote\": \"Bindery Charges\\n$571.60\",\n    \"value\": 571.6\n  },\n  \"tax\": {\n    \"label\": \"Sales Tax\",\n    \"quote\": \"Sales Tax\\n$34.30\",\n    \"value\": 34.3\n  },\n  \"total\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Sew and bind annual reports in navy cloth\",\n      \"quantity\": 24,\n      \"unit_price\": 18.4,\n      \"amount\": 441.6\n    },\n    {\n      \"description\": \"Brass die for spine lettering\",\n      \"quantity\": 1,\n      \"unit_price\": 64.0,\n      \"amount\": 64.0\n    },\n    {\n      \"description\": \"Gold foil stamping per cover\",\n      \"quantity\": 24,\n      \"unit_price\": 2.75,\n      \"amount\": 66.0\n    }\n  ]\n}",
+  "api_seconds": 3.89,
+  "input_tokens": 1424,
+  "output_tokens": 446
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"for bone density scanning for\",\n    \"quote\": \"bone density scanning for Rhea Larkhollow\",\n    \"value\": \"Rhea Larkhollow\"\n  },\n  \"member_id\": {\n    \"label\": \"member ID is\",\n    \"quote\": \"member ID is 92BLA0843\",\n    \"value\": \"92BLA0843\"\n  },\n  \"auth_number\": {\n    \"label\": \"authorization number\",\n    \"quote\": \"DXA 52803 as the authorization number\",\n    \"value\": \"DXA 52803\"\n  },\n  \"service\": {\n    \"label\": \"prior approval for\",\n    \"quote\": \"prior approval\\nfor bone density scanning\",\n    \"value\": \"bone density scanning\"\n  },\n  \"approved_visits\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"start_date\": {\n    \"label\": \"scan window opens\",\n    \"quote\": \"scan window opens 21 Aug\\n2025\",\n    \"value\": \"2025-08-21\"\n  },\n  \"end_date\": {\n    \"label\": \"closes\",\n    \"quote\": \"closes 20 Oct 2025\",\n    \"value\": \"2025-10-20\"\n  }\n}",
+  "api_seconds": 2.24,
+  "input_tokens": 1375,
+  "output_tokens": 348
+}

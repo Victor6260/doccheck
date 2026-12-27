@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Dear\",\n    \"quote\": \"Dear Celia Rookvale\",\n    \"value\": \"Celia Rookvale\"\n  },\n  \"member_id\": {\n    \"label\": \"member ID\",\n    \"quote\": \"member ID 70TMF86219\",\n    \"value\": \"70TMF86219\"\n  },\n  \"auth_number\": {\n    \"label\": \"authorization number is\",\n    \"quote\": \"authorization number is GEN-26-00044\",\n    \"value\": \"GEN-26-00044\"\n  },\n  \"service\": {\n    \"label\": \"approved\",\n    \"quote\": \"approved genetic counseling by video\",\n    \"value\": \"genetic counseling by video\"\n  },\n  \"approved_visits\": {\n    \"label\": \"for up to\",\n    \"quote\": \"for up to 2 visits\",\n    \"value\": 2\n  },\n  \"start_date\": {\n    \"label\": \"earliest eligible appointment date is\",\n    \"quote\": \"earliest eligible appointment date is November 02, 2026\",\n    \"value\": \"2026-11-02\"\n  },\n  \"end_date\": {\n    \"label\": \"latest is\",\n    \"quote\": \"latest is January 29, 2027\",\n    \"value\": \"2027-01-29\"\n  }\n}",
+  "api_seconds": 3.33,
+  "input_tokens": 1375,
+  "output_tokens": 358
+}

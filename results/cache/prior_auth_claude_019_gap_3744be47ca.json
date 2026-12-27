@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"This decision concerns member ____. We have approved Home ventilator care training for\",\n    \"quote\": \"Isolde Penhallowby\",\n    \"value\": \"Isolde Penhallowby\"\n  },\n  \"member_id\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"auth_number\": {\n    \"label\": \"Your authorization number is\",\n    \"quote\": \"NHF-9051-C\",\n    \"value\": \"NHF-9051-C\"\n  },\n  \"service\": {\n    \"label\": \"We have approved\",\n    \"quote\": \"Home ventilator care training\",\n    \"value\": \"Home ventilator care training\"\n  },\n  \"approved_visits\": {\n    \"label\": \"over the course of\",\n    \"quote\": \"21 visits\",\n    \"value\": 21\n  },\n  \"start_date\": {\n    \"label\": \"Lessons can be held from\",\n    \"quote\": \"2026-09-14\",\n    \"value\": \"2026-09-14\"\n  },\n  \"end_date\": {\n    \"label\": \"to\",\n    \"quote\": \"2026-12-13\",\n    \"value\": \"2026-12-13\"\n  }\n}",
+  "api_seconds": 3.38,
+  "input_tokens": 1375,
+  "output_tokens": 337
+}

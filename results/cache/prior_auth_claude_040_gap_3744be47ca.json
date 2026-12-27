@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Rafferty Holloway-Skene\",\n    \"quote\": \"Rafferty Holloway-Skene\",\n    \"value\": \"Rafferty Holloway-Skene\"\n  },\n  \"member_id\": {\n    \"label\": \"ID card, number\",\n    \"quote\": \"ID card, number KBK 71-2280\",\n    \"value\": \"KBK 71-2280\"\n  },\n  \"auth_number\": {\n    \"label\": \"authorization, number\",\n    \"quote\": \"authorization, number K0923316\",\n    \"value\": \"K0923316\"\n  },\n  \"service\": {\n    \"label\": \"Substance use intensive outpatient program\",\n    \"quote\": \"Substance use intensive outpatient program\",\n    \"value\": \"Substance use intensive outpatient program\"\n  },\n  \"approved_visits\": {\n    \"label\": \"up to\",\n    \"quote\": \"up to 27 visits\",\n    \"value\": 27\n  },\n  \"start_date\": {\n    \"label\": \"held from\",\n    \"quote\": \"held from 05/01/2026\",\n    \"value\": \"05/01/2026\"\n  },\n  \"end_date\": {\n    \"label\": \"lasts through\",\n    \"quote\": \"lasts through 06/12/2026\",\n    \"value\": \"06/12/2026\"\n  }\n}",
+  "api_seconds": 2.82,
+  "input_tokens": 1375,
+  "output_tokens": 373
+}

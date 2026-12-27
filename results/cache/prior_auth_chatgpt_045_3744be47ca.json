@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Dear\",\n    \"quote\": \"Dear Soren Tibberly,\",\n    \"value\": \"Soren Tibberly\"\n  },\n  \"member_id\": {\n    \"label\": \"member record\",\n    \"quote\": \"member record (C7-84-99213)\",\n    \"value\": \"C7-84-99213\"\n  },\n  \"auth_number\": {\n    \"label\": \"reference\",\n    \"quote\": \"reference 26US008047\",\n    \"value\": \"26US008047\"\n  },\n  \"service\": {\n    \"label\": \"approved your\",\n    \"quote\": \"approved your abdominal ultrasound\",\n    \"value\": \"abdominal ultrasound\"\n  },\n  \"approved_visits\": {\n    \"label\": \"visit limit on your member record (...) is\",\n    \"quote\": \"visit limit on your member record (C7-84-99213) is 1\",\n    \"value\": 1\n  },\n  \"start_date\": {\n    \"label\": \"date from\",\n    \"quote\": \"date from 20 Feb 2026\",\n    \"value\": \"2026-02-20\"\n  },\n  \"end_date\": {\n    \"label\": \"through\",\n    \"quote\": \"through 20 Mar 2026\",\n    \"value\": \"2026-03-20\"\n  }\n}",
+  "api_seconds": 3.6,
+  "input_tokens": 1375,
+  "output_tokens": 364
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Fathom and Rye Restaurant Equipment\",\n    \"value\": \"Fathom and Rye Restaurant Equipment\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Invoice #:\",\n    \"quote\": \"Invoice #: FR26-00015\",\n    \"value\": \"FR26-00015\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Invoice Date:\",\n    \"quote\": \"Invoice Date: 01/07/2026\",\n    \"value\": \"2026-01-07\"\n  },\n  \"subtotal\": {\n    \"label\": \"Equipment Subtotal\",\n    \"quote\": \"Equipment Subtotal $3,769.50\",\n    \"value\": 3769.5\n  },\n  \"tax\": {\n    \"label\": \"Sales Tax\",\n    \"quote\": \"Sales Tax $292.14\",\n    \"value\": 292.14\n  },\n  \"total\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Undercounter refrigerator, 48 in.\",\n      \"quantity\": 1,\n      \"unit_price\": 2389.0,\n      \"amount\": 2389.0\n    },\n    {\n      \"description\": \"Stainless prep table, 30 x 72 in.\",\n      \"quantity\": 2,\n      \"unit_price\": 344.0,\n      \"amount\": 688.0\n    },\n    {\n      \"description\": \"Sheet pan rack, 20 tier, with casters\",\n      \"quantity\": 3,\n      \"unit_price\": 142.5,\n      \"amount\": 427.5\n    },\n    {\n      \"description\": \"Freight and inside delivery\",\n      \"quantity\": 1,\n      \"unit_price\": 265.0,\n      \"amount\": 265.0\n    }\n  ]\n}",
+  "api_seconds": 2.63,
+  "input_tokens": 1432,
+  "output_tokens": 519
+}

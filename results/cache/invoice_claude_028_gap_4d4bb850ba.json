@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Ravenna Spoke Bicycle Works\",\n    \"value\": \"Ravenna Spoke Bicycle Works\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Ticket:\",\n    \"quote\": \"Ticket: RS#6640\",\n    \"value\": \"RS#6640\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Ready On:\",\n    \"quote\": \"Ready On: 06/16/2025\",\n    \"value\": \"2025-06-16\"\n  },\n  \"subtotal\": {\n    \"label\": \"Sub Total\",\n    \"quote\": \"Sub Total $439.39\",\n    \"value\": 439.39\n  },\n  \"tax\": {\n    \"label\": \"Tax\",\n    \"quote\": \"Tax $43.94\",\n    \"value\": 43.94\n  },\n  \"total\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Full tune-up, geared bike\",\n      \"quantity\": 2,\n      \"unit_price\": 120.0,\n      \"amount\": 240.0\n    },\n    {\n      \"description\": \"Chain, 11 speed\",\n      \"quantity\": 1,\n      \"unit_price\": 39.99,\n      \"amount\": 39.99\n    },\n    {\n      \"description\": \"Tire, 700 x 32, puncture resistant\",\n      \"quantity\": 2,\n      \"unit_price\": 54.95,\n      \"amount\": 109.9\n    },\n    {\n      \"description\": \"Brake pads, pair\",\n      \"quantity\": 3,\n      \"unit_price\": 16.5,\n      \"amount\": 49.5\n    }\n  ]\n}",
+  "api_seconds": 1.87,
+  "input_tokens": 1424,
+  "output_tokens": 495
+}

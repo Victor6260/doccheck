@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Dear\",\n    \"quote\": \"Dear Naomi Tideford\",\n    \"value\": \"Naomi Tideford\"\n  },\n  \"member_id\": {\n    \"label\": \"your member ID\",\n    \"quote\": \"your member ID 00591.WSH.02\",\n    \"value\": \"00591.WSH.02\"\n  },\n  \"auth_number\": {\n    \"label\": \"authorization\",\n    \"quote\": \"authorization INF26009982\",\n    \"value\": \"INF26009982\"\n  },\n  \"service\": {\n    \"label\": \"course of\",\n    \"quote\": \"course of\\noutpatient iron infusion therapy\",\n    \"value\": \"outpatient iron infusion therapy\"\n  },\n  \"approved_visits\": {\n    \"label\": \"We approved\",\n    \"quote\": \"We approved 5 visits\",\n    \"value\": 5\n  },\n  \"start_date\": {\n    \"label\": \"between\",\n    \"quote\": \"between\\n12/07/2026\",\n    \"value\": \"12/07/2026\"\n  },\n  \"end_date\": {\n    \"label\": \"and\",\n    \"quote\": \"and 01/22/2027\",\n    \"value\": \"01/22/2027\"\n  }\n}",
+  "api_seconds": 3.49,
+  "input_tokens": 1375,
+  "output_tokens": 352
+}

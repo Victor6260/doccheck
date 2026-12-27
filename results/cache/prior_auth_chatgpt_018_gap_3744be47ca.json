@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Dear\",\n    \"quote\": \"Dear Mina Gorsewell\",\n    \"value\": \"Mina Gorsewell\"\n  },\n  \"member_id\": {\n    \"label\": \"Your member ID is\",\n    \"quote\": \"Your member ID is ESN4902078C\",\n    \"value\": \"ESN4902078C\"\n  },\n  \"auth_number\": {\n    \"label\": \"authorization number\",\n    \"quote\": \"authorization number DME.008149\",\n    \"value\": \"DME.008149\"\n  },\n  \"service\": {\n    \"label\": \"training in the use of a\",\n    \"quote\": \"training in the use of a portable oxygen concentrator\",\n    \"value\": \"portable oxygen concentrator\"\n  },\n  \"approved_visits\": {\n    \"label\": \"set aside\",\n    \"quote\": \"set aside 2 visits\",\n    \"value\": 2\n  },\n  \"start_date\": {\n    \"label\": \"starting\",\n    \"quote\": \"starting 2025-12-08\",\n    \"value\": \"2025-12-08\"\n  },\n  \"end_date\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  }\n}",
+  "api_seconds": 4.09,
+  "input_tokens": 1375,
+  "output_tokens": 334
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"referral R25.47396 for\",\n    \"quote\": \"referral R25.47396 for Quinn Emberlake\",\n    \"value\": \"Quinn Emberlake\"\n  },\n  \"member_id\": {\n    \"label\": \"membership\",\n    \"quote\": \"membership TCHP790421B\",\n    \"value\": \"TCHP790421B\"\n  },\n  \"auth_number\": {\n    \"label\": \"authorization\",\n    \"quote\": \"authorization A25.47396\",\n    \"value\": \"A25.47396\"\n  },\n  \"service\": {\n    \"label\": \"approved\",\n    \"quote\": \"approved cardiac rehabilitation\",\n    \"value\": \"cardiac rehabilitation\"\n  },\n  \"approved_visits\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"start_date\": {\n    \"label\": \"beginning\",\n    \"quote\": \"beginning September 08, 2025\",\n    \"value\": \"2025-09-08\"\n  },\n  \"end_date\": {\n    \"label\": \"ending\",\n    \"quote\": \"ending January 16, 2026\",\n    \"value\": \"2026-01-16\"\n  }\n}",
+  "api_seconds": 2.96,
+  "input_tokens": 1375,
+  "output_tokens": 346
+}

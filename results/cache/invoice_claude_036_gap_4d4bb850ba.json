@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Wrenfield Janitorial Partners\",\n    \"value\": \"Wrenfield Janitorial Partners\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Inv. No.:\",\n    \"quote\": \"Inv. No.: WJP-0525-88\",\n    \"value\": \"WJP-0525-88\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Inv. Date:\",\n    \"quote\": \"Inv. Date: May 31, 2025\",\n    \"value\": \"2025-05-31\"\n  },\n  \"subtotal\": {\n    \"label\": \"Services Subtotal\",\n    \"quote\": \"Services Subtotal $2,538.00\",\n    \"value\": 2538.0\n  },\n  \"tax\": {\n    \"label\": \"Tax\",\n    \"quote\": \"Tax $152.28\",\n    \"value\": 152.28\n  },\n  \"total\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Nightly office cleaning, 2nd floor, per night\",\n      \"quantity\": 21,\n      \"unit_price\": 88.0,\n      \"amount\": 1848.0\n    },\n    {\n      \"description\": \"Restroom supply restock\",\n      \"quantity\": 4,\n      \"unit_price\": 56.25,\n      \"amount\": 225.0\n    },\n    {\n      \"description\": \"Interior window cleaning\",\n      \"quantity\": 1,\n      \"unit_price\": 275.0,\n      \"amount\": 275.0\n    },\n    {\n      \"description\": \"Carpet extraction, conference room\",\n      \"quantity\": 2,\n      \"unit_price\": 95.0,\n      \"amount\": 190.0\n    }\n  ]\n}",
+  "api_seconds": 6.11,
+  "input_tokens": 1424,
+  "output_tokens": 511
+}

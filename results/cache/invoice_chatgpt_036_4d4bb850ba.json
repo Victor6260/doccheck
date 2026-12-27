@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Pondrivet Toy Restoration\",\n    \"value\": \"Pondrivet Toy Restoration\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Repair docket\",\n    \"quote\": \"Repair docket REST-85a\",\n    \"value\": \"REST-85a\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Made Out On:\",\n    \"quote\": \"Made Out On: 19 Dec 2025\",\n    \"value\": \"2025-12-19\"\n  },\n  \"subtotal\": {\n    \"label\": \"Restoration Charges\",\n    \"quote\": \"Restoration Charges $270.00\",\n    \"value\": 270.0\n  },\n  \"tax\": {\n    \"label\": \"Tax on Work\",\n    \"quote\": \"Tax on Work $20.25\",\n    \"value\": 20.25\n  },\n  \"total\": {\n    \"label\": \"Total to Pay\",\n    \"quote\": \"Total to Pay $290.25\",\n    \"value\": 290.25\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Repair clockwork train winding mechanism\",\n      \"quantity\": 1,\n      \"unit_price\": 92.0,\n      \"amount\": 92.0\n    },\n    {\n      \"description\": \"Turn replacement wooden carriage wheel\",\n      \"quantity\": 8,\n      \"unit_price\": 6.5,\n      \"amount\": 52.0\n    },\n    {\n      \"description\": \"Match and retouch enamel paint, per hour\",\n      \"quantity\": 3,\n      \"unit_price\": 42.0,\n      \"amount\": 126.0\n    }\n  ]\n}",
+  "api_seconds": 2.39,
+  "input_tokens": 1424,
+  "output_tokens": 455
+}

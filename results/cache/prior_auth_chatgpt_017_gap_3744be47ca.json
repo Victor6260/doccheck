@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"For\",\n    \"quote\": \"For Maeve Dunquill\",\n    \"value\": \"Maeve Dunquill\"\n  },\n  \"member_id\": {\n    \"label\": \"plan ID\",\n    \"quote\": \"plan ID 81-4075320\",\n    \"value\": \"81-4075320\"\n  },\n  \"auth_number\": {\n    \"label\": \"authorization\",\n    \"quote\": \"authorization HPAC005841\",\n    \"value\": \"HPAC005841\"\n  },\n  \"service\": {\n    \"label\": \"approved service is\",\n    \"quote\": \"approved service is acupuncture for low back pain\",\n    \"value\": \"acupuncture for low back pain\"\n  },\n  \"approved_visits\": {\n    \"label\": \"limit of\",\n    \"quote\": \"limit of 6 visits\",\n    \"value\": 6\n  },\n  \"start_date\": {\n    \"label\": \"beginning and ending\",\n    \"quote\": \"beginning\\nand ending 01 Sep 2026\",\n    \"value\": null\n  },\n  \"end_date\": {\n    \"label\": \"ending\",\n    \"quote\": \"ending 01 Sep 2026\",\n    \"value\": \"2026-09-01\"\n  }\n}",
+  "api_seconds": 2.33,
+  "input_tokens": 1375,
+  "output_tokens": 341
+}

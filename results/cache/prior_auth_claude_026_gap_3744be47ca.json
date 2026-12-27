@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"you, Benedikt Harkaway.\",\n    \"quote\": \"you, Benedikt Harkaway.\",\n    \"value\": \"Benedikt Harkaway\"\n  },\n  \"member_id\": {\n    \"label\": \"Member ID:\",\n    \"quote\": \"Member ID: ULA-62-9071-5.\",\n    \"value\": \"ULA-62-9071-5\"\n  },\n  \"auth_number\": {\n    \"label\": \"Approval code:\",\n    \"quote\": \"Approval code: U26-000418.\",\n    \"value\": \"U26-000418\"\n  },\n  \"service\": {\n    \"label\": \"schedule\",\n    \"quote\": \"schedule Cardiac stress test with imaging\",\n    \"value\": \"Cardiac stress test with imaging\"\n  },\n  \"approved_visits\": {\n    \"label\": \"visit limit of\",\n    \"quote\": \"visit limit of 1.\",\n    \"value\": 1\n  },\n  \"start_date\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"end_date\": {\n    \"label\": \"to\",\n    \"quote\": \"to 04/03/2026\",\n    \"value\": \"2026-04-03\"\n  }\n}",
+  "api_seconds": 3.73,
+  "input_tokens": 1375,
+  "output_tokens": 336
+}

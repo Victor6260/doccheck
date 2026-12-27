@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Hillquaver Dialect Coaching\",\n    \"value\": \"Hillquaver Dialect Coaching\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Fee Note No.\",\n    \"quote\": \"Fee Note No.: 2025.6.19-D\",\n    \"value\": \"2025.6.19-D\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Fee Note Date\",\n    \"quote\": \"Fee Note Date: 2025-06-19\",\n    \"value\": \"2025-06-19\"\n  },\n  \"subtotal\": {\n    \"label\": \"Coaching Fees\",\n    \"quote\": \"Coaching Fees $1,025.00\",\n    \"value\": 1025.0\n  },\n  \"tax\": {\n    \"label\": \"Tax Payable\",\n    \"quote\": \"Tax Payable $0.00\",\n    \"value\": 0.0\n  },\n  \"total\": {\n    \"label\": \"Coaching Fees\",\n    \"quote\": \"Coaching Fees $1,025.00\",\n    \"value\": 1025.0\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Group dialect rehearsal, two hour session\",\n      \"quantity\": 4,\n      \"unit_price\": 215.0,\n      \"amount\": 860.0\n    },\n    {\n      \"description\": \"Custom pronunciation recording for cast\",\n      \"quantity\": 1,\n      \"unit_price\": 165.0,\n      \"amount\": 165.0\n    }\n  ]\n}",
+  "api_seconds": 1.71,
+  "input_tokens": 1424,
+  "output_tokens": 427
+}

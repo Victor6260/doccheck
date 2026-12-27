@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"therapy plan for\",\n    \"quote\": \"therapy plan for Lina Harrowell\",\n    \"value\": \"Lina Harrowell\"\n  },\n  \"member_id\": {\n    \"label\": \"member\",\n    \"quote\": \"member 004-09865-11\",\n    \"value\": \"004-09865-11\"\n  },\n  \"auth_number\": {\n    \"label\": \"Authorization\",\n    \"quote\": \"Authorization MB-OT-14190\",\n    \"value\": \"MB-OT-14190\"\n  },\n  \"service\": {\n    \"label\": \"permits ________ visits for\",\n    \"quote\": \"permits ________ visits for\\noccupational therapy for hand function\",\n    \"value\": \"occupational therapy for hand function\"\n  },\n  \"approved_visits\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"start_date\": {\n    \"label\": \"period\",\n    \"quote\": \"period 2025-02-10\",\n    \"value\": \"2025-02-10\"\n  },\n  \"end_date\": {\n    \"label\": \"through\",\n    \"quote\": \"through 2025-04-07\",\n    \"value\": \"2025-04-07\"\n  }\n}",
+  "api_seconds": 2.57,
+  "input_tokens": 1375,
+  "output_tokens": 354
+}

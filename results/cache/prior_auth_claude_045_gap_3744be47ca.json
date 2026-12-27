@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"support\",\n    \"quote\": \"support, Beatrix Yarnolds\",\n    \"value\": \"Beatrix Yarnolds\"\n  },\n  \"member_id\": {\n    \"label\": \"member ID\",\n    \"quote\": \"member ID TQ-305-88-117\",\n    \"value\": \"TQ-305-88-117\"\n  },\n  \"auth_number\": {\n    \"label\": \"bill us using\",\n    \"quote\": \"bill us using TQM902216\",\n    \"value\": \"TQM902216\"\n  },\n  \"service\": {\n    \"label\": \"approved for\",\n    \"quote\": \"approved for Outpatient mental health counseling\",\n    \"value\": \"Outpatient mental health counseling\"\n  },\n  \"approved_visits\": {\n    \"label\": \"approval allows\",\n    \"quote\": \"approval allows 26 visits in all\",\n    \"value\": 26\n  },\n  \"start_date\": {\n    \"label\": \"fall between\",\n    \"quote\": \"fall between 20 Oct 2025\",\n    \"value\": \"2025-10-20\"\n  },\n  \"end_date\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  }\n}",
+  "api_seconds": 4.94,
+  "input_tokens": 1375,
+  "output_tokens": 334
+}

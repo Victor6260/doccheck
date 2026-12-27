@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Member SPM-88407,\",\n    \"quote\": \"Ari Sablewick\",\n    \"value\": \"Ari Sablewick\"\n  },\n  \"member_id\": {\n    \"label\": \"Member\",\n    \"quote\": \"SPM-88407\",\n    \"value\": \"SPM-88407\"\n  },\n  \"auth_number\": {\n    \"label\": \"Authorization\",\n    \"quote\": \"OP/862074\",\n    \"value\": \"OP/862074\"\n  },\n  \"service\": {\n    \"label\": \"approved for\",\n    \"quote\": \"retinal imaging\",\n    \"value\": \"retinal imaging\"\n  },\n  \"approved_visits\": {\n    \"label\": \"valid for\",\n    \"quote\": \"2 visits\",\n    \"value\": 2\n  },\n  \"start_date\": {\n    \"label\": \"from\",\n    \"quote\": \"September 16, 2025\",\n    \"value\": \"2025-09-16\"\n  },\n  \"end_date\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  }\n}",
+  "api_seconds": 1.73,
+  "input_tokens": 1375,
+  "output_tokens": 305
+}

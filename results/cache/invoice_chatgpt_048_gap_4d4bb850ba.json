@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Juniper Spindle Honey\\nHouse\",\n    \"value\": \"Juniper Spindle Honey House\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Wholesale Invoice No.:\",\n    \"quote\": \"Wholesale Invoice No.: H0825-061\",\n    \"value\": \"H0825-061\"\n  },\n  \"invoice_date\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"subtotal\": {\n    \"label\": \"Product Value\",\n    \"quote\": \"Product Value\\n$893.40\",\n    \"value\": 893.40\n  },\n  \"tax\": {\n    \"label\": \"Food Sales Tax\",\n    \"quote\": \"Food Sales Tax\\n$17.87\",\n    \"value\": 17.87\n  },\n  \"total\": {\n    \"label\": \"Amount Due in Full\",\n    \"quote\": \"Amount Due in Full\\n$911.27\",\n    \"value\": 911.27\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Clover honey, case of 12 glass jars\",\n      \"quantity\": 8,\n      \"unit_price\": 71.40,\n      \"amount\": 571.20\n    },\n    {\n      \"description\": \"Cut comb honey, 8 ounce carton\",\n      \"quantity\": 36,\n      \"unit_price\": 8.95,\n      \"amount\": 322.20\n    }\n  ]\n}",
+  "api_seconds": 2.26,
+  "input_tokens": 1424,
+  "output_tokens": 413
+}

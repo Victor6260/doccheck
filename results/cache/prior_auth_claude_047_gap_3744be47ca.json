@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Congratulations,\",\n    \"quote\": \"Congratulations, Tamsin Ollerenby,\",\n    \"value\": \"Tamsin Ollerenby\"\n  },\n  \"member_id\": {\n    \"label\": \"member ID is\",\n    \"quote\": \"member ID is HVH5530971\",\n    \"value\": \"HVH5530971\"\n  },\n  \"auth_number\": {\n    \"label\": \"approval is number\",\n    \"quote\": null,\n    \"value\": null\n  },\n  \"service\": {\n    \"label\": \"approved\",\n    \"quote\": \"approved Prenatal home monitoring\",\n    \"value\": \"Prenatal home monitoring\"\n  },\n  \"approved_visits\": {\n    \"label\": \"up to\",\n    \"quote\": \"up to 19 times\",\n    \"value\": 19\n  },\n  \"start_date\": {\n    \"label\": \"between\",\n    \"quote\": \"between May 04, 2026\",\n    \"value\": \"2026-05-04\"\n  },\n  \"end_date\": {\n    \"label\": \"and\",\n    \"quote\": \"and September 04, 2026\",\n    \"value\": \"2026-09-04\"\n  }\n}",
+  "api_seconds": 2.3,
+  "input_tokens": 1375,
+  "output_tokens": 329
+}

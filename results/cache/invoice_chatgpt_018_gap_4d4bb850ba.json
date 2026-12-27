@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Orchard Kestrel Cold Press\",\n    \"value\": \"Orchard Kestrel Cold Press\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Sales Invoice:\",\n    \"quote\": \"Sales Invoice: P1583-25\",\n    \"value\": \"P1583-25\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Invoice Dated:\",\n    \"quote\": \"Invoice Dated: 09/24/2025\",\n    \"value\": \"2025-09-24\"\n  },\n  \"subtotal\": {\n    \"label\": \"Product Subtotal\",\n    \"quote\": \"Product Subtotal $667.90\",\n    \"value\": 667.9\n  },\n  \"tax\": {\n    \"label\": \"Food Tax\",\n    \"quote\": \"Food Tax $16.70\",\n    \"value\": 16.7\n  },\n  \"total\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Pear nectar, case of 12 bottles\",\n      \"quantity\": 9,\n      \"unit_price\": 33.6,\n      \"amount\": 302.4\n    },\n    {\n      \"description\": \"Cloudy apple juice, 5 gallon box\",\n      \"quantity\": 4,\n      \"unit_price\": 28.9,\n      \"amount\": 115.6\n    },\n    {\n      \"description\": \"Apple and quince blend, case of 12 bottles\",\n      \"quantity\": 6,\n      \"unit_price\": 38.4,\n      \"amount\": 230.4\n    },\n    {\n      \"description\": \"Sample bottles, pack of 6\",\n      \"quantity\": 2,\n      \"unit_price\": 9.75,\n      \"amount\": 19.5\n    }\n  ]\n}",
+  "api_seconds": 5.43,
+  "input_tokens": 1424,
+  "output_tokens": 505
+}

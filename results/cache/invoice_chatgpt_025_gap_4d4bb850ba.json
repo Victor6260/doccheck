@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Whistleford Pet Shuttle\",\n    \"value\": \"Whistleford Pet Shuttle\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Trip Invoice\",\n    \"quote\": \"Trip Invoice: TRP#25148\",\n    \"value\": \"TRP#25148\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Billed On\",\n    \"quote\": \"Billed On: 28 May 2025\",\n    \"value\": \"2025-05-28\"\n  },\n  \"subtotal\": {\n    \"label\": \"Fare Subtotal\",\n    \"quote\": \"Fare Subtotal\\n$271.50\",\n    \"value\": 271.5\n  },\n  \"tax\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"total\": {\n    \"label\": \"Fare Due\",\n    \"quote\": \"Fare Due\\n$279.65\",\n    \"value\": 279.65\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Shelter to foster center shuttle, one way\",\n      \"quantity\": 3,\n      \"unit_price\": 58.0,\n      \"amount\": 174.0\n    },\n    {\n      \"description\": \"Large travel crate rental, per trip\",\n      \"quantity\": 6,\n      \"unit_price\": 8.75,\n      \"amount\": 52.5\n    },\n    {\n      \"description\": \"Waiting time, per 15 minutes\",\n      \"quantity\": 5,\n      \"unit_price\": 9.0,\n      \"amount\": 45.0\n    }\n  ]\n}",
+  "api_seconds": 4.78,
+  "input_tokens": 1424,
+  "output_tokens": 450
+}

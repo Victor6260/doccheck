@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Velloway Stationers and Engraving\",\n    \"value\": \"Velloway Stationers and Engraving\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Order No.\",\n    \"quote\": \"Order No. 442\",\n    \"value\": \"442\"\n  },\n  \"invoice_date\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"subtotal\": {\n    \"label\": \"Sum of Items\",\n    \"quote\": \"Sum of Items $1,147.50\",\n    \"value\": 1147.5\n  },\n  \"tax\": {\n    \"label\": \"Sales Tax\",\n    \"quote\": \"Sales Tax $103.28\",\n    \"value\": 103.28\n  },\n  \"total\": {\n    \"label\": \"Total Payable\",\n    \"quote\": \"Total Payable $1,250.78\",\n    \"value\": 1250.78\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Engraved invitation suite, per set\",\n      \"quantity\": 125,\n      \"unit_price\": 6.8,\n      \"amount\": 850.0\n    },\n    {\n      \"description\": \"Envelope addressing, per envelope\",\n      \"quantity\": 125,\n      \"unit_price\": 1.1,\n      \"amount\": 137.5\n    },\n    {\n      \"description\": \"Copper plate, custom monogram\",\n      \"quantity\": 1,\n      \"unit_price\": 160.0,\n      \"amount\": 160.0\n    }\n  ]\n}",
+  "api_seconds": 7.66,
+  "input_tokens": 1424,
+  "output_tokens": 438
+}

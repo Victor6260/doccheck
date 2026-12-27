@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"member_id\": {\n    \"label\": \"member ID\",\n    \"quote\": \"member ID JHS/0182/455\",\n    \"value\": \"JHS/0182/455\"\n  },\n  \"auth_number\": {\n    \"label\": \"approval\",\n    \"quote\": \"approval 2026-EN-00277\",\n    \"value\": \"2026-EN-00277\"\n  },\n  \"service\": {\n    \"label\": \"insulin pump training\",\n    \"quote\": \"insulin pump training\",\n    \"value\": \"insulin pump training\"\n  },\n  \"approved_visits\": {\n    \"label\": \"appointments\",\n    \"quote\": \"3 appointments\",\n    \"value\": 3\n  },\n  \"start_date\": {\n    \"label\": \"from\",\n    \"quote\": \"from February 26, 2026\",\n    \"value\": \"2026-02-26\"\n  },\n  \"end_date\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  }\n}",
+  "api_seconds": 2.12,
+  "input_tokens": 1375,
+  "output_tokens": 310
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Good news,\",\n    \"quote\": \"Good news, Emmett Valecrest.\",\n    \"value\": \"Emmett Valecrest\"\n  },\n  \"member_id\": {\n    \"label\": \"member ID\",\n    \"quote\": \"member ID\\nFGH/566302.\",\n    \"value\": \"FGH/566302\"\n  },\n  \"auth_number\": {\n    \"label\": \"approval code\",\n    \"quote\": \"approval code SLP-0772-6\",\n    \"value\": \"SLP-0772-6\"\n  },\n  \"service\": {\n    \"label\": \"request for\",\n    \"quote\": \"request for sleep apnea equipment\\nfitting and instruction\",\n    \"value\": \"sleep apnea equipment fitting and instruction\"\n  },\n  \"approved_visits\": {\n    \"label\": \"allowed\",\n    \"quote\": null,\n    \"value\": null\n  },\n  \"start_date\": {\n    \"label\": \"dates from\",\n    \"quote\": \"dates from October 06, 2026\",\n    \"value\": \"2026-10-06\"\n  },\n  \"end_date\": {\n    \"label\": \"through\",\n    \"quote\": \"through November 06, 2026.\",\n    \"value\": \"2026-11-06\"\n  }\n}",
+  "api_seconds": 3.2,
+  "input_tokens": 1375,
+  "output_tokens": 347
+}

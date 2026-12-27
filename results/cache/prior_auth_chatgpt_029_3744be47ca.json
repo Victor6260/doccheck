@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Dear\",\n    \"quote\": \"Dear Elena Norridgeby\",\n    \"value\": \"Elena Norridgeby\"\n  },\n  \"member_id\": {\n    \"label\": \"member record\",\n    \"quote\": \"member record (CLW-601-7251)\",\n    \"value\": \"CLW-601-7251\"\n  },\n  \"auth_number\": {\n    \"label\": \"using\",\n    \"quote\": \"using A00567219\",\n    \"value\": \"A00567219\"\n  },\n  \"service\": {\n    \"label\": \"attend\",\n    \"quote\": \"attend group psychotherapy\",\n    \"value\": \"group psychotherapy\"\n  },\n  \"approved_visits\": {\n    \"label\": \"allows\",\n    \"quote\": \"allows 26 group sessions\",\n    \"value\": 26\n  },\n  \"start_date\": {\n    \"label\": \"from\",\n    \"quote\": \"from 04/01/2025\",\n    \"value\": \"2025-04-01\"\n  },\n  \"end_date\": {\n    \"label\": \"through\",\n    \"quote\": \"through 10/31/2025\",\n    \"value\": \"2025-10-31\"\n  }\n}",
+  "api_seconds": 2.26,
+  "input_tokens": 1375,
+  "output_tokens": 342
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"approval for ______ visits,\",\n    \"quote\": \"approval for ______ visits, Nico Ashwold\",\n    \"value\": \"Nico Ashwold\"\n  },\n  \"member_id\": {\n    \"label\": \"under member ID\",\n    \"quote\": \"under member ID BH440-7832\",\n    \"value\": \"BH440-7832\"\n  },\n  \"auth_number\": {\n    \"label\": \"using\",\n    \"quote\": \"using CI-26/77104\",\n    \"value\": \"CI-26/77104\"\n  },\n  \"service\": {\n    \"label\": \"specific to\",\n    \"quote\": \"specific to cochlear implant mapping\",\n    \"value\": \"cochlear implant mapping\"\n  },\n  \"approved_visits\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"start_date\": {\n    \"label\": \"takes effect on\",\n    \"quote\": \"takes effect on 10 Sep 2026\",\n    \"value\": \"2026-09-10\"\n  },\n  \"end_date\": {\n    \"label\": \"valid through\",\n    \"quote\": \"valid through 09 Mar 2027\",\n    \"value\": \"2027-03-09\"\n  }\n}",
+  "api_seconds": 4.68,
+  "input_tokens": 1375,
+  "output_tokens": 347
+}

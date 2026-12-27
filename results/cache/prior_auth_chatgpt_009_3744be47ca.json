@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Please keep this letter with your equipment records,\",\n    \"quote\": \"Keira Mossling\",\n    \"value\": \"Keira Mossling\"\n  },\n  \"member_id\": {\n    \"label\": \"Your member number is\",\n    \"quote\": \"WM 625 0407\",\n    \"value\": \"WM 625 0407\"\n  },\n  \"auth_number\": {\n    \"label\": \"under authorization number\",\n    \"quote\": \"EQT-5018-26\",\n    \"value\": \"EQT-5018-26\"\n  },\n  \"service\": {\n    \"label\": \"authorized\",\n    \"quote\": \"power wheelchair operation training\",\n    \"value\": \"power wheelchair operation training\"\n  },\n  \"approved_visits\": {\n    \"label\": \"for up to\",\n    \"quote\": \"4 visits\",\n    \"value\": 4\n  },\n  \"start_date\": {\n    \"label\": \"starting\",\n    \"quote\": \"08/04/2026\",\n    \"value\": \"2026-08-04\"\n  },\n  \"end_date\": {\n    \"label\": \"is\",\n    \"quote\": \"09/25/2026\",\n    \"value\": \"2026-09-25\"\n  }\n}",
+  "api_seconds": 6.98,
+  "input_tokens": 1375,
+  "output_tokens": 344
+}

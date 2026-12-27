@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Member\",\n    \"quote\": \"Member SPM-88407, Ari Sablewick\",\n    \"value\": \"Ari Sablewick\"\n  },\n  \"member_id\": {\n    \"label\": \"Member\",\n    \"quote\": \"Member SPM-88407\",\n    \"value\": \"SPM-88407\"\n  },\n  \"auth_number\": {\n    \"label\": \"Authorization\",\n    \"quote\": \"Authorization OP/862074\",\n    \"value\": \"OP/862074\"\n  },\n  \"service\": {\n    \"label\": \"prior approval for\",\n    \"quote\": \"prior approval for retinal imaging\",\n    \"value\": \"retinal imaging\"\n  },\n  \"approved_visits\": {\n    \"label\": \"is valid for\",\n    \"quote\": \"is valid for 2 visits\",\n    \"value\": 2\n  },\n  \"start_date\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"end_date\": {\n    \"label\": \"through\",\n    \"quote\": \"through March 16, 2026\",\n    \"value\": \"2026-03-16\"\n  }\n}",
+  "api_seconds": 4.36,
+  "input_tokens": 1375,
+  "output_tokens": 317
+}

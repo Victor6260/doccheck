@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Selma Flintgrove\",\n    \"quote\": \"Selma Flintgrove\",\n    \"value\": \"Selma Flintgrove\"\n  },\n  \"member_id\": {\n    \"label\": \"member number\",\n    \"quote\": \"member number OBI 094 287 11\",\n    \"value\": \"OBI 094 287 11\"\n  },\n  \"auth_number\": {\n    \"label\": \"authorization number\",\n    \"quote\": \"authorization number to give the practice is\\nOBC-FT-0006\",\n    \"value\": \"OBC-FT-0006\"\n  },\n  \"service\": {\n    \"label\": \"approved\",\n    \"quote\": \"approved family counseling\",\n    \"value\": \"family counseling\"\n  },\n  \"approved_visits\": {\n    \"label\": \"sessions\",\n    \"quote\": \"up to 10 sessions\",\n    \"value\": 10\n  },\n  \"start_date\": {\n    \"label\": \"begin on\",\n    \"quote\": \"begin on 24 Aug 2026\",\n    \"value\": \"2026-08-24\"\n  },\n  \"end_date\": {\n    \"label\": \"last session by\",\n    \"quote\": \"last session by 18 Dec 2026\",\n    \"value\": \"2026-12-18\"\n  }\n}",
+  "api_seconds": 6.22,
+  "input_tokens": 1375,
+  "output_tokens": 357
+}

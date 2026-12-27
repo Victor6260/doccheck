@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Bellowsprig Organ Works\",\n    \"value\": \"Bellowsprig Organ Works\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Estimate\",\n    \"quote\": \"Estimate BW 419 B\",\n    \"value\": \"BW 419 B\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Date Raised:\",\n    \"quote\": \"Date Raised: 11 Jun 2025\",\n    \"value\": \"2025-06-11\"\n  },\n  \"subtotal\": {\n    \"label\": \"Workshop Fees\",\n    \"quote\": \"Workshop Fees $1,288.80\",\n    \"value\": 1288.80\n  },\n  \"tax\": {\n    \"label\": \"Tax\",\n    \"quote\": \"Tax $0.00\",\n    \"value\": 0.00\n  },\n  \"total\": {\n    \"label\": \"Remittance Due\",\n    \"quote\": \"Remittance Due $1,288.80\",\n    \"value\": 1288.80\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Releather pedal bellows\",\n      \"quantity\": 2,\n      \"unit_price\": 385.00,\n      \"amount\": 770.00\n    },\n    {\n      \"description\": \"Tune chapel pipe organ on site\",\n      \"quantity\": 1,\n      \"unit_price\": 460.00,\n      \"amount\": 460.00\n    },\n    {\n      \"description\": \"Travel beyond workshop radius, per mile\",\n      \"quantity\": 84,\n      \"unit_price\": 0.70,\n      \"amount\": 58.80\n    }\n  ]\n}",
+  "api_seconds": 4.63,
+  "input_tokens": 1424,
+  "output_tokens": 460
+}

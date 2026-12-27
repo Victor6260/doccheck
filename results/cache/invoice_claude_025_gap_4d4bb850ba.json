@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Aldergrove Signal Radio\\nAdvertising\",\n    \"value\": \"Aldergrove Signal Radio Advertising\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Contract:\",\n    \"quote\": \"Contract: 18807\",\n    \"value\": \"18807\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Broadcast Month End:\",\n    \"quote\": \"Broadcast Month End: 2025-11-30\",\n    \"value\": \"2025-11-30\"\n  },\n  \"subtotal\": {\n    \"label\": \"Gross Billing\",\n    \"quote\": \"Gross Billing $5,210.00\",\n    \"value\": 5210.00\n  },\n  \"tax\": {\n    \"label\": \"Tax\",\n    \"quote\": \"Tax $0.00\",\n    \"value\": 0.00\n  },\n  \"total\": {\n    \"label\": \"Net Due\",\n    \"quote\": \"Net Due $5,210.00\",\n    \"value\": 5210.00\n  },\n  \"line_items\": [\n    {\n      \"description\": \"30 second spot, morning drive\",\n      \"quantity\": 40,\n      \"unit_price\": 85.00,\n      \"amount\": 3400.00\n    },\n    {\n      \"description\": \"30 second spot, midday\",\n      \"quantity\": 30,\n      \"unit_price\": 52.00,\n      \"amount\": 1560.00\n    },\n    {\n      \"description\": \"Spot production, voice and mix\",\n      \"quantity\": 1,\n      \"unit_price\": 250.00,\n      \"amount\": 250.00\n    }\n  ]\n}",
+  "api_seconds": 1.93,
+  "input_tokens": 1424,
+  "output_tokens": 470
+}

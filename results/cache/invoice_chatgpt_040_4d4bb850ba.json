@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Bristlemoon Chimney Sweep\",\n    \"value\": \"Bristlemoon Chimney Sweep\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Service Invoice\",\n    \"quote\": \"Service Invoice: SW-8/26-303\",\n    \"value\": \"SW-8/26-303\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Invoice Issued\",\n    \"quote\": \"Invoice Issued: 2026-08-24\",\n    \"value\": \"2026-08-24\"\n  },\n  \"subtotal\": {\n    \"label\": \"Service Subtotal\",\n    \"quote\": \"Service Subtotal $1,005.75\",\n    \"value\": 1005.75\n  },\n  \"tax\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"total\": {\n    \"label\": \"Balance Due\",\n    \"quote\": \"Balance Due $1,071.12\",\n    \"value\": 1071.12\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Sweep masonry fireplace flue\",\n      \"quantity\": 3,\n      \"unit_price\": 149.0,\n      \"amount\": 447.0\n    },\n    {\n      \"description\": \"Video inspection of flue liner\",\n      \"quantity\": 1,\n      \"unit_price\": 95.0,\n      \"amount\": 95.0\n    },\n    {\n      \"description\": \"Fit stainless rain cap\",\n      \"quantity\": 2,\n      \"unit_price\": 172.5,\n      \"amount\": 345.0\n    },\n    {\n      \"description\": \"Seal chimney crown hairline cracks\",\n      \"quantity\": 1,\n      \"unit_price\": 118.75,\n      \"amount\": 118.75\n    }\n  ]\n}",
+  "api_seconds": 2.58,
+  "input_tokens": 1424,
+  "output_tokens": 505
+}

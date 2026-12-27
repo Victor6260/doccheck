@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Dear\",\n    \"quote\": \"Dear Idris Mallowfen,\",\n    \"value\": \"Idris Mallowfen\"\n  },\n  \"member_id\": {\n    \"label\": \"member account\",\n    \"quote\": \"member account HD-90741-006\",\n    \"value\": \"HD-90741-006\"\n  },\n  \"auth_number\": {\n    \"label\": \"Approval number\",\n    \"quote\": \"Approval number OR.51824.X\",\n    \"value\": \"OR.51824.X\"\n  },\n  \"service\": {\n    \"label\": \"approval for a\",\n    \"quote\": \"approval for a\\npreoperative oral surgery consultation\",\n    \"value\": \"preoperative oral surgery consultation\"\n  },\n  \"approved_visits\": {\n    \"label\": \"visit limit of\",\n    \"quote\": \"visit limit of\\n1\",\n    \"value\": 1\n  },\n  \"start_date\": {\n    \"label\": \"date from\",\n    \"quote\": \"date from _________ through August\",\n    \"value\": null\n  },\n  \"end_date\": {\n    \"label\": \"through\",\n    \"quote\": \"through August\\n29, 2025\",\n    \"value\": \"2025-08-29\"\n  }\n}",
+  "api_seconds": 1.98,
+  "input_tokens": 1375,
+  "output_tokens": 341
+}

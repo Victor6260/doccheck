@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"invoice_number\": \"same\",\n  \"subtotal\": \"same\",\n  \"tax\": \"same\",\n  \"total\": \"same\"\n}",
+  "api_seconds": 1.45,
+  "input_tokens": 192,
+  "output_tokens": 38
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Dear\",\n    \"quote\": \"Dear Elena Norridgeby\",\n    \"value\": \"Elena Norridgeby\"\n  },\n  \"member_id\": {\n    \"label\": \"member record\",\n    \"quote\": \"member record (CLW-60J-7251)\",\n    \"value\": \"CLW-60J-7251\"\n  },\n  \"auth_number\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"service\": {\n    \"label\": \"approved to attend\",\n    \"quote\": \"approved to attend group psychotherapy\",\n    \"value\": \"group psychotherapy\"\n  },\n  \"approved_visits\": {\n    \"label\": \"group sessions\",\n    \"quote\": \"26 group sessions\",\n    \"value\": 26\n  },\n  \"start_date\": {\n    \"label\": \"from\",\n    \"quote\": \"from 04/01/2025\",\n    \"value\": \"2025-04-01\"\n  },\n  \"end_date\": {\n    \"label\": \"through\",\n    \"quote\": \"through 10/31/2025\",\n    \"value\": \"2025-10-31\"\n  }\n}",
+  "api_seconds": 3.17,
+  "input_tokens": 1375,
+  "output_tokens": 324
+}

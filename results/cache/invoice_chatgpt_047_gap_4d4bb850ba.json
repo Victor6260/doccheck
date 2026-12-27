@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": \"Invoice\",\n    \"quote\": \"Seven Larks Mobile\\nWeighbridge Testing\\nInvoice\",\n    \"value\": \"Seven Larks Mobile Weighbridge Testing\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Inspection record\",\n    \"quote\": \"Inspection record SL.420/26\",\n    \"value\": \"SL.420/26\"\n  },\n  \"invoice_date\": {\n    \"label\": \"Bill Issued On\",\n    \"quote\": \"Bill Issued On: 17 Feb 2026\",\n    \"value\": \"2026-02-17\"\n  },\n  \"subtotal\": {\n    \"label\": \"Testing Fees\",\n    \"quote\": \"Testing Fees\\n$1,125.00\",\n    \"value\": 1125.0\n  },\n  \"tax\": {\n    \"label\": \"Service Tax\",\n    \"quote\": \"Service Tax\\n$0.00\",\n    \"value\": 0.0\n  },\n  \"total\": {\n    \"label\": \"Sum Payable\",\n    \"quote\": \"Sum Payable\\n$1,125.00\",\n    \"value\": 1125.0\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Truck scale accuracy test with certified weights\",\n      \"quantity\": 1,\n      \"unit_price\": 1125.0,\n      \"amount\": 1125.0\n    }\n  ]\n}",
+  "api_seconds": 2.13,
+  "input_tokens": 1432,
+  "output_tokens": 376
+}

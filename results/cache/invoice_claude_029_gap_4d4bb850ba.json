@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Quellmark Cloud Backup\",\n    \"value\": \"Quellmark Cloud Backup\"\n  },\n  \"invoice_number\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"invoice_date\": {\n    \"label\": \"Issued On\",\n    \"quote\": \"Issued On: February 28, 2025\",\n    \"value\": \"2025-02-28\"\n  },\n  \"subtotal\": {\n    \"label\": \"Net Amount\",\n    \"quote\": \"Net Amount $321.00\",\n    \"value\": 321.00\n  },\n  \"tax\": {\n    \"label\": \"Taxes\",\n    \"quote\": \"Taxes $26.48\",\n    \"value\": 26.48\n  },\n  \"total\": {\n    \"label\": \"Amount Due\",\n    \"quote\": \"Amount Due $347.48\",\n    \"value\": 347.48\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Business backup plan, monthly, per seat\",\n      \"quantity\": 35,\n      \"unit_price\": 7.00,\n      \"amount\": 245.00\n    },\n    {\n      \"description\": \"Extra storage, 1 TB block\",\n      \"quantity\": 4,\n      \"unit_price\": 19.00,\n      \"amount\": 76.00\n    }\n  ]\n}",
+  "api_seconds": 2.99,
+  "input_tokens": 1424,
+  "output_tokens": 389
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"approved. Farid\",\n    \"quote\": \"approved. Farid Oakenshaw-Bell\",\n    \"value\": \"Farid Oakenshaw-Bell\"\n  },\n  \"member_id\": {\n    \"label\": \"Show ID\",\n    \"quote\": \"Show ID NUHT 330 918 44\",\n    \"value\": \"NUHT 330 918 44\"\n  },\n  \"auth_number\": {\n    \"label\": \"approval\",\n    \"quote\": \"approval T5-20977\",\n    \"value\": \"T5-20977\"\n  },\n  \"service\": {\n    \"label\": \"Acupuncture:\",\n    \"quote\": \"Acupuncture: approved\",\n    \"value\": \"Acupuncture\"\n  },\n  \"approved_visits\": {\n    \"label\": \"visits to use\",\n    \"quote\": \"6 visits to use\",\n    \"value\": 6\n  },\n  \"start_date\": {\n    \"label\": \"from\",\n    \"quote\": \"from 08/11/2025\",\n    \"value\": \"2025-11-08\"\n  },\n  \"end_date\": {\n    \"label\": \"through\",\n    \"quote\": \"through 08/11/2025\",\n    \"value\": \"2025-11-08\"\n  }\n}",
+  "api_seconds": 5.04,
+  "input_tokens": 1375,
+  "output_tokens": 355
+}

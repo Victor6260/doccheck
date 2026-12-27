@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Dear\",\n    \"quote\": \"Dear Ronan Vestmere\",\n    \"value\": \"Ronan Vestmere\"\n  },\n  \"member_id\": {\n    \"label\": \"member number is\",\n    \"quote\": \"member number is POC/720894/01\",\n    \"value\": \"POC/720894/01\"\n  },\n  \"auth_number\": {\n    \"label\": \"authorization is\",\n    \"quote\": \"authorization is 80412H\",\n    \"value\": \"80412H\"\n  },\n  \"service\": {\n    \"label\": \"approved in-home\",\n    \"quote\": \"approved in-home occupational therapy\",\n    \"value\": \"occupational therapy\"\n  },\n  \"approved_visits\": {\n    \"label\": \"may make up to\",\n    \"quote\": \"may make up to\",\n    \"value\": null\n  },\n  \"start_date\": {\n    \"label\": \"through\",\n    \"quote\": \"2026-05-27 through\",\n    \"value\": \"2026-05-27\"\n  },\n  \"end_date\": {\n    \"label\": \"through\",\n    \"quote\": \"through 2026-07-08\",\n    \"value\": \"2026-07-08\"\n  }\n}",
+  "api_seconds": 5.07,
+  "input_tokens": 1375,
+  "output_tokens": 344
+}

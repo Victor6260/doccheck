@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Freya Coveley\",\n    \"quote\": \"Freya Coveley\",\n    \"value\": \"Freya Coveley\"\n  },\n  \"member_id\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"auth_number\": {\n    \"label\": \"authorization\",\n    \"quote\": \"authorization SW.006301.OT\",\n    \"value\": \"SW.006301.OT\"\n  },\n  \"service\": {\n    \"label\": \"outpatient\",\n    \"quote\": \"outpatient splint adjustment\",\n    \"value\": \"outpatient splint adjustment\"\n  },\n  \"approved_visits\": {\n    \"label\": \"approved up to\",\n    \"quote\": \"approved up to 4 visits\",\n    \"value\": 4\n  },\n  \"start_date\": {\n    \"label\": \"period of\",\n    \"quote\": \"10/19/2026\",\n    \"value\": \"10/19/2026\"\n  },\n  \"end_date\": {\n    \"label\": \"through\",\n    \"quote\": \"12/18/2026\",\n    \"value\": \"12/18/2026\"\n  }\n}",
+  "api_seconds": 5.7,
+  "input_tokens": 1375,
+  "output_tokens": 322
+}

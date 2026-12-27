@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"for\",\n    \"quote\": \"for Tessa Oakenby\",\n    \"value\": \"Tessa Oakenby\"\n  },\n  \"member_id\": {\n    \"label\": \"member ID\",\n    \"quote\": \"member ID KM8R42Q-02\",\n    \"value\": \"KM8R42Q-02\"\n  },\n  \"auth_number\": {\n    \"label\": \"approval reference\",\n    \"quote\": \"approval reference in any correspondence\",\n    \"value\": \"000395187\"\n  },\n  \"service\": {\n    \"label\": \"sessions of\",\n    \"quote\": \"sessions of speech sound therapy\",\n    \"value\": \"speech sound therapy\"\n  },\n  \"approved_visits\": {\n    \"label\": \"authorizes up to\",\n    \"quote\": \"authorizes up to 16 sessions\",\n    \"value\": 16\n  },\n  \"start_date\": {\n    \"label\": \"begin on\",\n    \"quote\": \"begin on 12 Jan 2026\",\n    \"value\": \"2026-01-12\"\n  },\n  \"end_date\": {\n    \"label\": \"continue through\",\n    \"quote\": \"continue through 30 Apr 2026\",\n    \"value\": \"2026-04-30\"\n  }\n}",
+  "api_seconds": 2.33,
+  "input_tokens": 1375,
+  "output_tokens": 343
+}

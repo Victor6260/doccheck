@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Osgood Fen Pest Control\",\n    \"value\": \"Osgood Fen Pest Control\"\n  },\n  \"invoice_number\": {\n    \"label\": \"Service Ticket:\",\n    \"quote\": \"Service Ticket: 00918-Q2\",\n    \"value\": \"00918-Q2\"\n  },\n  \"invoice_date\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"subtotal\": {\n    \"label\": \"Service Charge\",\n    \"quote\": \"Service Charge $217.00\",\n    \"value\": 217.0\n  },\n  \"tax\": {\n    \"label\": \"Tax\",\n    \"quote\": \"Tax $15.19\",\n    \"value\": 15.19\n  },\n  \"total\": {\n    \"label\": \"Total Now Due\",\n    \"quote\": \"Total Now Due $232.19\",\n    \"value\": 232.19\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Quarterly exterior treatment\",\n      \"quantity\": 1,\n      \"unit_price\": 129.0,\n      \"amount\": 129.0\n    },\n    {\n      \"description\": \"Rodent bait station, serviced\",\n      \"quantity\": 8,\n      \"unit_price\": 11.0,\n      \"amount\": 88.0\n    }\n  ]\n}",
+  "api_seconds": 3.09,
+  "input_tokens": 1424,
+  "output_tokens": 379
+}

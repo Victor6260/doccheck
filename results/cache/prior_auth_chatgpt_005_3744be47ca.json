@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Freya Coveley\",\n    \"quote\": \"outpatient splint adjustment, Freya Coveley\",\n    \"value\": \"Freya Coveley\"\n  },\n  \"member_id\": {\n    \"label\": \"member number\",\n    \"quote\": \"member number\\n84-SWA-99702\",\n    \"value\": \"84-SWA-99702\"\n  },\n  \"auth_number\": {\n    \"label\": \"authorization\",\n    \"quote\": \"authorization SW.006301.OT\",\n    \"value\": \"SW.006301.OT\"\n  },\n  \"service\": {\n    \"label\": \"appointments for\",\n    \"quote\": \"appointments for outpatient splint adjustment\",\n    \"value\": \"outpatient splint adjustment\"\n  },\n  \"approved_visits\": {\n    \"label\": \"We\\napproved up to\",\n    \"quote\": \"We\\napproved up to 4 visits\",\n    \"value\": 4\n  },\n  \"start_date\": {\n    \"label\": \"period of\",\n    \"quote\": \"period of 10/19/2026\",\n    \"value\": \"10/19/2026\"\n  },\n  \"end_date\": {\n    \"label\": \"through\",\n    \"quote\": \"through\\n12/18/2026\",\n    \"value\": \"12/18/2026\"\n  }\n}",
+  "api_seconds": 2.74,
+  "input_tokens": 1375,
+  "output_tokens": 370
+}

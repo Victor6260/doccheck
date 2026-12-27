@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Rhys Covehall\",\n    \"quote\": \"Rhys Covehall\",\n    \"value\": \"Rhys Covehall\"\n  },\n  \"member_id\": {\n    \"label\": \"member ID\",\n    \"quote\": \"member ID LBH-7420190\",\n    \"value\": \"LBH-7420190\"\n  },\n  \"auth_number\": {\n    \"label\": \"authorization field\",\n    \"quote\": \"NCS/90128-A\",\n    \"value\": \"NCS/90128-A\"\n  },\n  \"service\": {\n    \"label\": \"request for\",\n    \"quote\": \"nerve conduction testing\",\n    \"value\": \"nerve conduction testing\"\n  },\n  \"approved_visits\": {\n    \"label\": \"authorized visit count is\",\n    \"quote\": \"1\",\n    \"value\": 1\n  },\n  \"start_date\": {\n    \"label\": \"take place between\",\n    \"quote\": \"December 15, 2025\",\n    \"value\": \"2025-12-15\"\n  },\n  \"end_date\": {\n    \"label\": \"and\",\n    \"quote\": \"February 13, 2026\",\n    \"value\": \"2026-02-13\"\n  }\n}",
+  "api_seconds": 2.32,
+  "input_tokens": 1375,
+  "output_tokens": 342
+}

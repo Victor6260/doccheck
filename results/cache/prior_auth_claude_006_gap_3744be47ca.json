@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"Hi\",\n    \"quote\": \"Hi Priya Lanternby\",\n    \"value\": \"Priya Lanternby\"\n  },\n  \"member_id\": {\n    \"label\": \"ID\",\n    \"quote\": \"ID MWK-0072-9915\",\n    \"value\": \"MWK-0072-9915\"\n  },\n  \"auth_number\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"service\": {\n    \"label\": \"scan is approved. The details are simple:\",\n    \"quote\": \"scan is approved. The details are simple: CT scan of the chest with contrast\",\n    \"value\": \"CT scan of the chest with contrast\"\n  },\n  \"approved_visits\": {\n    \"label\": \"visit limit\",\n    \"quote\": \"visit limit 1\",\n    \"value\": 1\n  },\n  \"start_date\": {\n    \"label\": \"no earlier than\",\n    \"quote\": \"no earlier than 12 May 2025\",\n    \"value\": \"2025-05-12\"\n  },\n  \"end_date\": {\n    \"label\": \"no later than\",\n    \"quote\": \"no later than 11 Jul 2025\",\n    \"value\": \"2025-07-11\"\n  }\n}",
+  "api_seconds": 4.68,
+  "input_tokens": 1375,
+  "output_tokens": 346
+}

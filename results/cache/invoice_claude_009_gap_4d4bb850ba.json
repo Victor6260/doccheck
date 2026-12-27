@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"vendor_name\": {\n    \"label\": null,\n    \"quote\": \"Greyloch Court Reporting\",\n    \"value\": \"Greyloch Court Reporting\"\n  },\n  \"invoice_number\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"invoice_date\": {\n    \"label\": \"Invoiced\",\n    \"quote\": \"Invoiced: 18 Dec 2025\",\n    \"value\": \"2025-12-18\"\n  },\n  \"subtotal\": {\n    \"label\": \"Reporting Fees\",\n    \"quote\": \"Reporting Fees $1,236.80\",\n    \"value\": 1236.8\n  },\n  \"tax\": {\n    \"label\": \"Tax\",\n    \"quote\": \"Tax $0.00\",\n    \"value\": 0.0\n  },\n  \"total\": {\n    \"label\": \"Total Due\",\n    \"quote\": \"Total Due $1,236.80\",\n    \"value\": 1236.8\n  },\n  \"line_items\": [\n    {\n      \"description\": \"Deposition transcript, original, per page\",\n      \"quantity\": 212,\n      \"unit_price\": 4.85,\n      \"amount\": 1028.2\n    },\n    {\n      \"description\": \"Appearance fee, half day\",\n      \"quantity\": 1,\n      \"unit_price\": 175.0,\n      \"amount\": 175.0\n    },\n    {\n      \"description\": \"Exhibit scanning, per page\",\n      \"quantity\": 96,\n      \"unit_price\": 0.35,\n      \"amount\": 33.6\n    }\n  ]\n}",
+  "api_seconds": 4.99,
+  "input_tokens": 1424,
+  "output_tokens": 434
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"for\",\n    \"quote\": \"for Tobias Wrenlock\",\n    \"value\": \"Tobias Wrenlock\"\n  },\n  \"member_id\": {\n    \"label\": \"member\",\n    \"quote\": \"member CBA/40/19283\",\n    \"value\": \"CBA/40/19283\"\n  },\n  \"auth_number\": {\n    \"label\": \"number\",\n    \"quote\": \"number AUTH-0045571\",\n    \"value\": \"AUTH-0045571\"\n  },\n  \"service\": {\n    \"label\": \"Home health nursing is certified as medically necessary for\",\n    \"quote\": \"Home health nursing is certified as medically necessary for\",\n    \"value\": \"Home health nursing\"\n  },\n  \"approved_visits\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"start_date\": {\n    \"label\": \"between\",\n    \"quote\": \"between 03/17/2025\",\n    \"value\": \"2025-03-17\"\n  },\n  \"end_date\": {\n    \"label\": \"and\",\n    \"quote\": \"and 05/16/2025\",\n    \"value\": \"2025-05-16\"\n  }\n}",
+  "api_seconds": 1.96,
+  "input_tokens": 1353,
+  "output_tokens": 343
+}

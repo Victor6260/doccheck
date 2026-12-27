@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"visits at home,\",\n    \"quote\": \"visits at home, Nina Gablewick.\",\n    \"value\": \"Nina Gablewick\"\n  },\n  \"member_id\": {\n    \"label\": \"member ID\",\n    \"quote\": \"member ID TFC/038671D\",\n    \"value\": \"TFC/038671D\"\n  },\n  \"auth_number\": {\n    \"label\": \"authorization number\",\n    \"quote\": \"authorization number 0008329-26\",\n    \"value\": \"0008329-26\"\n  },\n  \"service\": {\n    \"label\": \"postpartum nursing visits\",\n    \"quote\": \"postpartum nursing visits\",\n    \"value\": \"postpartum nursing visits\"\n  },\n  \"approved_visits\": {\n    \"label\": null,\n    \"quote\": null,\n    \"value\": null\n  },\n  \"start_date\": {\n    \"label\": \"as early as\",\n    \"quote\": \"as early as 02 Apr 2026\",\n    \"value\": \"2026-04-02\"\n  },\n  \"end_date\": {\n    \"label\": \"through\",\n    \"quote\": \"through 30 Apr 2026\",\n    \"value\": \"2026-04-30\"\n  }\n}",
+  "api_seconds": 5.66,
+  "input_tokens": 1375,
+  "output_tokens": 344
+}

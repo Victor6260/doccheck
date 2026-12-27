@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\n  \"patient_name\": {\n    \"label\": \"parent or guardian of\",\n    \"quote\": \"parent or guardian of Theo Kintarrow\",\n    \"value\": \"Theo Kintarrow\"\n  },\n  \"member_id\": {\n    \"label\": \"member ID\",\n    \"quote\": \"member ID FC-078915-D\",\n    \"value\": \"FC-078915-D\"\n  },\n  \"auth_number\": {\n    \"label\": \"authorization number\",\n    \"quote\": \"authorization number BH.26.73019\",\n    \"value\": \"BH.26.73019\"\n  },\n  \"service\": {\n    \"label\": \"plan allows up to 60 visits for\",\n    \"quote\": \"plan allows up to 60 visits for center-based behavioral therapy\",\n    \"value\": \"center-based behavioral therapy\"\n  },\n  \"approved_visits\": {\n    \"label\": \"plan allows up to\",\n    \"quote\": \"plan allows up to 60 visits\",\n    \"value\": 60\n  },\n  \"start_date\": {\n    \"label\": \"start scheduling care for\",\n    \"quote\": \"start scheduling care for January 05, 2026\",\n    \"value\": \"2026-01-05\"\n  },\n  \"end_date\": {\n    \"label\": \"expires at the end of\",\n    \"quote\": \"expires at the end of June 30, 2026\",\n    \"value\": \"2026-06-30\"\n  }\n}",
+  "api_seconds": 2.61,
+  "input_tokens": 1375,
+  "output_tokens": 388
+}
