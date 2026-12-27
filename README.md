@@ -107,7 +107,7 @@ calls.
 
 ## Use of AI
 
-Claude and ChatGPT wrote the content of the synthetic documents. The document reader itself uses Gemini.
+I built this project with an AI coding assistant (Claude). I chose to use two sources of test data, asked for harder cases with missing fields, and ran the experiments. Claude and ChatGPT wrote the content of the synthetic documents, and DocCheck itself uses Gemini to read them.
 
 ## Limits
 
