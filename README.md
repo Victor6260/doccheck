@@ -20,15 +20,18 @@ right answer is empty, because the document does not contain the value.
 |---|---|---|---|
 | OCR and rules, no AI | 50.8% | 827 | 21 of 144 |
 | Gemini alone | 96.2% | 64 | 39 of 144 |
-| Gemini + DocCheck | test run in progress | | |
+| **Gemini + DocCheck** | **97.1%** | **9** | **3 of 144** |
 
-On the 160 development documents, where the checks were designed, errors with no warning went from 37 to 10. In
-return, a person looks at 13.8% of the fields. Development results are usually better than test results, so the
-final test is what counts.
+- Errors with no warning fell by 86% compared with Gemini alone, from 3.8% to 0.5% of all fields.
+- 99.4% of the fields that DocCheck accepted without review were correct (1,415 of 1,424).
+- In return, a person looks at 15.2% of the fields. Of these 256 flags, 39 were errors, 101 were required fields that
+  really are missing, and 116 were false alarms.
 
 The improvement has two sources. DocCheck uses a stricter prompt than "Gemini alone", in a separate model call, and
-that lowered the errors from 37 to 31. The checks then flagged 21 of those 31. Flagging does not change a value, so
-the checks reduce silent errors and not the number of wrong values.
+matches every value with its quote. That lowered the errors from 64 to 48. The checks then flagged 39 of those 48.
+Flagging does not change a value, so it makes errors visible and does not remove them.
+
+The checks were designed on 160 other documents, where errors with no warning went from 37 to 10.
 
 Definitions, limits and all numbers are on the
 [evaluation page](https://doccheck-victor.streamlit.app/evaluation).
@@ -54,6 +57,8 @@ The first version of the checks only asked the model to quote its source. Errors
 number on an invoice is a real quote too, so the check passed. That led to the label check. The next version deleted
 every doubtful value, and accuracy fell from 96.7% to 94.2% because it threw away correct values with unusual labels.
 Now a doubtful value stays as a suggestion that a person confirms.
+
+These steps were tested on the development documents.
 
 ## Run it locally
 
@@ -100,10 +105,16 @@ calls.
 | `data/` | Synthetic documents with answer keys |
 | `results/` | One row per judged field, and saved model replies |
 
+## Use of AI
+
+Most of the code was written with an AI coding assistant (Claude). Claude and ChatGPT also wrote the content of the
+synthetic documents. The document reader itself uses Gemini.
+
 ## Limits
 
-- All documents are synthetic. Claude and ChatGPT wrote the content, and the pen marks use a handwriting font.
+- All documents are synthetic, and the pen marks use a handwriting font. Results on real scans will differ.
 - In about a quarter of the invoices, the date has a label such as Move Date or Order Date. The answer key counts it
   as the invoice date, which is open to debate.
 - Two document types, one page each, in English, and one model.
-- Some errors still pass. The "Missed detection" example in the demo shows one and explains why.
+- 9 of the 48 errors in the final test had no warning. In 4 of them, the model copied only part of a
+  service name. The "Missed detection" example in the demo explains a similar case from the development documents.

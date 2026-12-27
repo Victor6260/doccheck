@@ -280,7 +280,7 @@ def validation_quality(t, where):
         ["Error detection precision", (m.share(t["caught"], t["flagged"]), f"{t['caught']} of {t['flagged']} flags"),
          "Flags that pointed to an error"],
         ["Accuracy of accepted fields",
-         (m.share(t["accepted_correct"], t["accepted"]), f"{t['accepted_correct']} of {t['accepted']} fields"),
+         (m.share(t["accepted_correct"], t["accepted"]), f"{t['accepted_correct']:,} of {t['accepted']:,} fields"),
          "Correct among the fields nobody is asked to check"],
         ["Human review rate", (m.share(t["flagged"], t["fields"]), f"{t['flagged']} of {t['fields']:,} fields"),
          "The cost of the checks"],
