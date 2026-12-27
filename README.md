@@ -107,8 +107,7 @@ calls.
 
 ## Use of AI
 
-Most of the code was written with an AI coding assistant (Claude). Claude and ChatGPT also wrote the content of the
-synthetic documents. The document reader itself uses Gemini.
+Claude and ChatGPT wrote the content of the synthetic documents. The document reader itself uses Gemini.
 
 ## Limits
 
